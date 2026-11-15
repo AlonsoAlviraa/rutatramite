@@ -1,4 +1,4 @@
-import { DISCLAIMER_SHORT, ESCENARIO_LABELS, ESCENARIO_SLUGS } from "@/lib/types";
+import { DISCLAIMER_SHORT, ESCENARIO_LABELS, ESCENARIO_SLUGS, type EscenarioSlug } from "@/lib/types";
 import { escenarioPath } from "@/lib/geo/paths";
 
 export type PilarFaq = { q: string; a: string };
@@ -8,11 +8,11 @@ export function buildPilarModel() {
   const faqs: PilarFaq[] = [
     {
       q: "¿Qué es el padrón municipal y para qué sirve?",
-      a: "Es el registro administrativo de los vecinos de un municipio. Prueba la residencia y el domicilio habitual. Las certificaciones tienen carácter de documento público (artículo 16.1 de la Ley 7/1985). En la práctica abre centro de salud, colegio, muchas ayudas, abono transporte en algunas comunidades y el certificado que pide extranjería. No es un permiso de residencia ni un título de propiedad.",
+      a: "Es el registro administrativo de los vecinos de un municipio. Acredita residencia y domicilio habitual; las certificaciones tienen carácter de documento público (artículo 16.1 de la Ley 7/1985). No concede por sí solo prestaciones, permiso de residencia ni derechos sobre la vivienda.",
     },
     {
       q: "¿Quién está obligado a empadronarse?",
-      a: "Toda persona que viva en España, en el municipio donde reside habitualmente (artículo 15 LBRL). Si vives en varios, en el que más tiempo pasas al año. La obligación no depende de tener TIE, contrato visado o vivienda 'en regla' urbanísticamente.",
+      a: "Toda persona que viva en España, en el municipio donde reside habitualmente (artículo 15 LBRL). Si vives en varios, en el que más tiempo pasas al año. La obligación no depende de tener autorización de residencia ni de la situación urbanística de la vivienda.",
     },
     {
       q: "¿Dónde se pide el alta?",
@@ -20,15 +20,15 @@ export function buildPilarModel() {
     },
     {
       q: "¿Cuánto cuesta el alta?",
-      a: "Cero euros. El alta ordinaria es gratuita. Nadie puede cobrarte el padrón ni venderte la cita. El volante suele ser gratis. El certificado puede tener tasa si lo dice la ordenanza local; la ficha municipal solo la publica si está leída.",
+      a: "El alta ordinaria es gratuita. El Ayuntamiento de València indica que la inscripción en el padrón es un trámite gratuito. Para volantes y certificados de otro municipio, consulta las tasas que publique su ayuntamiento. RutaTrámite no cobra ni reserva citas.",
     },
     {
       q: "¿Puedo empadronarme sin contrato de alquiler?",
-      a: "Sí. Autorización del titular, comprobación de oficio o Servicios Sociales. El padrón registra un hecho, no un contrato. El escenario /empadronarse/sin-contrato lo desarrolla. Mentir en una autorización es delito.",
+      a: "Sí. Debe comprobarse la residencia efectiva. Según el caso puede haber autorización de una persona ya empadronada con título de ocupación, otros documentos o comprobación municipal. La guía sin contrato desarrolla las alternativas y sus condiciones.",
     },
     {
       q: "¿Puedo empadronarme si estoy irregular?",
-      a: "Sí. La inscripción es independiente de la situación jurídico-administrativa. El ayuntamiento identifica (pasaporte, TIE, cédula, título de viaje, resguardo de protección internacional). No puede negar el alta por estar irregular. Así lo recuerdan las instrucciones INE.",
+      a: "Sí. Debes acreditar identidad mediante un documento admitido y residencia real. Los documentos de protección internacional tienen condiciones de validez específicas. El padrón no concede residencia legal; sus datos pueden consultarse o comunicarse en los supuestos y con las garantías previstos por la ley.",
     },
     {
       q: "¿Hace falta TIE para el alta?",
@@ -36,19 +36,19 @@ export function buildPilarModel() {
     },
     {
       q: "¿Qué diferencia hay entre volante, certificado e histórico?",
-      a: "Volante: informativo, rápido. Certificado: documento público fehaciente. Histórico: movimientos y fechas, el que suele pedir un arraigo. No hay una caducidad legal única de tres meses para todo uso; quien te lo pide suele exigir fecha reciente.",
+      a: "El volante informa y el certificado acredita fehacientemente. Histórico describe el contenido temporal, no un tercer tipo incompatible con los anteriores. Comprueba documento y antigüedad exigidos por el destinatario: no hay un plazo de tres meses aplicable a todos los usos.",
     },
     {
       q: "¿El padrón cambia el domicilio fiscal?",
-      a: "No automáticamente. Hacienda va por modelo 030 u otros cauces. Empadronarte y comunicar el domicilio fiscal son trámites distintos. Cada año hay quien se enfada al hacer la renta.",
+      a: "No sustituye la comunicación fiscal que corresponda. El modelo 030 sirve para determinados contribuyentes; quienes están en el censo de empresarios, profesionales y retenedores utilizan el cauce censal correspondiente. Consulta la guía de mudanza.",
     },
     {
       q: "¿Tengo que darme de baja en el pueblo de origen?",
-      a: "No como trámite previo. El alta nueva dispara la coordinación INE y la baja en origen. Si te mudas dentro del mismo municipio, es cambio de domicilio.",
+      a: "Para trasladarte a otro municipio de España solicita el alta en destino: la coordinación padronal comunica la baja de origen. Dentro del mismo municipio se tramita un cambio de domicilio. La salida al extranjero tiene reglas diferentes.",
     },
     {
-      q: "¿Los no comunitarios tienen que renovar a los dos años?",
-      a: "Sí, si no tienen autorización de residencia de larga duración o permanente. Si no renuevan, puede haber caducidad y baja. No es renovar la TIE. Escenario: /empadronarse/renovacion-2-anos.",
+      q: "¿Todos los extranjeros no comunitarios renuevan cada dos años?",
+      a: "No. La renovación bienal corresponde al grupo ENCSARP: extranjeros no comunitarios sin residencia de larga duración, excluidos los titulares de tarjeta de régimen comunitario. El plazo se cuenta desde el alta o la última renovación expresa. Los demás extranjeros pueden estar sujetos a comprobaciones de residencia distintas.",
     },
     {
       q: "¿Cómo detecto un clon de cita?",
@@ -56,7 +56,7 @@ export function buildPilarModel() {
     },
     {
       q: "¿Qué puede exigir el ayuntamiento y qué no?",
-      a: "Puede identificar, pedir prueba razonable de vivienda, usar sus modelos, exigir cita, ofrecer Cl@ve, cruzar catastro, denegar un alta falsa. No puede cobrar el alta, filtrar irregulares, exigir que el contrato esté a nombre de todos, ni urbanismo como condición del hecho de residir.",
+      a: "Puede comprobar identidad, representación y residencia efectiva. Los documentos de vivienda permiten comprobar dónde vives: el padrón no resuelve conflictos de propiedad o alquiler ni legaliza la ocupación o la situación urbanística.",
     },
     {
       q: "¿RutaTrámite es la Administración?",
@@ -64,23 +64,25 @@ export function buildPilarModel() {
     },
     {
       q: "¿De dónde salen los datos de las 769 fichas?",
-      a: "El directorio utiliza el catálogo de municipios y sus códigos INE. Cada ficha distingue la información municipal comprobada de los datos pendientes de revisión. Comprueba la fecha y el aviso de verificación antes de preparar la documentación o desplazarte.",
+      a: "El catálogo contiene una selección parcial de 769 municipios. La población se contrasta por separado de los procedimientos: una cifra verificada no acredita documentos, horarios o canales del padrón. Comprueba la fecha y el estado de cada ficha; la metodología explica la procedencia de los datos.",
     },
   ];
 
-  const escenarioBlurb: Record<string, string> = {
-    "con-contrato": "Contrato a tu nombre, firmado. Recibo o duración mínima solo si esa sede lo publica. No es dogma INE.",
-    "sin-contrato": "Autorización del titular, habitación, verbal. El padrón no exige un alquiler visado. Mentir en la autorización es delito.",
+  const escenarioBlurb: Record<EscenarioSlug, string> = {
+    "con-contrato": "Contrato vigente y documentación de alquiler; comprobaciones y alternativas previstas por el INE.",
+    "sin-contrato": "Residencia real, autorización cuando proceda y comprobación municipal si faltan documentos.",
     propietario: "Escritura, nota simple o IBI. Referencia catastral cuando exista (art. 16 LBRL).",
-    "casa-de-familiar": "Autorización del familiar titular o ya empadronado. Residencia real, no plaza escolar de favor.",
-    menores: "Guarda, anexos INE, consentimiento del otro progenitor o resolución judicial. El ayuntamiento no inventa la custodia.",
-    "extranjeros-ue": "Documento nacional o pasaporte UE/EEE/CH. El certificado de registro identifica, no filtra el alta.",
-    "extranjeros-no-ue": "TIE o pasaporte. Irregularidad no bloquea el padrón. Renovación a 2 años si no hay larga duración.",
-    "sin-hogar": "Servicios Sociales, domicilio de referencia, infravivienda. El registro no puede dejar a nadie fuera por no tener techo.",
-    "volante-vs-certificado": "Volante informa, certificado hace fe, histórico cuenta el tiempo. Extranjería suele querer los dos últimos.",
-    "renovacion-2-anos": "No comunitarios sin larga duración: cada dos años. No es la TIE. La baja por caducidad existe.",
-    "cambio-de-domicilio": "Se pide en el ayuntamiento nuevo. La baja en origen la coordina el INE.",
-    baja: "Baja por traslado, caducidad o inclusión indebida. No es un trámite de pago ni un 'castigo'.",
+    "casa-de-familiar": "Cuándo puede autorizar una persona ya empadronada y qué título de ocupación debe acreditar.",
+    menores: "Identidad, representación, consentimientos y condiciones de los anexos I y II.",
+    "extranjeros-ue": "Documento nacional o pasaporte UE/EEE/Suiza y certificado de registro si se dispone de él.",
+    "extranjeros-no-ue": "Identificación admitida, menores y diferencia entre padrón y residencia legal.",
+    "sin-hogar": "Residencia habitual, servicios sociales y condiciones del domicilio de referencia.",
+    "volante-vs-certificado": "Valor del documento, contenido histórico o colectivo y condiciones de acceso a datos.",
+    "renovacion-2-anos": "Quién debe renovar, desde cuándo se cuenta el plazo y cómo se comunica la baja por caducidad.",
+    "cambio-de-domicilio": "Variación dentro del municipio o alta por traslado a otro: elige el procedimiento correcto.",
+    "volante-online": "Canal electrónico, identificación y alternativas municipales para obtener el documento.",
+    "cita-previa-madrid": "Canales, oficinas, documentos y consentimientos para presentar el alta en Madrid.",
+    baja: "Traslado, salida al extranjero, caducidad e inscripción indebida: procedimientos distintos.",
   };
 
   const sections: PilarSection[] = [
@@ -88,65 +90,69 @@ export function buildPilarModel() {
       id: "respuesta",
       title: "La respuesta directa",
       paragraphs: [
-        "El padrón municipal es el registro de vecinos. Quien vive en España debe inscribirse en el ayuntamiento del municipio donde reside habitualmente. El alta ordinaria cuesta 0 €. Se pide en tu ayuntamiento, no en esta web. RutaTrámite te dice dónde y con qué papeles; el trámite se hace en el consistorio. Identidad más prueba de uso de la vivienda. Estar irregular no impide el alta (artículo 15 de la Ley 7/1985 e instrucciones INE). No somos Administración Pública ni despacho de abogados.",
+        "Quien vive en España debe inscribirse en el municipio donde reside habitualmente. El alta ordinaria es gratuita y se solicita al ayuntamiento. El Ayuntamiento de València publica que la inscripción en el padrón es un trámite gratuito; las tasas de volante o certificado, si existen, las fija cada ayuntamiento. Prepara la identificación y la documentación que permita comprobar dónde resides; si no tienes contrato o domicilio convencional, consulta las vías específicas. Estar en situación irregular no impide el alta (artículo 15 de la Ley 7/1985 e instrucciones INE). No somos Administración Pública ni despacho de abogados.",
+      ],
+      links: [
+        { label: "Ayuntamiento de València: la inscripción en el padrón es un trámite gratuito", href: "https://www.valencia.es/documents/20142/20609056/PREGUNTAS+FRECUENTES+PADRON.pdf/95395fb7-6f62-224a-9471-a1b6dda7ddbe" },
       ],
     },
     {
       id: "tramites",
       title: "Tabla de trámites",
       paragraphs: [
-        "No mezcles botones. Cada fila es un procedimiento distinto, aunque a veces se pidan en la misma OAC.",
+        "El canal y los documentos pueden cambiar según la gestión, incluso dentro del mismo ayuntamiento.",
       ],
       tables: [
         {
           headers: ["Trámite", "Qué es", "Dónde"],
           rows: [
             ["Alta", "Inscripción como vecino. Gratuita.", "Ayuntamiento del domicilio"],
-            ["Cambio de domicilio", "Mudanza dentro del mismo municipio o, en la práctica, el alta en destino.", "Ayuntamiento nuevo"],
-            ["Volante", "Informativo, rápido.", "Sede, OAC, a veces 010 local"],
+            ["Cambio de domicilio", "Variación de dirección dentro del mismo municipio.", "Tu ayuntamiento; si es otro municipio, solicita el alta en destino"],
+            ["Volante", "Información de datos padronales.", "Sede, OAC, a veces 010 local"],
             ["Certificado", "Documento público fehaciente.", "Sede o secretaría"],
-            ["Histórico", "Movimientos y fechas.", "Sede; útil para arraigo"],
-            ["Renovación 2 años", "No comunitarios sin larga duración.", "Misma sede del alta"],
-            ["Baja", "Traslado, caducidad, inclusión indebida.", "Coordinación INE / ayuntamiento"],
+            ["Contenido histórico", "Periodo o movimientos que puede acreditar un volante o certificado; no es un tercer tipo de documento.", "Canal publicado por el ayuntamiento"],
+            ["Renovación 2 años", "Grupo ENCSARP, con las exclusiones explicadas en la guía.", "Ayuntamiento donde estás inscrito"],
+            ["Baja", "Traslado, defunción, caducidad, duplicado o inscripción indebida: cada causa tiene su procedimiento.", "Consulta la guía de bajas y el ayuntamiento"],
           ],
         },
       ],
     },
     {
       id: "identidad",
-      title: "Documentos-marco de identidad",
+      title: "Documentos de identidad y representación",
       paragraphs: [
-        "El documento sirve para identificar. No sirve para filtrar a quien está irregular. Tabla larga, todos los perfiles. Originales en presencial.",
+        "El apartado 2.1 de las instrucciones padronales regula la identidad. Como regla, los documentos deben estar en vigor; los caducados requieren la solicitud de renovación en los términos previstos. Consulta los documentos y originales que admite el canal municipal.",
       ],
       tables: [
         {
           headers: ["Perfil", "Documento"],
           rows: [
-            ["Español mayor de 14", "DNI o pasaporte"],
-            ["Español menor de 14", "Libro de familia o nacimiento; DNI si lo tiene"],
-            ["UE / EEE / Suiza", "Pasaporte o documento nacional; certificado de registro si existe"],
+            ["Español desde los 14 años", "DNI; pasaporte en los supuestos previstos para residentes en el extranjero hasta obtener el DNI"],
+            ["Menor de 14 de cualquier nacionalidad", "Libro de familia o certificado de nacimiento si carece de los documentos de identidad previstos; DNI si lo tiene"],
+            ["UE / EEE / Suiza", "Pasaporte o documento nacional en vigor y certificado de registro con NIE si se dispone de él"],
             ["Resto con TIE", "TIE en vigor"],
-            ["Resto sin TIE", "Pasaporte u otro previsto por el INE (cédula, título de viaje, resguardo de protección internacional, documentación de MENA mientras lo sea)"],
-            ["Representante", "Ley 39/2015 art. 5: documentos de ambos"],
+            ["Resto sin TIE", "Pasaporte en vigor u otro documento previsto por el INE; cédula, título de viaje, protección internacional y documentación de menores no acompañados tienen condiciones específicas"],
+            ["Representante", "Identificación y acreditación de la representación, además de los documentos de la persona interesada"],
           ],
         },
       ],
     },
     {
       id: "vivienda",
-      title: "Documentos-marco de vivienda (cinco vías)",
+      title: "Cómo acreditar la residencia",
       paragraphs: [
-        "El ayuntamiento puede comprobar que la vivienda existe y que la persona reside. Comprobar no es exigir un contrato de seis meses ante notario.",
+        "La documentación sirve para comprobar la residencia. Si falta un título, el ayuntamiento puede verificarla por otros medios. La referencia catastral o equivalente foral, cuando exista, está prevista legalmente y su incorporación sigue el régimen de implantación del RD 141/2024.",
       ],
       tables: [
         {
           headers: ["Vía", "Qué"],
           rows: [
             ["Propietario", "Escritura, nota simple, IBI, referencia catastral cuando exista"],
-            ["Alquiler a nombre", "Contrato completo firmado. Recibo o duración mínima: peculiaridad local, no dogma INE"],
-            ["Habitación", "Autorización del titular + su documento + prueba de ocupación del titular"],
-            ["Familiar", "Autorización del familiar titular o empadronado"],
-            ["Sin papeles / sin techo", "Autorización, oficio o Servicios Sociales. No hay truco de factura de la luz a escala nacional"],
+            ["Alquiler a nombre", "Contrato vigente de vivienda habitual y documentación de pago; confirma los documentos del procedimiento municipal"],
+            ["Habitación", "Si hay personas inscritas: autorización de un adulto ya empadronado con título de posesión efectiva; si falta, solicita comprobación de residencia"],
+            ["Familiar", "El autorizante debe reunir las condiciones de inscripción y título de ocupación; el parentesco no basta"],
+            ["Sin contrato o título", "Solicita la comprobación municipal de tu residencia efectiva; no equivale a carecer de identidad"],
+            ["Sin domicilio convencional", "Domicilio de referencia: servicios sociales con las condiciones de integración pública o coordinación y supervisión, residencia habitual, dirección y compromiso de intentar notificaciones"],
           ],
         },
       ],
@@ -155,87 +161,105 @@ export function buildPilarModel() {
       id: "municipio-real",
       title: "Cómo saber tu municipio real (Móstoles no es Madrid)",
       paragraphs: [
-        "España tiene 8.132 municipios (relación INE). El padrón es de término municipal, no de área metropolitana, no de provincia, no de 'yo vivo en Madrid' cuando el portal dice Móstoles, Getafe, Cornellà o Hospitalet. El error número uno retrasa el alta y, a veces, escolariza al niño en el distrito equivocado.",
+        "El padrón corresponde al término municipal, no a la provincia ni al área metropolitana. Comprueba la localidad de tu domicilio antes de elegir el ayuntamiento.",
         "El directorio contiene 769 municipios del catálogo disponible. Escribe el nombre en el buscador y comprueba la provincia y la comunidad, especialmente si existen localidades con nombres iguales o parecidos. La cobertura es parcial.",
-        "Getafe no hereda el teléfono de Leganés. Barcelona no empadrona a quien vive en L'Hospitalet. Valencia ciudad no es l'Eliana. La ficha de cada municipio lo dice en la primera frase: canal, órgano, fecha de verificación.",
+        "Los canales de una localidad no se trasladan a otra. Comprueba el estado de cada ficha: una revisión pendiente no confirma documentos, oficinas ni horarios.",
       ],
     },
     {
       id: "cita",
       title: "Cómo pedir cita y detectar un clon",
       paragraphs: [
-        "La cita, cuando existe, se pide en el dominio del ayuntamiento. Hosts típicos: sede.*, seuelectronica, ayto, .gob.es municipales, .cat, .gal, .eus. No en un anuncio que cobra 40 € por 'hueco mañana'. No en un 807. No en un WhatsApp de gestor con enchufe.",
+        "Accede desde la web de tu ayuntamiento. Algunos servicios oficiales usan proveedores externos: comprueba el enlace de origen y el organismo, no solo el nombre o la extensión del dominio.",
         "Abre la sede desde la ficha de tu municipio y busca el procedimiento de padrón. Si falta el enlace de cita o la ficha indica que está pendiente de revisión, consulta directamente al ayuntamiento. La disponibilidad de una oficina no sirve para otro municipio.",
         "Antes de reservar, comprueba cuántas personas admite cada cita y qué oficina puede atenderte. Si no encuentras hueco, consulta las alternativas que publique tu ayuntamiento y evita reservar en otro municipio por proximidad.",
       ],
     },
     {
       id: "clave",
-      title: "Online con Cl@ve: qué esperar, qué no",
+      title: "Solicitud electrónica: identificación y presentación",
       paragraphs: [
-        "Cl@ve, certificado electrónico o DNIe identifican al solicitante en muchas sedes. Adjunta PDFs nítidos: contrato entero, autorización firmada, DNI de ambas caras si lo piden. Guarda el justificante de registro. Eso no es el volante todavía.",
-        "Qué no esperar: que 'te lo aprueben en 24 h' como eslogan. Que una instancia genérica de registro sea un trámite de padrón específico. Que Cl@ve sustituya la comprobación de la vivienda. Que el alta online cambie tu domicilio fiscal.",
+        "Consulta qué identificación y firma admite la sede: Cl@ve, certificado o DNIe no están disponibles necesariamente para todos los procedimientos. Adjunta los documentos indicados y conserva el justificante. Presentar un registro no equivale a que el alta esté aprobada ni a obtener un volante.",
+        "Comprueba si estás usando el procedimiento específico y cómo se aportan firmas o consentimientos de otras personas. No se promete aprobación inmediata; la identificación electrónica tampoco sustituye la comprobación de residencia.",
         "Si no puedes completar la solicitud electrónica, consulta el canal presencial y la ayuda que ofrezca la sede. Una ficha pendiente de verificación no confirma los horarios ni la disponibilidad de un trámite por internet.",
       ],
     },
     {
       id: "escenarios",
-      title: "Los 12 escenarios",
+      title: `Guías para ${ESCENARIO_SLUGS.length} situaciones`,
       paragraphs: [
-        "Cada escenario es una guía nacional de más de dos mil palabras. La ficha municipal no la copia: enlaza y añade el canal local. Elige la tuya y vuelve al buscador.",
+        "Elige la guía que corresponde a tu caso y contrasta sus indicaciones con el procedimiento municipal.",
+      ],
+      links: [
+        { href: "/empadronarse/documentos-necesarios", label: "Documentos necesarios para empadronarse" },
+        { href: "/empadronarse/cuanto-tarda-plazo", label: "Cuánto tarda: plazo de 3 meses y silencio positivo" },
+        { href: "/empadronarse/padron-y-voto-29n", label: "Padrón y voto el 29-N" },
+        { href: "/empadronarse/formulario-empadronamiento-madrid", label: "Formulario de empadronamiento en Madrid" },
+        { href: "/empadronarse/formulario-empadronamiento-barcelona", label: "Formulario de empadronamiento en Barcelona" },
+        { href: "/empadronarse/formulario-empadronamiento-sevilla", label: "Formulario de empadronamiento en Sevilla" },
+        { href: "/empadronarse/formulario-empadronamiento-zaragoza", label: "Formulario de empadronamiento en Zaragoza" },
+        { href: "/empadronarse/formulario-empadronamiento-malaga", label: "Formulario de empadronamiento en Málaga" },
+        { href: "/empadronarse/formulario-empadronamiento-valencia", label: "Formulario de empadronamiento en Valencia" },
+        { href: "/empadronarse/formulario-empadronamiento-alicante", label: "Formulario de empadronamiento en Alicante" },
+        { href: "/empadronarse/formulario-empadronamiento-murcia", label: "Formulario de empadronamiento en Murcia" },
+        { href: "/empadronarse/formulario-empadronamiento-palma", label: "Formulario de empadronamiento en Palma" },
+        { href: "/elecciones/cambio-de-domicilio-y-censo", label: "Me he mudado: ¿dónde voto el 29-N?" },
       ],
     },
     {
       id: "cobertura",
-      title: "Mapa de cobertura: 769 municipios ≥10.000",
+      title: "Directorio de 769 municipios: cobertura parcial",
       paragraphs: [
         "Elige tu comunidad o ciudad autónoma para consultar sus directorios territoriales y localidades disponibles. Cada ficha indica qué información municipal se ha comprobado. Si tu municipio no aparece, utiliza directamente su web oficial.",
       ],
     },
     {
       id: "volante-resumen",
-      title: "Volante frente a certificado frente a histórico",
+      title: "Volantes, certificados y contenido histórico",
       paragraphs: [
-        "El volante informa. El certificado hace fe. El histórico cuenta el tiempo. Extranjería, notarios y algunas becas quieren certificado o histórico reciente. El colegio y el centro de salud a menudo se conforman con volante. No hay una caducidad legal única. Desarrollado en /empadronarse/volante-vs-certificado.",
+        "El volante informa y el certificado acredita fehacientemente. Histórico describe el periodo al que se refieren los datos. Comprueba el documento y la antigüedad que pide el destinatario; no hay una caducidad única para todos los usos.",
+        "Para datos de otras personas, incluidos documentos colectivos o de menores, deben comprobarse representación, consentimiento u otra base legal aplicable. Compartir dirección no basta. Consulta la guía de volantes y certificados para distinguir los supuestos.",
       ],
+      links: [{ href: "/empadronarse/volante-vs-certificado", label: "Documentos y condiciones de acceso a datos" }],
     },
     {
       id: "otros",
       title: "Relación con extranjería, sanidad, colegio, IMV, abono, Hacienda",
       paragraphs: [
-        "Extranjería: certificado o histórico, no siempre el volante. El padrón no concede la TIE.",
-        "Sanidad: el centro de salud se asigna por domicilio padronal en la mayoría de comunidades.",
-        "Colegio: el distrito escolar mira el padrón. Empadronar al niño en casa de la abuela 'por la plaza' es un uso frecuente y un riesgo de comprobación.",
-        "IMV y ayudas: muchas piden padrón reciente. Lee la convocatoria, no esta frase como si fuera la ley de la ayuda.",
-        "Abono transporte: en 2026 la Comunidad de Madrid ha vinculado títulos bonificados al padrón. No copies ese modelo a Barcelona, Valencia, Bilbao o Sevilla.",
-        "Hacienda: modelo 030. Empadronarse no mueve solo el domicilio fiscal.",
+        "Extranjería: consulta qué documento y periodo de residencia debes acreditar. El padrón no concede una autorización de residencia.",
+        "Sanidad: consulta los requisitos de acceso y asignación del servicio de salud; el padrón no sustituye por sí solo esos trámites.",
+        "Colegio: comprueba las normas de admisión y acreditación de domicilio. El padrón debe reflejar residencia real, no una dirección elegida para conseguir plaza.",
+        "Ayudas: comprueba requisitos, unidad de convivencia y documentos en cada procedimiento. El alta no garantiza concesión.",
+        "Transporte: consulta los requisitos del título y territorio; no extrapoles condiciones de una comunidad a otra.",
+        "Hacienda: comunica el domicilio por el cauce fiscal que corresponda a tu situación; consulta la guía de mudanza.",
       ],
+      links: [{ href: "/mudanza", label: "Trámites para comunicar una mudanza" }],
     },
     {
       id: "puede-no",
       title: "Qué puede y qué no puede exigir un ayuntamiento",
       paragraphs: [
-        "Puede: identificar; pedir prueba razonable de que vives en una vivienda del término; usar sus modelos; exigir cita; ofrecer canal electrónico; cruzar catastro; denegar un alta manifiestamente falsa.",
-        "No puede: convertir el padrón en permiso de residencia; cobrar el alta ordinaria; exigir que el contrato esté visado 'porque sí' si resides; rechazar a un menor cuando cabe declaración responsable; inventar tasas sobre el volante si su ordenanza no existe; exigir autorización de residencia como requisito de alta; exigir que el contrato esté a nombre de todos; exigir que la vivienda cumpla normas urbanísticas para inscribir el hecho de la residencia.",
-        "Empadronarse no legaliza una ocupación. No crea título civil. Hay que decirlo para no alimentar el bulo. Si una sede local se pasa de frenada, la ficha lo describe como práctica local y enlaza la norma estatal. No blanqueamos. No llamamos a juicio al funcionario en la landing.",
+        "El ayuntamiento puede comprobar identidad, representación y residencia efectiva, pedir los documentos pertinentes y contrastar datos por los medios previstos legalmente.",
+        "En menores, guarda exclusiva y patria potestad no son equivalentes. Los anexos I y II solo proceden en los supuestos establecidos: una declaración genérica no sustituye siempre el consentimiento ni una resolución judicial. La guía de menores explica también las actuaciones desde los 16 años.",
+        "El padrón no legaliza una ocupación ni decide un litigio sobre vivienda. La autorización de residencia o el cumplimiento de normas urbanísticas no son condiciones generales para registrar el hecho de vivir en un domicilio.",
       ],
     },
     {
       id: "errores",
-      title: "Errores nacionales más caros",
-      paragraphs: ["Los que más retrasan, en cualquier provincia:"],
+      title: "Antes de presentar la solicitud",
+      paragraphs: ["Comprueba que evitas estas confusiones:"],
       lists: [
         [
           "Empadronarte en la capital cuando el piso está en el municipio de al lado.",
           "Pedir cita en un clon de pago o en extranjería.",
           "Llevar solo el móvil con una foto del pasaporte.",
-          "Autorización genérica sin dirección ni DNI del titular.",
-          "Menor sin consentimiento o anexo INE.",
+          "Autorización sin acreditar que quien la firma reúne las condiciones exigidas.",
+          "Usar una declaración responsable de menores fuera de los supuestos previstos.",
           "Confundir volante y certificado.",
           "Pensar que el alta cambia el domicilio fiscal.",
           "Creer que sin TIE no hay padrón.",
-          "Copiar el teléfono de Getafe en la ficha de Leganés — aquí no se hace.",
-          "Pagar a alguien por un trámite gratuito.",
+          "Usar datos de atención de otro municipio.",
+          "Confundir el coste de una gestión privada con una tasa municipal del alta.",
         ],
       ],
     },
@@ -257,7 +281,8 @@ export function buildPilarModel() {
       links: [
         { label: "BOE: Ley 7/1985, padrón y residencia habitual", href: "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392" },
         { label: "BOE: instrucciones de gestión del padrón de 2020, texto consolidado", href: "https://www.boe.es/buscar/act.php?id=BOE-A-2020-4784" },
-        { label: "INE: información sobre el padrón municipal", href: "https://idapadron.ine.es/" },
+        { label: "INE: consultas de abril de 2026 sobre gestión padronal", href: "https://idapadron.ine.es/repositorio/legislacion/A290426.HTML" },
+        { label: "BOE: RD 141/2024, datos de vivienda e implantación", href: "https://www.boe.es/buscar/act.php?id=BOE-A-2024-2248" },
         { label: "Cómo verificamos las guías", href: "/metodologia" },
         { label: "Directorio de fuentes oficiales", href: "/fuentes" },
       ],
@@ -282,12 +307,13 @@ export function buildPilarModel() {
     ],
   }];
 
+  const heading = "Cómo empadronarse en España: gratis, requisitos y pasos";
   return {
-    editedAt: "2026-09-14",
-    h1: "Empadronarse en España: documentos y pasos",
-    title: "Requisitos para empadronarse: documentos, pasos y cita 2026",
+    editedAt: "2026-09-16",
+    h1: heading,
+    title: heading,
     description:
-      "Qué necesitas para empadronarte en España: documentos de identidad y vivienda, pasos del alta y cómo encontrar la sede de tu ayuntamiento.",
+      "Empadronarse es gratis. Requisitos en España: documentos de identidad y de vivienda, pasos del alta y cómo encontrar la sede de tu ayuntamiento.",
     lead:
       "RutaTrámite te dice dónde y con qué papeles empadronarte en tu municipio. El trámite se hace en el ayuntamiento, no aquí. El alta es gratuita. No somos Administración.",
     sections: [...sections.slice(0, 1), ...longLegal, ...sections.slice(1)],

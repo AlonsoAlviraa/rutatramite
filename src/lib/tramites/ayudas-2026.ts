@@ -12,14 +12,14 @@ const common = { pack: "alquiler" as const, reviewedAt: "2026-09-14", related: r
 
 export const AYUDAS_2026_GUIDES: Guide[] = [
   {
-    ...common, id: "alquiler-por-comunidad", path: "/alquiler/ayudas-por-comunidad",
+    ...common, reviewedAt: "2026-09-16", id: "alquiler-por-comunidad", path: "/alquiler/ayudas-por-comunidad",
     h1: "Ayudas al alquiler por comunidad: convocatorias y plazos revisados",
     title: "Ayudas al alquiler por comunidad: plazos y fuentes oficiales",
     description: "Compara referencias de alquiler de las 17 comunidades: convocatorias abiertas y cerradas, Emanzipa, Gaztelagun y enlaces oficiales revisados.",
-    lead: "Esta comparación reúne convocatorias seleccionadas de las 17 comunidades autónomas, revisadas el 14 de septiembre de 2026. Incluye ayudas con plazo terminado y programas propios: contar con una referencia territorial no significa que exista una solicitud abierta ni que estén revisadas todas las ayudas de esa comunidad.",
+    lead: "Esta comparación reúne convocatorias seleccionadas de las 17 comunidades autónomas, contrastadas el 16 de septiembre de 2026. Incluye ayudas con plazo terminado y programas propios: contar con una referencia territorial no significa que exista una solicitud abierta ni que estén revisadas todas las ayudas de esa comunidad.",
     cta: { href: "/ayudas", label: "Filtrar el calendario por comunidad y fase" },
     secondaryCta: { href: "/recursos", label: "Consultar y descargar los datos citables" },
-    sources: AIDS.filter(a => a.category === "alquiler" && a.phase !== "normativa").map(a => a.source),
+    sources: [...AIDS.filter(a => a.category === "alquiler" && a.phase !== "normativa").map(a => a.source), { href: "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=421940", label: "Cantabria: ampliación del plazo, Orden FOM/12/2025 (PDF)" }],
     related: rentalRelated.filter(r => r.href !== "/alquiler/ayudas-por-comunidad"),
     sections: [
       { id: "leer-comparacion", title: "Cómo usar esta comparación", paragraphs: ["Localiza la comunidad donde está la vivienda. Comprueba la denominación y el año de la convocatoria, después abre su fuente oficial para consultar novedades. La fecha de revisión indica cuándo contrastamos la información: no es una renovación del plazo ni una garantía de que siga abierto.", "El calendario deja de presentar como vigente una solicitud sin revisión reciente. Cuando la fuente solo publica fechas de calendario conservamos esa precisión, sin atribuirle una hora de cierre. El último día hay que comprobar la hora en la sede antes de registrar."], lists: [["Solicitud: inicio de un expediente dentro de su convocatoria.", "Justificación: entrega de recibos de una ayuda ya solicitada o concedida.", "Requerimiento: respuesta a una petición de documentos del órgano gestor.", "Norma publicada: marco de una ayuda que todavía necesita un procedimiento territorial aplicable."]] },
@@ -44,15 +44,16 @@ export const AYUDAS_2026_GUIDES: Guide[] = [
     faqs: [{ q: "¿Los 6.000 € se cobran de una vez?", a: "Son el resultado de 250 € por 24 meses. No significan un ingreso único inmediato; revisa el régimen de pago y justificación de tu convocatoria." }, { q: "¿Existe un formulario único para toda España?", a: "La gestión corresponde a cada comunidad o ciudad autónoma. Debes acceder al procedimiento de tu territorio." }],
   },
   {
-    ...common, id: "plan-vivienda-2026", path: "/alquiler/plan-vivienda-2026-2030",
+    ...common, reviewedAt: "2026-09-16", id: "plan-vivienda-2026", path: "/alquiler/plan-vivienda-2026-2030",
     h1: "Plan de Vivienda 2026-2030: nueva ayuda al alquiler para jóvenes",
     title: "Ayuda al alquiler 2026-2030: hasta 300 € y convocatoria",
     description: "Qué establece el nuevo Plan Estatal de Vivienda para la emancipación joven y por qué hay que comprobar la convocatoria autonómica antes de solicitar.",
     lead: "El RD 326/2026 regula el Plan Estatal de Vivienda 2026-2030. Su programa de emancipación contempla hasta 300 € mensuales para vivienda o 200 € para habitación, con el límite del 60 % de la renta. La publicación de la norma no acredita por sí sola que puedas presentar una solicitud en tu comunidad.",
-    cta: { ...S.plan, label: "Consultar el nuevo Plan en el BOE" }, sources: [S.plan],
+    cta: { ...S.plan, label: "Consultar el nuevo Plan en el BOE" }, sources: [S.plan, S.bono],
     sections: [
-      { id: "programa", title: "Qué programa debes buscar", paragraphs: ["Busca la ayuda al alquiler para la emancipación de las personas jóvenes: artículos 132 a 138. El acceso se articula mediante las comunidades autónomas y Ceuta y Melilla. En esta guía no se ha verificado una convocatoria territorial de este programa con plazo abierto."] },
+      { id: "programa", title: "Qué programa debes buscar", paragraphs: ["Busca la ayuda al alquiler para la emancipación de las personas jóvenes: artículos 132 a 139. El acceso se articula mediante las comunidades autónomas y Ceuta y Melilla. En esta guía no se ha verificado una convocatoria territorial de este programa con plazo abierto."] },
       { id: "comparar", title: "Cómo distinguirla del Bono Alquiler Joven", paragraphs: ["Comprueba la norma citada en la ficha que estás leyendo. El nombre comercial, la edad del destinatario o un vídeo con un importe no bastan para identificar el programa. Compara siempre la referencia normativa, el territorio y el periodo subvencionable antes de preparar documentos."] },
+      { id: "diferencias", title: "Ingresos, duración y compatibilidad no son los del Bono", paragraphs: ["Para esta ayuda del Plan 2026-2030, el artículo 133 fija con carácter general un máximo de ingresos de 5 veces el IPREM, con umbrales especiales y exclusiones de cómputo. El Bono del RD 42/2022 parte de 3 veces el IPREM y tiene sus propios matices: no intercambies los requisitos de ambos programas.", "El artículo 134 prevé dos años de ayuda y una posible prórroga autonómica de hasta otros dos, condicionada a seguir cumpliendo los requisitos. No es una concesión automática por cuatro años. El artículo 136 establece incompatibilidad general con otras ayudas públicas al mismo alquiler, con excepciones para los colectivos y situaciones que enumera. Comprueba tu caso antes de sumar importes."] },
       { id: "pasos", title: "Qué hacer mientras localizas la convocatoria", paragraphs: ["Abre el área de vivienda de tu comunidad y busca el nombre completo del programa. Si aparece una noticia institucional, sigue hasta la ficha de tramitación. Anota el código de procedimiento y comprueba que el formulario corresponde a la misma ayuda."], lists: [["Localiza las bases y la convocatoria, no solo la nota de prensa.", "Comprueba qué fecha se usa para evaluar edad e ingresos.", "Identifica la modalidad: vivienda, habitación o cesión de uso.", "Revisa compatibilidades antes de contar con dos ayudas para el mismo alquiler."]] },
       { id: "ejemplo", title: "Un ejemplo de lectura del límite", paragraphs: ["Ejemplo orientativo: si la renta de una vivienda fuera 400 €, el 60 % serían 240 €. El máximo anunciado de 300 € no convertiría ese cálculo en 300 €. Este ejemplo explica la diferencia entre un techo y una cuantía individual; no evalúa tu elegibilidad."] },
     ],
@@ -85,11 +86,11 @@ export const AYUDAS_2026_GUIDES: Guide[] = [
     ],
   },
   {
-    ...common, id: "alquiler-cataluna-2026", path: "/alquiler/ayudas-alquiler-cataluna",
+    ...common, reviewedAt: "2026-09-16", id: "alquiler-cataluna-2026", path: "/alquiler/ayudas-alquiler-cataluna",
     h1: "Ayudas al alquiler en Cataluña 2026: Bono Joven y subvenciones",
     title: "Ayudas alquiler Cataluña 2026: dos programas y sus plazos",
     description: "Diferencias entre el Bo Lloguer Jove y las subvenciones de alquiler para jóvenes de Cataluña. Plazos 2026 cerrados y seguimiento en Habitatge.",
-    lead: "En Cataluña hay dos procedimientos diferentes que suelen confundirse: el Bo Lloguer Jove y las subvenciones de alquiler para jóvenes. Los plazos 2026 consultados ya han finalizado. Comprueba el nombre de tu ayuda antes de abrir un formulario o interpretar una resolución.",
+    lead: "Esta guía compara dos procedimientos de Cataluña: el Bo Lloguer Jove y las subvenciones de alquiler para jóvenes. Los plazos 2026 consultados ya han finalizado. Comprueba el nombre de tu ayuda antes de abrir un formulario o interpretar una resolución.",
     cta: { ...S.catalunya, label: "Consultar el Bo Lloguer Jove" }, secondaryCta: { ...S.catalunyaRent, label: "Consultar las subvenciones para jóvenes" }, sources: [S.catalunya, S.catalunyaRent],
     sections: [
       { id: "bono", title: "Bo Lloguer Jove: marzo de 2026", paragraphs: ["La ventana fue del 9 de marzo a las 09:00 al 13 de marzo a las 14:00 de 2026. Esa convocatoria está cerrada para nuevas solicitudes. Si la presentaste, usa el acceso de seguimiento que indique su ficha."] },

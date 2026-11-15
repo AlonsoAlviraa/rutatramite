@@ -8,6 +8,17 @@ import { buildPilarModel } from "@/lib/pilar/content";
 import type { MunicipioIndexEntry } from "@/lib/types";
 import { allCcaaHubs } from "@/lib/geo/territories";
 
+/** Fichas del hub nacional. El href sale del índice y es relativo; no cambia su robots. */
+const CAPITAL_FICHA_INE = ["28079", "08019", "46250"] as const;
+
+function capitalFichas(index: MunicipioIndexEntry[]) {
+  return CAPITAL_FICHA_INE.flatMap((ine) => {
+    const row = index.find((m) => m.ine_code === ine);
+    if (!row || !row.path.startsWith("/") || row.path.startsWith("//")) return [];
+    return [row];
+  });
+}
+
 export function PilarArticle({
   index,
   includeWizard = true,
@@ -16,6 +27,7 @@ export function PilarArticle({
   includeWizard?: boolean;
 }) {
   const model = buildPilarModel();
+  const capitals = capitalFichas(index);
   const ccaa = allCcaaHubs().map(c => [c.slug, c.name]);
   const jsonld = [
     {
@@ -24,7 +36,7 @@ export function PilarArticle({
       name: "Empadronarse en España",
       step: [
         { "@type": "HowToStep", name: "Identifica el municipio", text: "El padrón es del término municipal, no del área metropolitana." },
-        { "@type": "HowToStep", name: "Reúne identidad y vivienda", text: "Documento en vigor y prueba de uso de la vivienda o vía de Servicios Sociales." },
+        { "@type": "HowToStep", name: "Reúne identidad y residencia", text: "Identificación admitida, representación cuando proceda y comprobación de residencia según tu situación. Los servicios sociales no sustituyen por sí solos la identificación." },
         { "@type": "HowToStep", name: "Abre la sede del ayuntamiento", text: "El alta es gratuita y se pide en el consistorio, no en RutaTrámite." },
       ],
     },
@@ -59,16 +71,21 @@ export function PilarArticle({
         Edición editorial <time dateTime={model.editedAt}>{model.editedAt}</time>
       </p>
       <p className="mt-4 text-lg leading-relaxed">{model.lead}</p>
+      <p className="mt-6">
+        <a className="inline-flex min-h-11 items-center font-semibold underline underline-offset-4" href="#asistente">
+          Empezar el asistente de empadronamiento
+        </a>
+      </p>
 
       {includeWizard ? (
-        <section className="wizard-panel mt-8" data-wizard-embed="">
+        <section id="asistente" className="wizard-panel mt-8" data-wizard-embed="">
           <h2 className="font-display text-2xl">Asistente: qué caso soy y en qué municipio</h2>
-          <Wizard index={index} />
+          <Wizard />
         </section>
       ) : (
-        <section className="mt-8" data-wizard-embed="">
+        <section id="asistente" className="mt-8" data-wizard-embed="">
           <h2 className="font-display text-2xl">Asistente: qué caso soy y en qué municipio</h2>
-          <p>Responde seis preguntas para preparar tus documentos. No necesitas introducir tu DNI ni tu dirección.</p>
+          <p>Responde las preguntas del asistente para preparar tus documentos. No necesitas introducir tu DNI ni tu dirección.</p>
         </section>
       )}
 
@@ -94,7 +111,7 @@ export function PilarArticle({
                   {t.rows.map((row, ri) => (
                     <tr key={ri}>
                       {row.map((cell, ci) => (
-                        <td key={ci}>{cell}</td>
+                        <td key={ci} data-label={t.headers[ci]}>{cell}</td>
                       ))}
                     </tr>
                   ))}
@@ -118,15 +135,28 @@ export function PilarArticle({
             </div>
           ) : null}
           {section.id === "cobertura" ? (
-            <ul className="grid gap-x-6 text-sm sm:grid-cols-2">
-              {ccaa.map(([slug, name]) => (
-                <li key={slug}>
-                  <a className="inline-flex min-h-11 items-center py-1 underline underline-offset-4" href={`/empadronarse/${slug}`}>
-                    {name}
-                  </a>
-                </li>
-              ))}
-            </ul>
+            <>
+              <ul className="grid gap-x-6 text-sm sm:grid-cols-2">
+                {ccaa.map(([slug, name]) => (
+                  <li key={slug}>
+                    <a className="inline-flex min-h-11 items-center py-1 underline underline-offset-4" href={`/empadronarse/${slug}`}>
+                      {name}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+              <nav aria-label="Fichas de Madrid, Barcelona y València" className="mt-4">
+                <ul className="space-y-1 text-sm">
+                  {capitals.map((m) => (
+                    <li key={m.ine_code}>
+                      <a className="inline-flex min-h-11 items-center py-1 underline underline-offset-4" href={m.path}>
+                        Empadronarse en {m.name}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </nav>
+            </>
           ) : null}
         </section>
       ))}

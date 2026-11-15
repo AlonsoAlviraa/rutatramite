@@ -50,6 +50,21 @@ test('aid filters distinguish territories, phase and no matching records',async(
   await page.getByRole('combobox',{name:'Comunidad autónoma',exact:true}).selectOption('comunidad-de-madrid');await expect(page.locator('[data-aid="bono-madrid"]')).toBeVisible();
   await expect(page.locator('[data-aid="bono-andalucia"]')).toHaveCount(0);
 });
+test('regional rental expansion keeps open and closed applications distinct',async({page})=>{
+  await page.goto('/ayudas');
+  await page.getByRole('combobox',{name:'Comunidad autónoma',exact:true}).selectOption('illes-balears');
+  await page.getByRole('combobox',{name:'Categoría',exact:true}).selectOption('alquiler');
+  await page.getByRole('combobox',{name:'Fase',exact:true}).selectOption('solicitud');
+  await expect(page.locator('[data-aid="bono-baleares-2026"]')).toBeVisible();
+  await expect(page.locator('[data-aid="bono-valenciana-2026"]')).toHaveCount(0);
+  await page.getByRole('combobox',{name:'Comunidad autónoma',exact:true}).selectOption('comunidad-valenciana');
+  await expect(page.getByText('No hay registros que coincidan',{exact:false})).toBeVisible();
+  await page.getByRole('combobox',{name:'Fase',exact:true}).selectOption('cerrada');
+  await expect(page.locator('[data-aid="bono-valenciana-2026"]')).toBeVisible();
+  await page.goto('/alquiler/ayudas-por-comunidad');
+  await expect(page.locator('main h1')).toContainText('Ayudas al alquiler por comunidad');
+  await expect(page.getByRole('heading',{name:'Emanzipa: ayuda al alquiler joven en Navarra',exact:true})).toBeVisible();
+});
 test('document checklist changes requirements with procedure',async({page})=>{
   await page.goto('/dni/checklist');await page.getByRole('combobox',{name:'Procedimiento',exact:true}).selectOption('pasaporte-menor');
   await expect(page.getByText('Presencia del menor y consentimiento',{exact:false})).toBeVisible();

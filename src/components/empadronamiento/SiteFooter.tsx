@@ -4,6 +4,7 @@ const cols = [
   {
     title: "Trámites",
     links: [
+      { href: "/elecciones", label: "Elecciones 29 de noviembre" },
       { href: "/empadronarse", label: "Padrón" },
       { href: "/dni", label: "DNI y pasaporte" },
       { href: "/extranjeria", label: "Extranjería" },
@@ -20,12 +21,16 @@ const cols = [
       { href: "/fp", label: "FP" },
       { href: "/bebe", label: "Bebé" },
       { href: "/becas", label: "Becas" },
+      { href: "/transporte", label: "Transporte" },
       { href: "/ayudas", label: "Ayudas y plazos" },
+      { href: "/ayudas-por-gobierno", label: "Ayudas según cada gobierno" },
+      { href: "/trabajo", label: "Trabajo, paro e IMV" },
     ],
   },
   {
     title: "Sobre RutaTrámite",
     links: [
+      { href: "/quienes-somos", label: "Quiénes somos" },
       { href: "/metodologia", label: "Cómo verificamos" },
       { href: "/fuentes", label: "Fuentes" },
       { href: "/recursos", label: "Datos y recursos" },

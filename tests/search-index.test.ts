@@ -2,6 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { describe, expect, it } from "vitest";
 import robots from "@/app/robots";
+import { searchSite } from "@/lib/seo/siteSearch";
 import { SITE_ORIGIN } from "@/lib/types";
 
 const KEY = "b7e4c91a0f3d28e65a1c47b90d2e8f36";
@@ -20,7 +21,7 @@ describe("search engine + GEO discovery files (shipped public/)", () => {
 
   it("robots allows Google/Bing/AI crawlers and points sitemap at SITE_ORIGIN", () => {
     const r = robots();
-    expect(r.sitemap).toBe(`${SITE_ORIGIN}/sitemap.xml`);
+    expect(r.sitemap).toEqual([`${SITE_ORIGIN}/sitemap.xml`, `${SITE_ORIGIN}/sitemap-fuertes.xml`]);
     expect(r.host).toBe(SITE_ORIGIN.replace(/^https?:\/\//, ""));
     const rules = r.rules as { userAgent: string; allow?: string; disallow?: string[] }[];
     for (const agent of ["Googlebot", "Bingbot", "GPTBot", "OAI-SearchBot", "PerplexityBot", "ClaudeBot", "UnknownBot"]) {
@@ -44,5 +45,20 @@ describe("search engine + GEO discovery files (shipped public/)", () => {
     expect(txt).toContain("citapreviadnie.es");
     expect(txt).toContain("No somos Administración");
     expect(txt).not.toContain("localhost");
+  });
+
+  it("audit_build counts App Router /page routes so dynamic /buscar is not a missing target", () => {
+    const src = fs.readFileSync(path.join(process.cwd(), "scripts", "audit_build.py"), "utf8");
+    expect(src).toContain("app-paths-manifest.json");
+    expect(src).toContain("routes-manifest.json");
+    expect(src).toContain("endswith('/page')");
+    expect(src).toContain("removesuffix('/page')");
+  });
+
+  it("site search finds transport and DNI hubs without requiring JavaScript catalog", () => {
+    const t16 = searchSite("t16 barcelona", 10);
+    expect(t16.some((hit) => hit.href === "/transporte/t16-como-solicitar")).toBe(true);
+    const dni = searchSite("cita dni", 10);
+    expect(dni.some((hit) => hit.href === "/dni" || hit.href.startsWith("/dni/"))).toBe(true);
   });
 });

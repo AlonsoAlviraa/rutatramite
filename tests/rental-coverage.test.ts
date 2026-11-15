@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { AIDS, aidStatus } from "@/lib/ayudas";
 import { AID_TERRITORIES, aidCoverage, aidTerritory, filterAids } from "@/lib/aid-coverage";
-import { aidDataset } from "@/lib/aid-data";
+import { aidDataset, aidCsv } from "@/lib/aid-data";
 
 describe("reviewed regional rental references", () => {
   const now = new Date("2026-09-14T12:00:00Z");
@@ -37,5 +37,16 @@ describe("reviewed regional rental references", () => {
     expect(record.phase).toBe("cerrada");
     expect(record.closes_at).toBeNull();
     expect(record.closes_on).toBe("2026-09-30");
+  });
+  it("exports the Andalusian quota closure as a day without inventing a closing time", () => {
+    const checked = new Date("2026-09-16T12:00:00Z");
+    const record = aidDataset(checked).records.find(r => r.id === "bono-andalucia")!;
+    expect(record.phase).toBe("cerrada");
+    expect(record.closes_on).toBe("2026-06-22");
+    expect(record.closes_at).toBeNull();
+    const row = aidCsv(checked).split("\r\n").find(line => line.startsWith('"bono-andalucia",'))!;
+    expect(row).toContain('"2026-06-22"');
+    expect(row).not.toContain("2026-06-22T");
+    expect(aidDataset(checked).records.find(r => r.id === "bono-catalunya")?.closes_at).toBe("2026-03-13T14:00:00+01:00");
   });
 });

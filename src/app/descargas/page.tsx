@@ -9,9 +9,9 @@ import type { Metadata } from "next";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Descarga de formularios oficiales: padronales, extranjería y Hacienda",
+  title: "Formularios oficiales en PDF: EX-10, EX-15, padrón y 030",
   description:
-    "Formularios oficiales en PDF para empadronarse, extranjería (modelos EX), permiso de viaje de menores, modelo 030 y Registro Civil, con fuente oficial y fecha de verificación de cada archivo.",
+    "Descarga gratis y sin registro formularios oficiales en PDF: modelos EX de extranjería (EX-10, EX-15), padrón, modelo 030 y Registro Civil, con fuente y fecha.",
   path: "/descargas",
   modified: "2026-09-14",
 });
@@ -56,7 +56,7 @@ export default function DescargasPage() {
         ]}
       />
       <Breadcrumbs items={[{ name: "Inicio", path: "/" }, { name: "Descargas", path: "/descargas" }]} />
-      <h1 className="font-display text-4xl text-mossDark">Formularios oficiales para descargar</h1>
+      <h1 className="font-display text-4xl text-mossDark">Formularios oficiales para descargar en PDF: EX-10, EX-15, padrón y 030</h1>
       <p className="text-lg">
         Una selección de {manifest.files.length} formularios y documentos de apoyo oficiales,
         hospedados tal como los publica cada Administración. Cada ficha indica la fuente exacta,
@@ -100,6 +100,12 @@ export default function DescargasPage() {
             <li key={note.slice(0, 40)}>{note}</li>
           ))}
         </ul>
+        <p className="text-sm">
+          <a className="underline" href="https://sede.policia.gob.es/Tasa790_012/ImpresoRellenar">Sede de la Policía: generar la tasa 790, código 012</a>
+          {" · "}
+          <a className="underline" href="https://sede.policia.gob.es/portalCiudadano/_es/tramites_extranjeria_tasas.php">Importes de extranjería en la sede de la Policía</a>
+          . Este impreso no es la tasa del DNI ni la del pasaporte: <a className="underline" href="/dni">el DNI cuesta 12 € y el pasaporte 30 €</a> y se pagan al pedir la <a className="underline" href="/dni/cita-previa">cita del DNI</a> o en la oficina.
+        </p>
       </section>
       <section className="space-y-3">
         <h2 className="font-display text-2xl">Cómo usar estos formularios</h2>

@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
-import { PackIndex } from "@/components/tramites/PackIndex";
+import { PACK_DOCUMENT_HEADINGS, PackIndex } from "@/components/tramites/PackIndex";
 import { pageMetadata } from "@/lib/seo/meta";
 
 export const metadata: Metadata = pageMetadata({
-  title: "DNI 2026: cita previa, renovar, tasas 12 € y MiDNI",
-  description: "Renovar el DNI cuesta 12 €, salvo exención. Consulta los casos gratuitos, cómo pagar y qué documentos preparar antes de pedir cita en el portal oficial.",
+  title: PACK_DOCUMENT_HEADINGS.viaje,
+  description: "Tasa del DNI y del pasaporte 2026: renovar el DNI cuesta 12 € y el pasaporte 30 € (42 € juntos). Gratis con familia numerosa. Documentos y cita previa gratuita.",
   path: "/dni",
   keywords: [],
 });

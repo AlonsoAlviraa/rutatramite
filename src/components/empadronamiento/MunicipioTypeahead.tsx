@@ -1,16 +1,16 @@
 "use client";
 
 import MiniSearch from "minisearch";
-import { useEffect, useId, useMemo, useState } from "react";
-import type { MunicipioIndexEntry } from "@/lib/types";
+import { useId, useMemo, useState } from "react";
+import type { ClientMunicipio } from "@/lib/wizard/clientIndex";
 
 type Props = {
-  index: MunicipioIndexEntry[];
+  index: ClientMunicipio[];
   value: string | null;
   onChange: (ine: string | null) => void;
 };
 
-type Hit = MunicipioIndexEntry & { id?: string };
+type Hit = ClientMunicipio & { id?: string; poblacion?: number };
 
 export function MunicipioTypeahead({ index, value, onChange }: Props) {
   const inputId = useId();
@@ -18,12 +18,10 @@ export function MunicipioTypeahead({ index, value, onChange }: Props) {
   const [q, setQ] = useState("");
   const [open, setOpen] = useState(false);
   const [active, setActive] = useState(0);
-  const [ready, setReady] = useState(false);
-  useEffect(() => setReady(true), []);
   const mini = useMemo(() => {
-    const ms = new MiniSearch<MunicipioIndexEntry>({
-      fields: ["name", "province_name", "ccaa_name", "ine_code"],
-      storeFields: ["ine_code", "name", "province_name", "path", "poblacion"],
+    const ms = new MiniSearch<ClientMunicipio>({
+      fields: ["name", "search_alias", "province_name", "ccaa_name", "ine_code"],
+      storeFields: ["ine_code", "name", "province_name", "path"],
       idField: "ine_code",
       searchOptions: { prefix: true, fuzzy: 0.2 },
     });
@@ -52,7 +50,6 @@ export function MunicipioTypeahead({ index, value, onChange }: Props) {
         id={inputId}
         className="mt-1 w-full rounded border border-sand bg-white px-3 py-2.5"
         value={q}
-        disabled={!ready}
         role="combobox"
         aria-expanded={hits.length > 0}
         aria-controls={hits.length ? listId : undefined}

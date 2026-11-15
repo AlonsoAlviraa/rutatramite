@@ -44,6 +44,9 @@ export function detectCaso(answers: WizardAnswers): { primary: EscenarioSlug; ex
   const registration = answers.tramite === "alta" || answers.tramite === "cambio";
   if (registration && answers.housing === "no-contrato" && primary !== "sin-contrato") extras.push("sin-contrato");
   if (registration && answers.housing === "sin-techo" && primary !== "sin-hogar") extras.push("sin-hogar");
+  if (registration && (answers.housing === "no-contrato" || answers.housing === "sin-papeles")) {
+    extras.push("casa-de-familiar");
+  }
 
   const uniq = extras.filter((s) => s !== primary);
   return { primary, extras: uniq };
@@ -83,7 +86,7 @@ export function buildChecklist(answers: WizardAnswers, municipio: WizardMunicipi
   }
   if (answers.tramite === "renovacion") {
     if (nat === "espanola" || nat === "ue") return ["La renovación padronal cada dos años no corresponde a personas españolas o de la UE/EEE/Suiza. Si has recibido un requerimiento municipal, consulta el procedimiento que indica antes de actuar."];
-    items.push("Comprueba que te corresponde la renovación: afecta a extranjeros no comunitarios sin residencia de larga duración. Esta guía no conoce el tipo de tu autorización; sigue el aviso del ayuntamiento.");
+    items.push("Comprueba que te corresponde la renovación: afecta al grupo ENCSARP, extranjeros no comunitarios sin residencia de larga duración, excluidos los titulares de tarjeta de régimen comunitario. Esta guía no conoce tu régimen de residencia; consulta el aviso del ayuntamiento. Los dos años se cuentan desde el alta o la última renovación expresa.");
     items.push("Prepara la identificación y la solicitud o declaración de renovación que indique tu ayuntamiento. No es una renovación de la TIE ni una nueva alta.");
     if (answers.menores) items.push("Para un menor, consulta cómo debe acreditar su representación quien realiza la renovación.");
     for (const extra of municipio?.procedure_docs?.renovacion ?? []) items.push(`Peculiaridad local (${municipio!.name}): ${extra}`);
@@ -94,9 +97,9 @@ export function buildChecklist(answers: WizardAnswers, municipio: WizardMunicipi
   items.push("Hoja padronal o solicitud del ayuntamiento, firmada por todos los mayores de edad que se inscriben.");
 
   if (nat === "espanola") {
-    items.push("Documento nacional de identidad en vigor (mayores de 14 años) o pasaporte. Menores: libro de familia o certificado de nacimiento, y DNI si lo tienen.");
+    items.push("Desde los 14 años, DNI en vigor. El pasaporte español se admite en los supuestos previstos para residentes en el extranjero hasta obtener el DNI. Por debajo de 14 años: libro de familia o certificado de nacimiento si carecen de los documentos de identidad previstos, y DNI si lo tienen.");
   } else if (nat === "ue") {
-    items.push("Pasaporte o documento nacional de identidad del país de la UE/EEE/Suiza. Certificado de registro de ciudadano de la Unión si ya lo tienes (no es un filtro de extranjería para el alta).");
+    items.push("Pasaporte o documento nacional de identidad en vigor del país de la UE/EEE/Suiza, junto con el certificado de registro con NIE si dispones de él. El padrón acredita residencia efectiva, no concede residencia legal.");
   } else if (nat === "resto") {
     if (nie === false) {
       items.push("Pasaporte en vigor. La TIE no es un requisito estatal para el alta: el artículo 15 de la Ley 7/1985 obliga a inscribir la residencia real. El documento identifica; no filtra.");
@@ -107,22 +110,24 @@ export function buildChecklist(answers: WizardAnswers, municipio: WizardMunicipi
     items.push("Documento de identidad en vigor según tu nacionalidad (DNI, documento UE, TIE o pasaporte).");
   }
 
+  items.push("Los documentos caducados requieren la solicitud de renovación en los términos de las instrucciones padronales. Existen otros documentos admitidos con condiciones específicas; consulta la guía de identidad correspondiente si tu caso no encaja en esta lista.");
+
   if (answers.housing === "propietario") {
     items.push("Escritura, nota simple o último recibo de IBI, con referencia catastral cuando exista.");
   } else if (answers.housing === "contrato") {
-    items.push("Contrato de alquiler completo, firmado por ambas partes. Algunos ayuntamientos piden el último recibo: solo si esa sede lo publica.");
+    items.push("Contrato vigente de alquiler de vivienda habitual y documentación de pago. Confirma los documentos del procedimiento municipal; si faltan títulos, puede comprobarse la residencia por otros medios.");
   } else if (answers.housing === "sin-techo") {
-    items.push("Acude a Servicios Sociales del municipio. El padrón no puede quedar bloqueado por no tener techo: informe social o domicilio de referencia que fije SS.SS.");
+    items.push("Acude a Servicios Sociales del municipio. Para un domicilio de referencia deben conocer tu residencia habitual, cumplir las condiciones de integración o coordinación pública, indicar la dirección y comprometerse a intentar las notificaciones. El informe social no sustituye por sí solo la identificación.");
   } else {
-    items.push("Autorización firmada del titular de la vivienda + documento del titular + prueba de que el titular ocupa esa casa (su padrón, escritura o contrato). Preferible el modelo municipal si existe.");
+    items.push("Si ya hay personas empadronadas, la autorización debe firmarla un adulto ya inscrito en el domicilio que disponga de título de posesión efectiva. Acredita ambas condiciones y usa el modelo municipal cuando corresponda. Si no puedes obtener autorización, solicita comprobación de tu residencia real.");
   }
 
   if (answers.menores) {
-    items.push("Documentación de cada menor (libro de familia o nacimiento, DNI si lo tiene) y consentimiento del otro progenitor, resolución judicial o declaración responsable de los anexos INE.");
+    items.push("Identificación de cada menor según edad y nacionalidad; por debajo de 14 años se admite libro de familia o certificado de nacimiento si no dispone de los documentos previstos. Acredita representación y los consentimientos o autorización judicial que correspondan. La custodia exclusiva no sustituye por sí sola el consentimiento: los anexos I y II exigen sus supuestos concretos. Consulta también las actuaciones permitidas desde los 16 años.");
   }
 
   if (answers.tramite === "cambio") {
-    items.push("El cambio de domicilio se pide en el ayuntamiento del nuevo domicilio. La baja en origen la coordina el INE; no es un trámite previo que debas cerrar tú.");
+    items.push("Dentro del mismo municipio solicita cambio de domicilio. Si te trasladas a otro municipio de España, solicita el alta en destino: la coordinación padronal comunica la baja de origen, sin una baja previa que debas tramitar tú. Si te corresponde renovación bienal, el cambio solo la incluye cuando se realiza también la renovación expresa.");
   }
 
   const localDocs = municipio?.procedure_docs?.[answers.tramite ?? "alta"] ?? (answers.tramite === "alta" ? municipio?.docs_extra : undefined);

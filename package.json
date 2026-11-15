@@ -3,6 +3,13 @@
   "version": "0.1.0",
   "private": true,
   "description": "RutaTrámite — guía ciudadana de empadronamiento en municipios de España",
+  "browserslist": [
+    "chrome >= 87",
+    "edge >= 88",
+    "firefox >= 78",
+    "safari >= 14",
+    "not dead"
+  ],
   "scripts": {
     "dev": "next dev",
     "build": "next build",
@@ -12,6 +19,7 @@
     "test:e2e": "playwright test",
     "data:build": "python scripts/build_municipios.py",
     "sitemaps": "python scripts/build_sitemaps.py",
+    "indexnow": "node scripts/ping-indexnow.mjs",
     "audit:seo": "python scripts/audit_discoverability.py",
     "audit:axe": "python scripts/audit_browser_axe.py --output docs/audit-axe.json",
     "audit:links": "python scripts/audit_links.py",

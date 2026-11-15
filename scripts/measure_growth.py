@@ -44,7 +44,7 @@ def main():
     args=ap.parse_args()
     now=datetime.now(timezone.utc)
     end=args.end or now.date()
-    report={'checked_at':now.isoformat(),'scope':'Google web organic, one property; Search Console calendar dates are Pacific Time. Provisional figures do not prove the goal.','previous_turn':'progress: published citable resources, navigation and verified audits; traffic objective remains unproven.'}
+    report={'checked_at':now.isoformat(),'scope':'Google web organic, one property; Search Console calendar dates are Pacific Time. Provisional figures do not prove the goal.'}
     try:
         auth={'Authorization':'Bearer '+gsc_refresh()}
         def request(url,payload=None):

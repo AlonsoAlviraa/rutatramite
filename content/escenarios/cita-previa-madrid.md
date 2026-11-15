@@ -22,7 +22,7 @@ Si no tienes claro qué documento te han pedido, revisa la diferencia entre [vol
 1. Abre la ficha municipal enlazada arriba y localiza «Cómo realizar el trámite».
 2. En la opción presencial, pulsa «Cita previa para Padrón».
 3. Revisa la gestión y las oficinas que ofrece el sistema para ella. Elige una fecha a la que puedas acudir.
-4. Completa los datos solicitados y confirma la reserva.
+4. Completa los datos solicitados y confirma la reserva a nombre de la persona mayor de edad que vaya a intervenir en el trámite.
 5. Guarda el justificante con oficina, dirección, fecha y gestión. Comprueba esos datos antes de desplazarte.
 
 También puedes consultar los canales telefónicos y de chat que publica la ficha municipal. RutaTrámite no reserva citas ni consulta disponibilidad en tiempo real.
@@ -43,11 +43,13 @@ Usa el apartado «Documentación» y los formularios de la sede. Madrid ofrece a
 - Autorizaciones, representación y documentos de menores cuando correspondan.
 - Declaración relativa a personas inscritas que ya no viven allí, si es tu caso.
 
+Qué es la hoja padronal, quién la firma y qué documentos la acompañan: [formulario de empadronamiento en Madrid](/empadronarse/formulario-empadronamiento-madrid).
+
 No prepares el expediente solo con una lista nacional: los detalles de Madrid están en su ficha. Puedes orientarte con nuestras guías de [contrato propio](/empadronarse/con-contrato) o [sin contrato propio](/empadronarse/sin-contrato).
 
 ## Alternativa por internet y problemas de disponibilidad
 
-La tramitación electrónica requiere identificación admitida por la sede. Madrid advierte que no se debe mantener el mismo trámite por internet y presencialmente a la vez. Si ya lo has iniciado en línea, consulta su estado y las instrucciones municipales antes de abrir otra vía.
+La tramitación electrónica requiere identificación admitida por la sede. Si hacen falta consentimientos, las personas que deben aportarlos disponen de **5 días naturales desde la presentación de la solicitud**. Madrid indica que, si faltan al terminar ese plazo, se cancela la solicitud por estar incompleta. Revisa su estado y que se hayan prestado los consentimientos. Madrid advierte que no se debe mantener el mismo trámite por internet y presencialmente a la vez. Si ya lo has iniciado en línea, consulta su estado y las instrucciones municipales antes de abrir otra vía.
 
 Si no aparecen huecos, revisa otras oficinas habilitadas y los canales de ayuda oficiales. No hay una hora de apertura de citas comprobada que podamos recomendar. Una captura de «sin disponibilidad» puede servir para explicar la incidencia, pero no equivale a haber presentado el alta.
 

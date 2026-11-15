@@ -53,6 +53,18 @@ def totals(rows):
     impressions=sum(r['impressions'] for r in rows); clicks=sum(r['clicks'] for r in rows)
     return {'reported_rows':len(rows),'impressions':impressions if rows else None,'clicks':clicks if rows else None,'ctr':clicks/impressions if impressions else None,'no_rows_means':'no reported data; not proof of zero demand' if not rows else None}
 
+def measurement_limits(end):
+    timing = ('All current finalized rows predate the September 14 releases.' if end < date(2026,9,14)
+              else 'The reporting window overlaps the September 14 releases; this observation does not isolate their effect.')
+    return [
+        'GSC returns reported top rows, not all queries or market search volumes. Pagination does not recover anonymized queries.',
+        'Missing dates and empty historical windows are unknown, not fabricated traffic zeros.',
+        'Upstream low-CTR potential_clicks is a 5% CTR scenario, not a forecast.',
+        'Quick-win intent weighting disabled: English commercial keywords do not fit this Spanish public-information site.',
+        'This run reads GSC only. It does not verify GA4, private aggregate event counts, downloads or completed official procedures.',
+        timing + ' No causal before/after result can be established by this report.',
+    ]
+
 def main():
     ap=argparse.ArgumentParser(); ap.add_argument('--output-dir',default='docs/seo-workflow'); args=ap.parse_args()
     now=datetime.now(timezone.utc); stamp=now.strftime('%Y%m%dT%H%M%SZ')
@@ -83,7 +95,7 @@ def main():
     countries=service.fetch({'dimensions':['country']})['rows']
     branded=[r for r in keywords if BRAND.search(r['keyword'])]
     unbranded=[r for r in keywords if not BRAND.search(r['keyword'])]
-    report={'checked_at':now.isoformat(),'property':SITE,'upstream':lock,'window':{'start':str(start),'end':str(end),'days':90,'data_state':'final','timezone':'America/Los_Angeles'},'current':totals(current['rows']),'previous_90_days':totals(previous['rows']),'previous_year_same_dates':totals(last_year['rows']),'keywords':keywords,'brand_split':{'branded':branded,'nonbranded':unbranded,'note':'Only disclosed query rows; omitted/anonymized queries are not assigned to either group.'},'quick_wins':quick_wins,'low_ctr_candidates':low_ctr,'pages':pages,'query_page_rows':query_pages,'devices':devices,'countries':countries,'limitations':['GSC returns reported top rows, not all queries or market search volumes. Pagination does not recover anonymized queries.','Missing dates and empty historical windows are unknown, not fabricated traffic zeros.','Upstream low-CTR potential_clicks is a 5% CTR scenario, not a forecast.','Quick-win intent weighting disabled: English commercial keywords do not fit this Spanish public-information site.','No GA4 or visitor event implementation found in the source inspection; downloads and official-site clicks are not measured conversions.','All current finalized rows predate the September 14 releases; no before/after causal result can be established today.'],'paid_api_calls':0,'evidence_file':'gsc-evidence.json'}
+    report={'checked_at':now.isoformat(),'property':SITE,'upstream':lock,'window':{'start':str(start),'end':str(end),'days':90,'data_state':'final','timezone':'America/Los_Angeles'},'current':totals(current['rows']),'previous_90_days':totals(previous['rows']),'previous_year_same_dates':totals(last_year['rows']),'keywords':keywords,'brand_split':{'branded':branded,'nonbranded':unbranded,'note':'Only disclosed query rows; omitted/anonymized queries are not assigned to either group.'},'quick_wins':quick_wins,'low_ctr_candidates':low_ctr,'pages':pages,'query_page_rows':query_pages,'devices':devices,'countries':countries,'limitations':measurement_limits(end),'paid_api_calls':0,'evidence_file':'gsc-evidence.json'}
     (output/'gsc-evidence.json').write_text(json.dumps(service.evidence,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     (output/'seomachine-gsc.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     (ROOT/args.output_dir/'latest-seomachine.json').write_text(json.dumps({'directory':str(output),'report':str(output/'seomachine-gsc.json')},indent=2)+'\n',encoding='utf-8')

@@ -1,7 +1,7 @@
 """Bundle build inputs, without dependencies, outputs or environment secrets."""
 from pathlib import Path
 import hashlib,json,tarfile,tempfile
-from release_inputs import ROOT,RECORD,fingerprint
+from release_inputs import ROOT,RECORD,fingerprint,release_skipped
 
 inputs=fingerprint()
 assert inputs==json.loads(RECORD.read_text()),'Inputs changed'
@@ -11,7 +11,7 @@ roots=['src','data','content','public','messages','tests','scripts',
 files=['package.json','package-lock.json','next.config.ts','tailwind.config.ts',
        'postcss.config.mjs','tsconfig.json','next-env.d.ts','vitest.config.ts','playwright.config.ts']
 def include(info):
-    if any(part in ('__pycache__','_drafts') for part in Path(info.name).parts): return None
+    if release_skipped(Path(info.name)): return None
     return info
 with tarfile.open(target,'w:gz') as archive:
     for name in roots+files: archive.add(ROOT/name,arcname=name,filter=include)

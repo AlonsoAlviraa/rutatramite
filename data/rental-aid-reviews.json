@@ -24,9 +24,9 @@
     "source": { "href": "https://sede.gobiernodecanarias.org/sede/tramites/7410", "label": "Canarias: procedimiento 7410" }
   },
   {
-    "id": "bono-cantabria-2025", "territory": "Cantabria", "territorySlug": "cantabria", "name": "Bono Alquiler Joven de Cantabria: segunda convocatoria", "phase": "cerrada", "checkedAt": "2026-09-14",
-    "deadline": "La segunda convocatoria admitió solicitudes del 26 de mayo al 28 de julio de 2025.",
-    "summary": "Referencia de la Orden FOM/7/2025. Los periodos mensuales para entregar recibos pertenecen a la justificación de expedientes. No se acredita una apertura nueva de 2026 con esta ficha.",
+    "id": "bono-cantabria-2025", "territory": "Cantabria", "territorySlug": "cantabria", "name": "Bono Alquiler Joven de Cantabria: segunda convocatoria", "phase": "cerrada", "checkedAt": "2026-09-16",
+    "deadline": "Convocatoria cerrada. La Orden FOM/12/2025 fija del 26 de mayo al 28 de julio de 2025; el campo de cierre de la ficha oficial muestra el 29 de julio.",
+    "summary": "La ficha contiene las dos fechas de cierre. Si necesitas acreditar la presentación en el último día, consulta el cómputo aplicable al órgano gestor y conserva el registro. Los periodos para entregar recibos son de justificación; esta ficha no acredita una apertura nueva de 2026.",
     "source": { "href": "https://sede.cantabria.es/sede/catalogo-de-tramites/convocatoria/2-convocatoria-bono-alquiler-joven-orden-fom-7-2025-real-decreto-42-2022/2328/pdf/febe5f2bc23678f1a0532eb4be89b88eb55ec80b788fe8eaef510c5e73d36e5a", "label": "Cantabria: ficha oficial de la segunda convocatoria (PDF)" }
   },
   {

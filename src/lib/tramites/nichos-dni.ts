@@ -126,14 +126,14 @@ export const DNI_NICHOS_GUIDES: Guide[] = [
   },
   {
     id: "clones",
-    reviewedAt: "2026-09-14",
-    sources: [{ href: "https://www.interior.gob.es/opencms/es/servicios-al-ciudadano/tramites-y-gestiones/tasas/dni/", label: "Interior: tasa y pago oficial del DNI" }, { href: "https://www.interior.gob.es/opencms/es/servicios-al-ciudadano/tramites-y-gestiones/dni/cita-previa/", label: "Interior: canales oficiales de cita" }],
+    reviewedAt: "2026-09-16",
+    sources: [{ href: "https://www.incibe.es/ciudadania/ayuda/reporte-de-fraude", label: "INCIBE: ayuda y reporte de un posible fraude" }, { href: "https://www.interior.gob.es/opencms/es/servicios-al-ciudadano/tramites-y-gestiones/tasas/dni/", label: "Interior: tasa y pago oficial del DNI" }, { href: "https://www.interior.gob.es/opencms/es/servicios-al-ciudadano/tramites-y-gestiones/dni/cita-previa/", label: "Interior: canales oficiales de cita" }],
     pack: "viaje",
     path: "/dni/paginas-clon-cita",
     h1: "Páginas clon de la cita del DNI: cómo evitarlas",
     title: "Páginas clon de la cita del DNI: cómo evitarlas",
     description:
-      "Cómo distinguir la web oficial de la cita (citapreviadnie.es) de los clones que cobran, cómo reclamar lo pagado y qué hacer si ya diste tus datos.",
+      "Comprueba el dominio de la cita del DNI y distingue reserva gratuita, tasa oficial e intermediación privada. Qué revisar ante un cobro o una posible suplantación.",
     lead:
       "Reserva en citapreviadnie.es, enlazada desde Interior, o consulta el 060. La reserva es gratuita, pero la tasa del documento puede pagarse anticipadamente en el portal oficial. Un intermediario de pago no es la Administración; que cobre no demuestra por sí solo una suplantación. Comprueba el dominio, quién presta el servicio y qué concepto te cobran.",
     cta: { href: CITA_DNI_URL, label: "Portal oficial (gratuito)" },
@@ -150,7 +150,7 @@ export const DNI_NICHOS_GUIDES: Guide[] = [
           [
             "Dominio exacto: citapreviadnie.es, sin adornos. Si dudas, entra desde interior.gob.es o llama al 060.",
             "Comprueba el concepto: reservar cita es gratuito; la tasa del documento admite pago telemático oficial.",
-            "Ojo también con los SMS y correos que anuncian huecos a cambio de suscripción: son el mismo negocio.",
+            "Si recibes un aviso por SMS o correo, accede al portal oficial por tu cuenta. Comprueba remitente, destino y condiciones de una posible suscripción; no atribuyas todos los avisos al mismo servicio ni a una suplantación.",
           ],
         ],
       },
@@ -158,12 +158,12 @@ export const DNI_NICHOS_GUIDES: Guide[] = [
         id: "reclamar",
         title: "Si ya pagaste: cómo reclamar",
         paragraphs: [
-          "Conserva la página, las condiciones del servicio y el justificante de pago. Comprueba la reserva en el portal oficial. Si el cargo no fue autorizado o el servicio no coincide con lo contratado, explica los hechos reales a tu banco y consulta cómo reclamar; no se garantiza una devolución. Si sospechas una suplantación o has entregado documentos a una web fraudulenta, contacta con la Policía y con tu banco para valorar las medidas pertinentes.",
+          "Conserva la página, las condiciones del servicio y el justificante de pago. Comprueba la reserva en el portal oficial. Si el cargo no fue autorizado o el servicio no coincide con lo contratado, explica los hechos reales a tu banco y consulta cómo reclamar; no se garantiza una devolución. Si sospechas una suplantación o has entregado documentos a una web fraudulenta, contacta con la Policía y con tu banco para valorar las medidas pertinentes. INCIBE permite comunicar el incidente y ofrece orientación gratuita en el 017; aportar un reporte no garantiza recuperar el dinero ni sustituye una denuncia.",
         ],
       },
       {
         id: "bots",
-        title: "Y los bots de Telegram",
+        title: "Servicios externos de avisos y reserva",
         paragraphs: [
           "Comprueba la disponibilidad directamente en el portal oficial o consulta el 060. Esta guía no acredita un horario de publicación de citas ni valida servicios externos de alertas o reserva.",
         ],
@@ -264,14 +264,14 @@ export const DNI_NICHOS_GUIDES: Guide[] = [
   },
   {
     id: "caducado-multa",
-    reviewedAt: "2026-09-14",
-    sources: [{ href: "https://www.boe.es/buscar/act.php?id=BOE-A-2015-3442", label: "BOE: identificación e infracciones, artículos 16, 36, 37 y 39" }],
+    reviewedAt: "2026-09-16",
+    sources: [{ href: "https://www.boe.es/eli/es/rd/2025/04/01/255/con", label: "BOE: DNI, obligación de renovar y plazo ordinario" }, { href: "https://www.interior.gob.es/opencms/es/servicios-al-ciudadano/tramites-y-gestiones/tasas/dni/", label: "Interior: tasa y exenciones del DNI" }, { href: "https://www.boe.es/buscar/act.php?id=BOE-A-2015-3442", label: "BOE: obligaciones, identificación e infracciones, artículos 9, 16, 36, 37 y 39" }],
     pack: "viaje",
     path: "/dni/caducado-multa",
     h1: "Multa por DNI caducado: cuándo te la ponen",
     title: "Multa por DNI caducado: cuándo te la ponen",
     description:
-      "Llevar el DNI caducado no se multa por sí solo; lo que se sanciona es negarte a identificarte ante la Policía: de 601 a 30.000 € (LO 4/2015). Cifras y matices.",
+      "Distingue obligación de renovar el DNI, identificación policial y conductas sancionables. Revisa los hechos y la norma antes de atribuir una multa a la caducidad.",
     lead:
       "La caducidad del DNI no equivale por sí misma a negarse a una identificación policial. La Ley Orgánica 4/2015 distingue las comprobaciones de identidad de conductas sancionables como la negativa a identificarse o aportar datos falsos. Si recibes una propuesta de sanción, revisa los hechos y el artículo concreto que cita.",
     cta: { href: CITA_DNI_URL, label: "Pedir cita para renovar" },
@@ -279,24 +279,26 @@ export const DNI_NICHOS_GUIDES: Guide[] = [
     sections: [
       {
         id: "cifras",
-        title: "Las cifras, sin mitos",
+        title: "Obligaciones y conductas sancionables",
         paragraphs: [
-          "El artículo 36.6 recoge la negativa a identificarse a requerimiento de la autoridad y aportar datos falsos o inexactos, entre otras conductas. El artículo 39 establece multas de 601 a 30.000 euros para las infracciones graves. El artículo 37.11 considera negligencia en la custodia la tercera y posteriores pérdidas o extravíos en un año; las infracciones leves se sancionan con 100 a 600 euros. No se aplica esa regla automáticamente a cualquier pérdida, deterioro o documento caducado.",
+          "La Ley Orgánica 4/2015 obliga a mantener el DNI en vigor y custodiarlo con diligencia; el artículo 8 del RD 255/2025 obliga a renovarlo al caducar. No confundas esa obligación con una multa automática de una cuantía fija por cada día de retraso. La notificación debe permitir identificar los hechos y la infracción que se imputa.",
+          "El artículo 36.6 contempla, entre otras conductas, negarse a la identificación requerida o aportar datos falsos o inexactos en ese proceso, cuando no constituya delito. Las infracciones graves se sancionan con 601 a 30.000 euros.",
+          "No son las únicas infracciones documentales: el artículo 37.10 contempla incumplir la obligación de obtener la documentación legalmente exigida y omitir negligentemente la denuncia de su pérdida o sustracción. El 37.11 considera negligencia en la custodia la tercera y posteriores pérdidas o extravíos en un año. Las infracciones leves se sancionan con 100 a 600 euros. No apliques automáticamente esos supuestos a cualquier DNI caducado.",
         ],
       },
       {
         id: "practica",
-        title: "Lo que te vas a encontrar de verdad",
+        title: "Vigencia, trámites y renovación",
         paragraphs: [
           "Comprueba los documentos aceptados en cada trámite y trayecto. Para problemas con una cuenta bancaria, consulta la guía específica: la caducidad no justifica por sí sola cualquier restricción. La renovación ordinaria del DNI puede solicitarse dentro de sus últimos 180 días de vigencia; revisa la tasa y las exenciones de tu caso.",
         ],
-        lists: [["Tasa de renovación del DNI: 12 € (2026).", "Pasaporte: 30 €.", "La cita: gratuita, solo en citapreviadnie.es."]],
+        lists: [["Tasa de renovación del DNI: 12 € (2026).", "Pasaporte: 30 €.", "Reserva de cita gratuita en citapreviadnie.es o por el 060; la llamada tiene coste."]],
       },
       {
         id: "renovar",
         title: "La opción más segura: renovar",
         paragraphs: [
-          "La renovación con DNI caducado existe, no lleva recargo y usa el mismo circuito que cualquier renovación: cita en citapreviadnie.es, foto reciente, el documento anterior y la tasa. Puedes renovar en cualquier oficina de expedición del territorio nacional, no necesariamente en tu provincia, lo que en épocas de atasco abre el abanico de municipios cercanos. Si la caducidad coincide con un viaje inminente, la guía de DNI urgente sin cita explica los límites de la atención excepcional y cómo consultar a la unidad de documentación.",
+          "Pide cita para renovar y comprueba la documentación, tasa y exenciones de tu caso. La tasa publicada de renovación no establece un recargo por la antigüedad de la caducidad; eso no resuelve por sí solo una actuación sancionadora distinta. El resguardo de cita tampoco renueva la vigencia del documento. Si tienes un viaje próximo, consulta la guía de DNI urgente y la unidad de documentación sin presuponer atención inmediata.",
           "El artículo 16 permite comprobar la identidad por distintos medios en los supuestos legales. Colabora con el requerimiento y explica qué documentación tienes. Esta guía no puede garantizar el resultado de una actuación policial ni sustituye la revisión de una notificación concreta y sus plazos de alegación.",
         ],
       },
@@ -304,8 +306,8 @@ export const DNI_NICHOS_GUIDES: Guide[] = [
   },
   {
     id: "caducado-banco",
-    reviewedAt: "2026-09-14",
-    sources: [{ href: "https://clientebancario.bde.es/pcb/en/menu-horizontal/podemosayudarte/criterios/medidas-restrictivas-por-falta-de-documentacion-e-informacion.html", label: "Banco de España: proporcionalidad de las restricciones y DNI caducado" }, { href: "https://clientebancario.bde.es/pcb/es/menu-horizontal/productosservici/cuentasdepositos/cuentascorriente/guia-textual/vidacuenta/Bloqueo_de_la_cuenta.html", label: "Banco de España: causas del bloqueo de cuentas" }],
+    reviewedAt: "2026-09-16",
+    sources: [{ href: "https://www.bde.es/f/webbe/SES/Secciones/Publicaciones/PublicacionesAnuales/Compendio/26/CCBPBAbril2026.pdf#page=49", label: "Banco de España: compendio de abril de 2026, páginas 49–50" }, { href: "https://clientebancario.bde.es/pcb/es/menu-horizontal/productosservici/cuentasdepositos/cuentascorriente/guia-textual/vidacuenta/Bloqueo_de_la_cuenta.html", label: "Banco de España: causas del bloqueo de cuentas" }],
     pack: "viaje",
     path: "/dni/caducado-banco",
     h1: "DNI caducado en el banco: actualización y límites del bloqueo",
@@ -313,7 +315,7 @@ export const DNI_NICHOS_GUIDES: Guide[] = [
     description:
       "Qué comprobar si el banco solicita renovar tu identificación. El Banco de España distingue la caducidad del DNI de otras causas de restricción.",
     lead:
-      "Atiende las solicitudes de actualización de identidad de tu banco y pide que te expliquen cualquier restricción. El Banco de España considera desproporcionado restringir la operativa solo por un DNI caducado, salvo razones justificadas, como no poder acreditar la identidad del cliente. La respuesta depende de los hechos y de la documentación solicitada.",
+      "Atiende las solicitudes de actualización de identidad de tu banco y pide que te expliquen cualquier restricción. El compendio de buenas prácticas del Banco de España considera desproporcionado un bloqueo que cause una imposibilidad generalizada de operar por la caducidad del documento de identificación, salvo que la entidad justifique expresamente que la identidad puede resultar insuficientemente acreditada por el tiempo transcurrido u otras circunstancias. La respuesta depende de los hechos y de la documentación solicitada.",
     cta: { href: CITA_DNI_URL, label: "Pedir cita (oficial)" },
     related: relatedDni,
     sections: [
@@ -321,7 +323,7 @@ export const DNI_NICHOS_GUIDES: Guide[] = [
         id: "porque",
         title: "Por qué te lo hacen",
         paragraphs: [
-          "El banco debe identificar a sus clientes y puede solicitar información para cumplir sus obligaciones de prevención de blanqueo. Desatender reiteradamente los requerimientos puede justificar restricciones, que deben valorarse con proporcionalidad. La caducidad por sí sola no equivale a incumplir todas esas obligaciones ni convierte en correcto cualquier bloqueo.",
+          "El banco debe identificar a sus clientes y puede solicitar información para cumplir sus obligaciones de prevención de blanqueo. Cuando las restricciones se basan exclusivamente en desatender requerimientos y no se indican otros elementos significativos de riesgo, el compendio exige proporcionalidad: intensidad de las medidas, plazos y circunstancias de la persona. Considera buena práctica comunicar con claridad lo solicitado y las consecuencias, con antelación razonable. La caducidad por sí sola no equivale a incumplir todas esas obligaciones ni convierte en correcto cualquier bloqueo.",
         ],
       },
       {
@@ -335,7 +337,7 @@ export const DNI_NICHOS_GUIDES: Guide[] = [
         id: "ya-bloqueado",
         title: "Si ya te han bloqueado",
         paragraphs: [
-          "Pide una explicación del motivo, de las operaciones afectadas y de cómo subsanar lo requerido. Conserva las comunicaciones y los justificantes de entrega. Si discrepas, consulta el servicio de atención al cliente de la entidad y los cauces de reclamación del Banco de España. No presupongas que toda restricción es correcta o que presentar un resguardo resuelve cualquier causa.",
+          "Pide una explicación del motivo, de las operaciones afectadas y de cómo subsanar lo requerido. La información que la entidad pueda comunicar tiene límites en supuestos justificados de confidencialidad u orden público. Conserva las comunicaciones y los justificantes de entrega. Si discrepas, consulta el servicio de atención al cliente de la entidad y los cauces de reclamación del Banco de España. No presupongas que toda restricción es correcta o que presentar un resguardo resuelve cualquier causa.",
         ],
       },
     ],
@@ -496,12 +498,13 @@ export const DNI_NICHOS_GUIDES: Guide[] = [
     h1: "Renovar el pasaporte antes de que caduque",
     title: "Con cuánta antelación renovar el pasaporte",
     description:
-      "Cuándo conviene renovar el pasaporte antes de su caducidad, la regla de los 6 meses de validez del destino y qué pasa con la validez restante. Tasa 30 €.",
+      "Renovación del pasaporte en sus últimos 12 meses: validez del nuevo documento, duplicados y requisitos de entrada que debes comprobar según el destino.",
     lead:
       `Puedes solicitar un nuevo pasaporte con la validez ordinaria cuando el anterior está en sus últimos ${PASAPORTE_RENOVACION_MESES} meses de vigencia. Existen supuestos excepcionales que deben acreditarse. Antes de viajar, comprueba los requisitos del destino y de los países de tránsito.`,
-    reviewedAt: "2026-09-14",
+    reviewedAt: "2026-09-16",
     sources: [
       { label: "Interior: validez, renovación y sustitución del pasaporte", href: "https://www.interior.gob.es/opencms/es/servicios-al-ciudadano/tramites-y-gestiones/pasaporte/validez/" },
+      { label: "Interior: tasa y exención del pasaporte", href: "https://www.interior.gob.es/opencms/es/servicios-al-ciudadano/tramites-y-gestiones/tasas/pasaporte/index.html" },
       { label: "BOE: pago telemático de las tasas", href: "https://www.boe.es/buscar/doc.php?id=BOE-A-2017-1206" },
       { label: "Exteriores: recomendaciones de viaje por país", href: "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx" },
     ],
@@ -510,9 +513,17 @@ export const DNI_NICHOS_GUIDES: Guide[] = [
     sections: [
       {
         id: "regla",
-        title: "La regla que de verdad importa: la del destino",
+        title: "Comprueba la validez exigida por el destino",
         paragraphs: [
           "La validez exigida para entrar en otro país depende del destino y de tu situación. Comprueba también el tránsito en la información oficial de Exteriores y de las autoridades de destino. No hay una regla de seis meses que permita resolver todos los itinerarios.",
+        ],
+      },
+      {
+        id: "vigencia",
+        title: "La vigencia del nuevo pasaporte depende del motivo",
+        paragraphs: [
+          "En una renovación dentro de los últimos doce meses, el nuevo pasaporte tiene la validez ordinaria por edad: dos años antes de los cinco, cinco años desde los cinco hasta antes de los treinta y diez desde los treinta, con las limitaciones legales que correspondan.",
+          "No todas las sustituciones funcionan igual. Por pérdida o robo, el primer duplicado conserva la caducidad anterior; también la conserva la libreta que sustituye a otra con las páginas agotadas. Interior exceptúa ambos casos cuando el documento está en su último año: se expide con validez normal. Si hay visados vigentes en la libreta agotada, consulta al consulado que los concedió cómo proceder.",
         ],
       },
       {
@@ -524,7 +535,7 @@ export const DNI_NICHOS_GUIDES: Guide[] = [
       },
       {
         id: "calendario",
-        title: "El calendario del viajero organizado",
+        title: "Prepara el viaje y los documentos de cada menor",
         paragraphs: [
           "Tener más de seis meses de vigencia no acredita que cumplas todos los requisitos de entrada. Revisa visado o autorización electrónica, nacionalidad, motivo del viaje y tránsito en las fuentes del destino. Interior contempla una nueva expedición excepcional cuando las exigencias de validez del país se justifican; aporta los documentos que acrediten tu caso.",
           "Revisa el documento de cada menor por separado. La validez ordinaria del pasaporte es de dos años para menores de cinco años y de cinco años desde los cinco hasta antes de cumplir treinta. Consulta la documentación y los consentimientos necesarios antes de reservar la cita.",

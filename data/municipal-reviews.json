@@ -84,6 +84,7 @@
     "peculiaridades": [
       "La sede exige cita para la atención presencial en sus registros. El enlace específico de alta electrónica devolvió contenido retirado; no se acredita por ello ese canal para el alta ordinaria. La ficha general conserva la documentación."
     ],
+    "fee_public_note": "La ficha de padrón del Ayuntamiento de A Coruña no publica un importe de tasa del alta.",
     "last_verified": "2026-09-14",
     "oficinas": [],
     "evidence": {
@@ -121,6 +122,7 @@
     "peculiaridades": [
       "Granada admite solicitud en línea con certificado y presencial con cita. La ficha aplica la misma documentación al cambio de domicilio."
     ],
+    "fee_public_note": "La sede del alta en Granada no publica un importe de tasa. Describe la cita presencial y la solicitud en línea con certificado.",
     "review_note": "Granada admite solicitud en línea con certificado y presencial con cita. La ficha aplica la misma documentación al cambio de domicilio.",
     "reviewed_on": "2026-09-14",
     "last_verified": "2026-09-14",
@@ -164,6 +166,7 @@
     "peculiaridades": [
       "Madrid permite el alta electrónica con identificación o presencial con cita. No se deben tramitar simultáneamente ambas vías. Los consentimientos electrónicos deben aportarse en cinco días naturales."
     ],
+    "fee_public_note": "La ficha de altas y cambios del Ayuntamiento de Madrid no publica un importe de tasa.",
     "review_note": "Madrid permite el alta electrónica con identificación o presencial con cita. No se deben tramitar simultáneamente ambas vías. Los consentimientos electrónicos deben aportarse en cinco días naturales.",
     "reviewed_on": "2026-09-14",
     "last_verified": "2026-09-14",
@@ -206,6 +209,7 @@
     "peculiaridades": [
       "La ficha específica de Málaga describe entrega presencial de alta y cambio en OMAC o Gestión Tributaria. La página general también menciona sede electrónica; no se ha confirmado aquí una solicitud de alta electrónica completa."
     ],
+    "fee_public_note": "El anexo de documentación del alta en Málaga no publica un importe de tasa. La hoja padronal, la identificación y la prueba de vivienda están en ese anexo.",
     "review_note": "La ficha específica de Málaga describe entrega presencial de alta y cambio en OMAC o Gestión Tributaria. La página general también menciona sede electrónica; no se ha confirmado aquí una solicitud de alta electrónica completa.",
     "reviewed_on": "2026-09-14",
     "last_verified": "2026-09-14",
@@ -238,6 +242,7 @@
   "30030": {
     "reviewed_on": "2026-09-14",
     "review_note": "El aviso municipal permite presentar altas en las oficinas de información y registro desde septiembre de 2024, con cita si se desea. La ficha también ofrece presentación electrónica; el 010 es un canal de información.",
+    "fee_public_note": "La ficha de alta del Ayuntamiento de Murcia indica que el coste es gratuito y no publica un importe de tasa.",
     "confidence": "official",
     "source_urls": [
       "https://sede.murcia.es/ficha-procedimiento/3662",
@@ -331,6 +336,7 @@
       "Vigo atiende sin cita hasta agotar los turnos disponibles; también informa sobre cita por el 010. Las solicitudes por registro o internet se verifican antes de comunicar el alta."
     ],
     "review_note": "Vigo atiende sin cita hasta agotar los turnos disponibles; también informa sobre cita por el 010. Las solicitudes por registro o internet se verifican antes de comunicar el alta.",
+    "fee_public_note": "La ficha de alta del Ayuntamiento de Vigo no publica un importe de tasa.",
     "reviewed_on": "2026-09-14",
     "last_verified": "2026-09-14",
     "confidence": "official",
@@ -378,6 +384,7 @@
     "peculiaridades": [
       "Sevilla ofrece sede electrónica con certificado. La entrega física en distritos se remite al Servicio de Estadística para comprobarla; la entrega no garantiza un alta inmediata."
     ],
+    "fee_public_note": "El Ayuntamiento de Sevilla indica que el empadronamiento es gratuito y que cualquier pago exigido para empadronarse es un fraude.",
     "review_note": "Sevilla ofrece sede electrónica con certificado. La entrega física en distritos se remite al Servicio de Estadística para comprobarla; la entrega no garantiza un alta inmediata.",
     "reviewed_on": "2026-09-14",
     "last_verified": "2026-09-14",
@@ -428,6 +435,7 @@
     "peculiaridades": [
       "València admite presentación electrónica y presencial. El alta electrónica requiere revisión municipal; el registro de la solicitud no equivale a un alta automática."
     ],
+    "fee_public_note": "El Ayuntamiento de València indica que todos los trámites de padrón son gratuitos y no publica un importe de tasa.",
     "review_note": "València admite presentación electrónica y presencial. El alta electrónica requiere revisión municipal; el registro de la solicitud no equivale a un alta automática.",
     "reviewed_on": "2026-09-14",
     "last_verified": "2026-09-14",
@@ -486,6 +494,7 @@
     "peculiaridades": [
       "La ficha APM_01 permite iniciar el alta electrónica y explica la presentación presencial. El enlace puede redirigir a una sesión temporal: utiliza siempre el acceso estable de la sede."
     ],
+    "fee_public_note": "La ficha de alta del Ayuntamiento de Valladolid dice que los costes no aplican y no publica un importe de tasa.",
     "last_verified": "2026-09-14",
     "oficinas": [
       {
@@ -512,6 +521,7 @@
     "sede_url": "https://www.bilbao.eus/cs/Satellite?c=BIO_Tramite_FA&categoria=municipales&cid=1279197837078&idProc=1279197831212&language=en&menuAcordeonActivo=-1&pageid=1279127425574&pagename=Bilbaonet/BIO_Tramite_FA/BIO_TramiteSrvTram&perfil=ciudadano",
     "reviewed_on": "2026-09-14",
     "review_note": "La sede distingue el canal electrónico y la atención presencial con y sin cita. Si no puedes documentar el uso de vivienda, el Ayuntamiento prevé comprobar la residencia efectiva.",
+    "fee_public_note": "La ficha de alta del Ayuntamiento de Bilbao no publica un importe de tasa.",
     "confidence": "official",
     "source_urls": [
       "https://www.bilbao.eus/cs/Satellite?c=BIO_Tramite_FA&categoria=municipales&cid=1279197837078&idProc=1279197831212&language=en&menuAcordeonActivo=-1&pageid=1279127425574&pagename=Bilbaonet/BIO_Tramite_FA/BIO_TramiteSrvTram&perfil=ciudadano"
@@ -578,6 +588,7 @@
     "peculiaridades": [
       "Zaragoza exige que el alta sea presencial. La Oficina de Relaciones con la Ciudadanía de Plaza del Pilar atiende sin cita; las juntas tienen franjas de atención con cita. El cambio de domicilio tiene un canal distinto."
     ],
+    "fee_public_note": "La ficha de altas del Ayuntamiento de Zaragoza no publica un importe de tasa. El alta es presencial.",
     "review_note": "Zaragoza exige que el alta sea presencial. La Oficina de Relaciones con la Ciudadanía de Plaza del Pilar atiende sin cita; las juntas tienen franjas de atención con cita. El cambio de domicilio tiene un canal distinto.",
     "reviewed_on": "2026-09-14",
     "last_verified": "2026-09-14",
@@ -609,7 +620,7 @@
   },
   "08279": {
     "tramite_alta_url": "https://aoberta.terrassa.cat/tramits/fitxa.jsp?id=141",
-    "online": false,
+    "online": true,
     "presencial": true,
     "cita_previa": "required",
     "docs_extra": [
@@ -625,11 +636,12 @@
       ]
     },
     "peculiaridades": [
-      "El aviso destacado de Terrassa suspende temporalmente el alta electrónica: indica atención presencial con cita. La misma página conserva instrucciones antiguas en línea; se prioriza el aviso vigente."
+      "La ficha vigente describe el alta por internet con certificado digital o idCAT Móvil y la atención presencial con cita. El compromiso de resolución es de 50 días hábiles y el plazo legal es de 3 meses."
     ],
-    "review_note": "El aviso destacado de Terrassa suspende temporalmente el alta electrónica: indica atención presencial con cita. La misma página conserva instrucciones antiguas en línea; se prioriza el aviso vigente.",
-    "reviewed_on": "2026-09-14",
-    "last_verified": "2026-09-14",
+    "fee_public_note": "El Ayuntamiento de Terrassa indica que la gestión del alta es gratuita y no publica un importe de tasa.",
+    "review_note": "La ficha vigente describe el alta por internet con certificado digital o idCAT Móvil y la atención presencial con cita. Indica que la gestión es gratuita. El compromiso de resolución es de 50 días hábiles y el plazo legal es de 3 meses.",
+    "reviewed_on": "2026-10-10",
+    "last_verified": "2026-10-10",
     "confidence": "official",
     "source_urls": [
       "https://aoberta.terrassa.cat/tramits/fitxa.jsp?id=141"
@@ -637,15 +649,15 @@
     "evidence": {
       "alta": {
         "source_url": "https://aoberta.terrassa.cat/tramits/fitxa.jsp?id=141",
-        "checked_at": "2026-09-14"
+        "checked_at": "2026-10-10"
       },
       "docs_extra": {
         "source_url": "https://aoberta.terrassa.cat/tramits/fitxa.jsp?id=141",
-        "checked_at": "2026-09-14"
+        "checked_at": "2026-10-10"
       },
       "canal": {
         "source_url": "https://aoberta.terrassa.cat/tramits/fitxa.jsp?id=141",
-        "checked_at": "2026-09-14"
+        "checked_at": "2026-10-10"
       }
     },
     "cita_url": "https://citaprevia.terrassa.cat",
@@ -678,6 +690,7 @@
     "peculiaridades": [
       "Elche permite solicitud electrónica y presentación presencial en OMAC con cita. El directorio municipal enlaza la reserva y publica las oficinas."
     ],
+    "fee_public_note": "La ficha de alta del Ayuntamiento de Elche indica que el pago de tasas es ninguna y no publica un importe de tasa.",
     "review_note": "Elche permite solicitud electrónica y presentación presencial en OMAC con cita. El directorio municipal enlaza la reserva y publica las oficinas.",
     "reviewed_on": "2026-09-14",
     "last_verified": "2026-09-14",
@@ -742,6 +755,7 @@
     "peculiaridades": [
       "El alta por internet requiere identificación y firma admitidas. La representación de otra persona utiliza la instancia que indique el trámite. Para atención presencial consulta las OAC; el servicio de videollamada no acredita el alta ordinaria."
     ],
+    "fee_public_note": "El Ayuntamiento de Barcelona indica que el alta en el padrón es un trámite gratuito y no publica un importe de tasa.",
     "last_verified": "2026-09-14",
     "oficinas": [
       {
@@ -789,6 +803,7 @@
       "Palma ofrece alta electrónica para los supuestos de su hoja informativa y atención presencial con cita. Los mayores de 65 años tienen una excepción sin cita en OAC Son Moix; el resto de supuestos debe comprobarse en la hoja municipal."
     ],
     "review_note": "Palma ofrece alta electrónica para los supuestos de su hoja informativa y atención presencial con cita. Los mayores de 65 años tienen una excepción sin cita en OAC Son Moix; el resto de supuestos debe comprobarse en la hoja municipal.",
+    "fee_public_note": "La ficha de alta del Ayuntamiento de Palma no publica un importe de tasa.",
     "reviewed_on": "2026-09-14",
     "last_verified": "2026-09-14",
     "confidence": "official",
@@ -844,6 +859,7 @@
     "peculiaridades": [
       "Alta electrónica con identificación admitida por la sede, o presencial con cita. Una cita puede cubrir el alta del grupo familiar; comprueba la oficina elegida."
     ],
+    "fee_public_note": "El Ayuntamiento de Alicante indica que todos los trámites del padrón municipal son gratuitos y no publica un importe de tasa.",
     "last_verified": "2026-09-14",
     "oficinas": [
       {
@@ -894,6 +910,7 @@
     "peculiaridades": [
       "Se puede presentar por internet con un sistema admitido por VÀLid o presencialmente. La sede recomienda cita por comodidad y diferencia los documentos que puede consultar de los que debes aportar."
     ],
+    "fee_public_note": "La ficha de alta del Ayuntamiento de L'Hospitalet no publica un importe de tasa. Puede presentarse por internet con VÀLid o de forma presencial.",
     "last_verified": "2026-09-14",
     "oficinas": [
       {
@@ -924,6 +941,228 @@
       "https://sedeelectronica.vitoria-gasteiz.org/portal/es/w/alta-en-el-padron-municipal",
       "https://sedeelectronica.vitoria-gasteiz.org/portal/es/w/solicitud-de-alta-en-el-padron-en-una-vivienda-alquilada-por-completo-2405539",
       "https://www.vitoria-gasteiz.org/wb021/was/we001Action.do?accionWe001=adjunto&idioma=en&nombre=105609.pdf"
+    ]
+  },
+  "39075": {
+    "tramite_alta_url": "https://sede.santander.es/tramites/alta-padron-habitantes",
+    "online": false,
+    "presencial": true,
+    "cita_previa": "walk-in",
+    "oficinas": [
+      {
+        "nombre": "Servicio de Estadística (Padrón de Habitantes), Edificio Ribalaygua",
+        "direccion": "Calle Los Escalantes, 3, 2.ª planta",
+        "cp": null,
+        "horario": "Horario de oficina",
+        "telefono": null
+      }
+    ],
+    "procedure_docs": {
+      "alta": [
+        "Hoja padronal cumplimentada y firmada por todas las personas mayores de edad que se empadronan.",
+        "Documento de identidad (DNI, tarjeta de residencia o pasaporte en vigor), original y fotocopia.",
+        "Acreditación de la vivienda: escritura o recibo de agua, luz o teléfono si es propietario; contrato de alquiler en vigor si es arrendatario; autorización firmada del titular con copia de su documento si no es ni lo uno ni lo otro."
+      ]
+    },
+    "peculiaridades": [
+      "La sede indica que el alta no tiene tramitación en línea ni telefónica: se hace en persona.",
+      "Desde el 18 de octubre de 2023 no se exige cita previa para los trámites del Servicio de Estadística."
+    ],
+    "source_urls": [
+      "https://sede.santander.es/tramites/alta-padron-habitantes"
+    ],
+    "confidence": "official",
+    "reviewed_on": "2026-10-24",
+    "last_verified": "2026-10-24",
+    "review_note": "La sede indica que el alta no tiene tramitación en línea ni telefónica: se hace en persona.",
+    "docs_extra": [
+      "Hoja padronal cumplimentada y firmada por todas las personas mayores de edad que se empadronan.",
+      "Documento de identidad (DNI, tarjeta de residencia o pasaporte en vigor), original y fotocopia.",
+      "Acreditación de la vivienda: escritura o recibo de agua, luz o teléfono si es propietario; contrato de alquiler en vigor si es arrendatario; autorización firmada del titular con copia de su documento si no es ni lo uno ni lo otro."
+    ]
+  },
+  "26089": {
+    "tramite_alta_url": "https://sedeelectronica.logrono.es/wps/portal/web/inicio/sedeElectronica/teAyudamos/buscadorTramites/tramites/?WCM_GLOBAL_CONTEXT=%2FSedeElectronica%2FSedeElectronica%2FTramites%2F162ffb804bcd2191ba63ffc1117f39a7",
+    "cita_url": "https://citaprevia.logrono.es",
+    "online": false,
+    "presencial": true,
+    "cita_previa": "unknown",
+    "oficinas": [],
+    "procedure_docs": {
+      "alta": [
+        "Solicitud de inscripción en el Padrón de Habitantes.",
+        "Hoja de inscripción padronal.",
+        "Declaración de residencia en el domicilio para nuevos residentes."
+      ]
+    },
+    "peculiaridades": [
+      "El Ayuntamiento indica que el trámite es presencial y personal en la Unidad de Estadística.",
+      "El sistema municipal de cita previa ofrece el servicio «Alta en Padrón (Estadística y Base de Datos)»."
+    ],
+    "source_urls": [
+      "https://sedeelectronica.logrono.es/wps/portal/web/inicio/sedeElectronica/teAyudamos/buscadorTramites/tramites/?WCM_GLOBAL_CONTEXT=%2FSedeElectronica%2FSedeElectronica%2FTramites%2F162ffb804bcd2191ba63ffc1117f39a7",
+      "https://logrono.es/contratacion-tramites",
+      "https://sedeelectronica.logrono.es/wps/portal/web/inicio/sedeElectronica/serviciosSede/citaPrevia/"
+    ],
+    "confidence": "official",
+    "reviewed_on": "2026-10-24",
+    "last_verified": "2026-10-24",
+    "review_note": "El Ayuntamiento indica que el trámite es presencial y personal en la Unidad de Estadística.",
+    "docs_extra": [
+      "Solicitud de inscripción en el Padrón de Habitantes.",
+      "Hoja de inscripción padronal.",
+      "Declaración de residencia en el domicilio para nuevos residentes."
+    ]
+  },
+  "31201": {
+    "tramite_alta_url": "https://sedeelectronica.pamplona.es/FichaTramite.aspx?id=205112TA",
+    "cita_url": "https://spe.pamplona.es/FichaTramite.aspx?id=209072TA",
+    "online": true,
+    "presencial": true,
+    "cita_previa": "required",
+    "oficinas": [
+      {
+        "nombre": "Oficina de Atención Ciudadana (OAC)",
+        "direccion": "C/ Mayor, 2, planta baja (Palacio del Condestable)",
+        "cp": "31001",
+        "horario": "Lunes a viernes, 8:30–14:30",
+        "telefono": "010 / 948 420 100 (cita previa)"
+      }
+    ],
+    "procedure_docs": {
+      "alta": [
+        "Documento de identidad original en vigor (DNI, tarjeta de residencia, documento de un país de la UE o pasaporte); para menores, libro de familia o certificado de nacimiento.",
+        "Vivienda en propiedad: si se adquirió hace más de un año, la oficina lo comprueba sin documentos; si no, escrituras, nota simple, herencia o recibo de suministro a su nombre.",
+        "Vivienda ajena: contrato de alquiler de más de 6 meses y último recibo, recibo de suministro a su nombre o autorización del propietario o titular con copia de su documento."
+      ]
+    },
+    "peculiaridades": [
+      "En presencial deben comparecer todas las personas mayores de edad y menores emancipados, salvo los supuestos de autorización (mayores de 80 años o personas que no pueden desplazarse, con certificado médico).",
+      "También se tramita por la sede con certificado digital o Cl@ve, adjuntando la documentación digitalizada."
+    ],
+    "fee_public_note": "La sede del Ayuntamiento de Pamplona indica que el alta es gratuita.",
+    "source_urls": [
+      "https://sedeelectronica.pamplona.es/FichaTramite.aspx?id=205112TA",
+      "https://sedeelectronica.pamplona.es/FichaTramite.aspx?id=20-52306"
+    ],
+    "confidence": "official",
+    "reviewed_on": "2026-10-24",
+    "last_verified": "2026-10-24",
+    "review_note": "En presencial deben comparecer todas las personas mayores de edad y menores emancipados, salvo los supuestos de autorización (mayores de 80 años o personas que no pueden desplazarse, con certificado médico).",
+    "docs_extra": [
+      "Documento de identidad original en vigor (DNI, tarjeta de residencia, documento de un país de la UE o pasaporte); para menores, libro de familia o certificado de nacimiento.",
+      "Vivienda en propiedad: si se adquirió hace más de un año, la oficina lo comprueba sin documentos; si no, escrituras, nota simple, herencia o recibo de suministro a su nombre.",
+      "Vivienda ajena: contrato de alquiler de más de 6 meses y último recibo, recibo de suministro a su nombre o autorización del propietario o titular con copia de su documento."
+    ]
+  },
+  "33044": {
+    "tramite_alta_url": "https://sede.oviedo.es/tramites/padron/alta-en-el-padron-municipal-de-habitantes",
+    "online": false,
+    "presencial": true,
+    "cita_previa": "walk-in",
+    "oficinas": [
+      {
+        "nombre": "Sección de Estadística",
+        "direccion": "C/ Rosal, 23",
+        "cp": "33009",
+        "horario": "Atención de lunes a viernes laborables, 9:00–14:00; números del gestor de colas desde las 8:30 hasta las 12:00 o hasta agotarse",
+        "telefono": "985 981 889"
+      }
+    ],
+    "procedure_docs": {
+      "alta": [
+        "Hoja de inscripción padronal firmada por las personas mayores de 16 años que se dan de alta y, si procede, por el titular ya empadronado que autoriza.",
+        "Documentos de identidad originales y en vigor de quienes se inscriben y de quien autoriza.",
+        "Documentos de ocupación de la vivienda y, en su caso, documentos de menores."
+      ]
+    },
+    "peculiaridades": [
+      "El alta se realiza exclusivamente en persona en la Sección de Estadística, sacando número en el gestor de colas.",
+      "El Ayuntamiento ya no exige cita previa para los trámites presenciales del padrón."
+    ],
+    "source_urls": [
+      "https://sede.oviedo.es/tramites/padron/alta-en-el-padron-municipal-de-habitantes",
+      "https://www.oviedo.es/-/padron-y-estadistica"
+    ],
+    "confidence": "official",
+    "reviewed_on": "2026-10-24",
+    "last_verified": "2026-10-24",
+    "review_note": "El alta se realiza exclusivamente en persona en la Sección de Estadística, sacando número en el gestor de colas.",
+    "docs_extra": [
+      "Hoja de inscripción padronal firmada por las personas mayores de 16 años que se dan de alta y, si procede, por el titular ya empadronado que autoriza.",
+      "Documentos de identidad originales y en vigor de quienes se inscriben y de quien autoriza.",
+      "Documentos de ocupación de la vivienda y, en su caso, documentos de menores."
+    ]
+  },
+  "02003": {
+    "tramite_alta_url": "https://www.albacete.es/es/tramites/altas-cambios-domicilio-padron-habitantes",
+    "cita_url": "https://citaprevia.ayto-albacete.es/citaprevia/",
+    "online": "unknown",
+    "presencial": true,
+    "cita_previa": "required",
+    "oficinas": [
+      {
+        "nombre": "Oficina Municipal de Atención a la Ciudadanía (OMACi)",
+        "direccion": "Calle Iris, 9",
+        "cp": null,
+        "horario": "Lunes a jueves 9:00–14:00 y 17:00–19:00; viernes 9:00–14:00",
+        "telefono": null
+      }
+    ],
+    "procedure_docs": {
+      "alta": [
+        "Hoja padronal firmada por todas las personas mayores de edad.",
+        "Acreditación de la identidad (DNI para mayores de 14 años; tarjeta de residencia o pasaporte para personas extranjeras).",
+        "Acreditación del domicilio: escritura, nota registral o recibo del IBI; contrato de alquiler en vigor o factura de suministro de menos de dos meses; o autorización del titular con su documento."
+      ]
+    },
+    "peculiaridades": [
+      "La cita previa es imprescindible para el alta o el cambio de domicilio presencial; el resto de trámites de la OMACi se atienden con tique del gestor de turnos."
+    ],
+    "source_urls": [
+      "https://www.albacete.es/es/tramites/altas-cambios-domicilio-padron-habitantes",
+      "https://www.albacete.es/es/tu-ayuntamiento/padron-habitantes-atencion-ciudadana"
+    ],
+    "confidence": "official",
+    "reviewed_on": "2026-10-24",
+    "last_verified": "2026-10-24",
+    "review_note": "La cita previa es imprescindible para el alta o el cambio de domicilio presencial; el resto de trámites de la OMACi se atienden con tique del gestor de turnos.",
+    "docs_extra": [
+      "Hoja padronal firmada por todas las personas mayores de edad.",
+      "Acreditación de la identidad (DNI para mayores de 14 años; tarjeta de residencia o pasaporte para personas extranjeras).",
+      "Acreditación del domicilio: escritura, nota registral o recibo del IBI; contrato de alquiler en vigor o factura de suministro de menos de dos meses; o autorización del titular con su documento."
+    ]
+  },
+  "38038": {
+    "tramite_alta_url": "https://sede.santacruzdetenerife.es/sede/tramite/t103",
+    "online": true,
+    "presencial": true,
+    "cita_previa": "unknown",
+    "oficinas": [],
+    "procedure_docs": {
+      "alta": [
+        "Hoja padronal firmada por todas las personas mayores de 18 años; la referencia catastral de la vivienda es un dato obligatorio.",
+        "Documento de identidad en vigor de cada persona: DNI (obligatorio desde los 14 años); ciudadanos de la UE, Islandia, Liechtenstein, Noruega y Suiza, certificado de registro con NIE más pasaporte o documento de identidad; resto, TIE o, en su defecto, pasaporte.",
+        "Menores de 14 años sin documento: libro de familia o certificado de nacimiento.",
+        "Acreditación del domicilio según el Anexo IX de la sede; si en la vivienda ya hay alguien empadronado, su autorización en la hoja padronal, su título sobre la vivienda y su documento de identidad."
+      ]
+    },
+    "peculiaridades": [
+      "Se puede tramitar en el registro electrónico con certificado digital, DNI electrónico o Cl@ve, o en persona en las Oficinas de Atención e Información Ciudadana (OAIC), donde se puede pedir cita previa.",
+      "Sin tasa. Información: 010 o 922 606 010, de lunes a viernes de 8:00 a 15:00."
+    ],
+    "source_urls": [
+      "https://sede.santacruzdetenerife.es/sede/tramite/t103"
+    ],
+    "confidence": "official",
+    "reviewed_on": "2026-10-24",
+    "last_verified": "2026-10-24",
+    "review_note": "Sede electrónica municipal: trámite Inscripción/Modificación en el Padrón (código PMH), tramitación electrónica nivel 4, sin tasa.",
+    "docs_extra": [
+      "Hoja padronal firmada por todas las personas mayores de 18 años; la referencia catastral de la vivienda es un dato obligatorio.",
+      "Documento de identidad en vigor de cada persona: DNI (obligatorio desde los 14 años); ciudadanos de la UE, Islandia, Liechtenstein, Noruega y Suiza, certificado de registro con NIE más pasaporte o documento de identidad; resto, TIE o, en su defecto, pasaporte.",
+      "Menores de 14 años sin documento: libro de familia o certificado de nacimiento.",
+      "Acreditación del domicilio según el Anexo IX de la sede; si en la vivienda ya hay alguien empadronado, su autorización en la hoja padronal, su título sobre la vivienda y su documento de identidad."
     ]
   }
 }

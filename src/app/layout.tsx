@@ -8,6 +8,12 @@ import { PRODUCT_NAME, SITE_ORIGIN } from "@/lib/types";
 import "./globals.css";
 import { Metrics } from "@/components/ui/Metrics";
 
+/** Umami (sin cookies) servido en el mismo origen vía Caddy /stats. Inactivo si no se define NEXT_PUBLIC_UMAMI_WEBSITE_ID en el build. */
+const UMAMI_WEBSITE_ID = process.env.NEXT_PUBLIC_UMAMI_WEBSITE_ID;
+
+/** Google AdSense (cuenta de alonso.alvbal@gmail.com). Sin bloques manuales: los anuncios automáticos se activan desde el panel de AdSense. */
+const ADSENSE_CLIENT = "ca-pub-5984256473146677";
+
 const sans = Public_Sans({
   subsets: ["latin"],
   variable: "--font-source-sans",
@@ -41,7 +47,8 @@ export const metadata: Metadata = {
   category: "reference",
   alternates: {
     canonical: SITE_ORIGIN,
-    languages: { es: SITE_ORIGIN },
+    languages: { es: SITE_ORIGIN, "x-default": SITE_ORIGIN },
+    types: { "application/atom+xml": `${SITE_ORIGIN}/feed.xml` },
   },
   openGraph: {
     type: "website",
@@ -66,6 +73,10 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="es" className={`${sans.variable} ${display.variable}`}>
+      <head>
+        <meta name="google-adsense-account" content={ADSENSE_CLIENT} />
+        <script async src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}`} crossOrigin="anonymous" />
+      </head>
       <body className="min-h-screen font-sans antialiased">
         <JsonLd data={[organizationJsonLd(), websiteJsonLd()]} />
         <a className="skip-link" href="#contenido" tabIndex={0}>
@@ -75,6 +86,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <main id="contenido">{children}</main>
         <SiteFooter />
         <Metrics />
+        {UMAMI_WEBSITE_ID ? (
+          <script defer src="/stats/script.js" data-website-id={UMAMI_WEBSITE_ID} data-host-url="/stats" data-do-not-track="true" />
+        ) : null}
       </body>
     </html>
   );

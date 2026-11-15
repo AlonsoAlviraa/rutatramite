@@ -16,6 +16,10 @@ export default function PadronResource() {
     <JsonLd data={[{ "@context": "https://schema.org", "@type": "Dataset", name: "Padrón municipal: canales, documentos y fuentes", description: data.scope, url: data.documentation_url, license: DATASET_LICENSE, creator: { "@type": "Organization", name: "RutaTrámite", url: SITE_ORIGIN }, distribution: ["json","csv"].map(format => ({ "@type": "DataDownload", encodingFormat: format === "json" ? "application/json" : "text/csv", contentUrl: `${SITE_ORIGIN}/datos/padron-municipal.${format}` })) }]} />
     <Breadcrumbs items={[{ name: "Inicio", path: "/" }, { name: "Recursos", path: "/recursos" }, { name: "Padrón municipal", path: "/recursos/padron-municipal" }]} />
     <h1 className="font-display text-4xl text-mossDark">Padrón municipal: canales y documentos para comparar</h1>
+    {data.records.filter(row => row.ine_code === "14021").map(row => {
+      const modelo = row.documents.find(doc => doc.includes("60-444"));
+      return modelo ? <p key={row.ine_code}><a className="underline" href={row.guide_url}>{row.name}</a>: {modelo}</p> : null;
+    })}
     <p>{data.scope} Cada dato comprobado enlaza su fuente. Una revisión pendiente no significa que el trámite no exista.</p>
     <p>{data.records.filter(r=>r.review_status==="verificado").length} fichas cumplen el criterio de verificación local de las {data.records.length} seleccionadas.</p>
     <div className="flex flex-wrap gap-4"><a className="rounded border p-3 underline" href="/datos/padron-municipal.json">Consultar JSON</a><a className="rounded border p-3 underline" href="/datos/padron-municipal.csv">Descargar CSV</a></div>

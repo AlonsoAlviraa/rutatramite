@@ -1,8 +1,8 @@
 import { recordMetric } from "@/lib/metrics/store";
+import { metricQuotaExceeded } from "@/lib/metrics/quota";
 import { excludedMetrics, metricPayload } from "@/lib/metrics/validation";
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
-let minute = 0, count = 0;
 const reply = (status: number) => new Response(null, { status, headers: { "Cache-Control":"no-store", "X-Robots-Tag":"noindex" } });
 export async function POST(request: Request) {
   if (excludedMetrics(request.headers)) return reply(204);
@@ -10,9 +10,7 @@ export async function POST(request: Request) {
   const permitted = new Set([new URL(request.url).origin, "https://rutatramite.com"]);
   if (!origin || !permitted.has(origin)) return reply(403);
   if (!request.headers.get("content-type")?.startsWith("application/json")) return reply(415);
-  const current = Math.floor(Date.now()/60000);
-  if (current !== minute) { minute=current; count=0; }
-  if (++count > 6000) return reply(429);
+  if (metricQuotaExceeded()) return reply(429);
   try {
     const reader = request.body?.getReader();
     if (!reader) return reply(400);

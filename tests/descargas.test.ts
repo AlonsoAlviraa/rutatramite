@@ -1,7 +1,10 @@
 import fs from "node:fs";
 import { createHash } from "node:crypto";
 import path from "node:path";
+import { createElement } from "react";
+import { renderToStaticMarkup } from "react-dom/server";
 import { describe, expect, it } from "vitest";
+import DescargasPage from "@/app/descargas/page";
 import { ALL_GUIDES } from "@/lib/tramites/catalog";
 import { ESCENARIO_SLUGS } from "@/lib/types";
 import { descargasByVertical, descargasForGuide, loadDescargasManifest } from "@/lib/descargas";
@@ -11,6 +14,15 @@ const PDF_DIR = path.join(ROOT, "public", "pdf");
 
 describe("manifiesto de formularios oficiales", () => {
   const manifest = loadDescargasManifest();
+
+  it("enlaza la sede de la tasa 790 código 012 y no le pone un importe", () => {
+    const html = renderToStaticMarkup(createElement(DescargasPage));
+    expect(html).toContain('href="https://sede.policia.gob.es/Tasa790_012/ImpresoRellenar"');
+    expect(html).toContain('href="https://sede.policia.gob.es/portalCiudadano/_es/tramites_extranjeria_tasas.php"');
+    expect(html).toContain("No corresponde a las tasas de expedición de DNI o pasaporte");
+    expect(html).toContain("Este impreso no es la tasa del DNI ni la del pasaporte");
+    expect(html).not.toMatch(/790 código 012[^<]{0,120}\d+[,.]\d+\s*€/);
+  });
 
   it("declara formularios y políticas", () => {
     expect(manifest.files.length).toBe(33);

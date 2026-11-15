@@ -3,6 +3,7 @@ import { isFichaIndexable } from "@/lib/seo/localSignals";
 import { fichaSeo } from "@/lib/seo/meta";
 import type { Municipio, MunicipioIndexEntry } from "@/lib/types";
 import { DISCLAIMER_SHORT, ESCENARIO_LABELS, PRODUCT_NAME } from "@/lib/types";
+import { GUIAS_LOCALES } from "./guiasLocales-20261101";
 
 export type FaqItem = { q: string; a: string };
 export type HowToStep = { name: string; text: string };
@@ -168,7 +169,7 @@ function howto(m: Municipio): HowToStep[] {
       : `No damos por hecho un trámite online específico en ${m.name} hasta leerlo en la sede. Si solo hay instancia genérica, úsala con el asunto «alta padronal» y pregunta el código del procedimiento.`;
   return [
     { name: "Confirma el municipio real", text: `Comprueba que el piso está en el término de ${m.name} (${m.province_name}), no en un vecino. El INE identifica este ente con el código ${m.ine_code}.` },
-    { name: "Lee esta ficha y el marco estatal", text: `El alta es gratuita. Identidad + uso de la vivienda. Estar irregular no impide el alta. El órgano es el ${organo(m)}.` },
+    { name: "Lee esta ficha y el marco estatal", text: `${m.fee_public_note ?? "El alta es gratuita."} Identidad + uso de la vivienda. Estar irregular no impide el alta. El órgano es el ${organo(m)}.` },
     { name: "Abre la sede oficial", text: sede },
     { name: "Elige canal", text: online },
     { name: "Cita presencial si aplica", text: cita },
@@ -193,7 +194,7 @@ function faqs(m: Municipio): FaqItem[] {
   return [
     {
       q: `¿Puedo empadronarme en ${m.name} sin contrato de alquiler?`,
-      a: `Sí, el padrón registra un hecho de residencia, no un contrato visado. En ${m.name} la vía habitual sin contrato a tu nombre es la autorización del titular de la vivienda (mejor en modelo municipal) más el documento del titular y prueba de que ese titular ocupa la casa. Si no hay papeles de ningún tipo, no inventes un recibo: pregunta comprobación de oficio o Servicios Sociales. Las instrucciones INE (resolución de 17 de febrero de 2020, texto consolidado) detallan identidad y domicilio. Un rumor de foro no deroga el artículo 15 de la Ley 7/1985. ${sedeLine} El alta sigue siendo gratuita.`,
+      a: `Sí, el padrón registra un hecho de residencia, no un contrato visado. En ${m.name} la vía habitual sin contrato a tu nombre es la autorización del titular de la vivienda (mejor en modelo municipal) más el documento del titular y prueba de que ese titular ocupa la casa. Si no hay papeles de ningún tipo, no inventes un recibo: pregunta comprobación de oficio o Servicios Sociales. Las instrucciones INE (resolución de 17 de febrero de 2020, texto consolidado) detallan identidad y domicilio. Un rumor de foro no deroga el artículo 15 de la Ley 7/1985. ${sedeLine} ${m.fee_public_note ?? "El alta sigue siendo gratuita."}`,
     },
     {
       q: `¿Hace falta cita previa para empadronarse en ${m.name}?`,
@@ -201,7 +202,7 @@ function faqs(m: Municipio): FaqItem[] {
     },
     {
       q: `¿El volante de empadronamiento de ${m.name} vale para extranjería?`,
-      a: `A menudo no. El volante es informativo y rápido. El certificado es documento público fehaciente; el histórico acredita movimientos y fechas, que es lo que suele pedir un arraigo o una renovación. En ${m.name} pregunta en la sede cómo se expide cada uno y si hay tasa de certificado (el alta, en cambio, es 0 €). No existe una caducidad legal única de «tres meses» para todo uso: quien te lo pide suele exigir fecha reciente. ${sedeLine}`,
+      a: `A menudo no. El volante es informativo y rápido. El certificado es documento público fehaciente; el histórico acredita movimientos y fechas, que es lo que suele pedir un arraigo o una renovación. En ${m.name} pregunta en la sede cómo se expide cada uno y si hay tasa de certificado${m.fee_public_note ? ". Esta ficha no publica un importe de tasa del alta" : " (el alta, en cambio, es 0 €)"}. No existe una caducidad legal única de «tres meses» para todo uso: quien te lo pide suele exigir fecha reciente. ${sedeLine}`,
     },
     {
       q: `¿Puedo empadronarme en ${m.name} si estoy en situación irregular?`,
@@ -213,7 +214,9 @@ function faqs(m: Municipio): FaqItem[] {
     },
     {
       q: `¿Cuánto cuesta empadronarse en ${m.name}?`,
-      a: `El alta ordinaria en el padrón es gratuita en toda España. En los datos de ${m.name} la tasa de alta es 0 €. Nadie puede cobrarte el alta ni venderte la cita. El volante suele ser gratis. El certificado o el histórico pueden tener tasa si lo dice la ordenanza municipal; esta ficha solo publicaría esa cifra si estuviera leída en fuente. Desconfía de gestoras que ofrezcan «empadronamiento express» de pago en ${m.name}.`,
+      a: m.fee_public_note
+        ? `${m.fee_public_note} El certificado o el histórico pueden tener tasa si lo dice la ordenanza municipal; esta ficha solo publicaría esa cifra si estuviera leída en fuente. Desconfía de gestoras que ofrezcan «empadronamiento express» de pago en ${m.name}.`
+        : `El alta ordinaria en el padrón es gratuita en toda España. En los datos de ${m.name} la tasa de alta es 0 €. Nadie puede cobrarte el alta ni venderte la cita. El volante suele ser gratis. El certificado o el histórico pueden tener tasa si lo dice la ordenanza municipal; esta ficha solo publicaría esa cifra si estuviera leída en fuente. Desconfía de gestoras que ofrezcan «empadronamiento express» de pago en ${m.name}.`,
     },
     {
       q: `¿Puedo incluir menores en el alta de ${m.name}?`,
@@ -265,7 +268,7 @@ function geoLead(m: Municipio): string {
   const verifiedBit = isFichaIndexable(m)
     ? `, según la sede del ayuntamiento (verificada ${fecha})`
     : `. El procedimiento local concreto está pendiente de verificación y esta ficha no afirma un canal cerrado`;
-  return `En ${m.name} el alta en el padrón se hace ${canal} en el ${org}${verifiedBit}. El alta es gratuita. Hace falta identidad y prueba de uso de la vivienda. Estar irregular no impide el alta (artículo 15 de la Ley 7/1985). ${sede} Población de referencia: ${pop}. Código INE ${m.ine_code}. Provincia de ${m.province_name}, ${m.ccaa_name}.`;
+  return `En ${m.name} el alta en el padrón se hace ${canal} en el ${org}${verifiedBit}. ${m.fee_public_note ?? "El alta es gratuita."} Hace falta identidad y prueba de uso de la vivienda. Estar irregular no impide el alta (artículo 15 de la Ley 7/1985). ${sede} Población de referencia: ${pop}. Código INE ${m.ine_code}. Provincia de ${m.province_name}, ${m.ccaa_name}.`;
 }
 
 function whatIs(m: Municipio): string[] {
@@ -322,7 +325,7 @@ function volante(m: Municipio): string[] {
   return [
     `El volante de ${m.name} es informativo. Sirve para muchos trámites internos y para acreditar de forma rápida que estás padronado. No exige las formalidades del certificado.`,
     `El certificado es documento público fehaciente. Lo piden extranjería, notarios, algunas becas, algunos colegios y algunas ayudas. Pregunta en ${m.name} si se obtiene con Cl@ve en el acto o si hay espera.`,
-    `El histórico acredita altas, bajas, domicilios anteriores y fechas. Para un arraigo suele ser el documento útil, no el volante de ayer. Tasas: alta 0 €; volante ${m.tasa_volante == null ? "no publicada en esta ficha" : `${m.tasa_volante} €`}; certificado ${m.tasa_certificado == null ? "no publicada en esta ficha" : `${m.tasa_certificado} €`}.`,
+    `El histórico acredita altas, bajas, domicilios anteriores y fechas. Para un arraigo suele ser el documento útil, no el volante de ayer. Tasas: ${m.fee_public_note ?? "alta 0 €"}; volante ${m.tasa_volante == null ? "no publicada en esta ficha" : `${m.tasa_volante} €`}; certificado ${m.tasa_certificado == null ? "no publicada en esta ficha" : `${m.tasa_certificado} €`}.`,
   ];
 }
 
@@ -364,6 +367,45 @@ export function neighborsOf(m: Municipio, index: MunicipioIndexEntry[], n = 5): 
     .slice(0, n);
 }
 
+const RESUMEN_LOCAL_ON = true;
+function resumenLocal(m: Municipio): FichaSection | null {
+  if (!RESUMEN_LOCAL_ON || !m.reviewed_on || m.confidence !== "official") return null;
+  const items: string[] = [];
+  const canal = m.online === true ? (m.presencial === false ? "solo por internet" : "por internet (sede electrónica con identificación digital) o en persona")
+    : m.online === false ? "solo en persona" : m.online === "partial" ? "en parte por internet y en parte en persona" : null;
+  if (canal) items.push(`Canal para el alta: ${canal}.`);
+  const cita = { required: "hace falta cita previa", recommended: "se recomienda pedir cita, aunque hay atención sin ella según la oficina", "walk-in": "se atiende sin cita en ventanilla, según horario", unknown: null }[m.cita_previa];
+  if (cita) items.push(`Atención presencial: ${cita}.`);
+  const of = m.oficinas?.[0];
+  if (of) items.push(`Oficina de referencia: ${[of.nombre, of.direccion, of.cp, of.horario, of.telefono ? `tel. ${of.telefono}` : null].filter(Boolean).join(", ")}.`);
+  if (m.fee_public_note) items.push(m.fee_public_note);
+  const docs = m.procedure_docs?.alta ?? [];
+  for (const d of docs.slice(0, 3)) items.push(`Documentación: ${d}`);
+  const notes = [...new Set([m.review_note, ...(m.peculiaridades ?? [])].filter((x): x is string => !!x))];
+  return {
+    id: "resumen-local",
+    title: `${m.name}: lo que publica el ayuntamiento`,
+    paragraphs: [
+      `Este resumen recoge lo que el Ayuntamiento de ${m.name} publica sobre el alta en el padrón, contrastado con su web oficial el ${m.reviewed_on}. ${notes[0] ?? ""}`.trim(),
+    ],
+    lists: [items],
+    links: [...new Set([...(m.tramite_alta_url ? [m.tramite_alta_url] : []), ...(m.cita_url ? [m.cita_url] : [])])].map((href) => ({ href, label: href === m.cita_url && href !== m.tramite_alta_url ? `Cita previa: ${new URL(href).hostname}` : `Trámite oficial: ${new URL(href).hostname}` })),
+  };
+}
+
+function guiaLocal(m: Municipio): FichaSection | null {
+  const g = GUIAS_LOCALES[m.ine_code];
+  if (!g) return null;
+  return {
+    id: "guia-local",
+    title: `Empadronarse en ${m.name}: lo que cambia respecto a otras ciudades`,
+    paragraphs: [...g.intro, `Por Equipo RutaTrámite · revisado el ${g.reviewedOn} contra las fuentes oficiales enlazadas.`],
+    lists: [[g.ejemplo.titulo, ...g.ejemplo.pasos]],
+    tables: [{ caption: `Datos oficiales comprobados el ${g.reviewedOn}`, headers: ["Dato", "Qué dice la fuente", "Fuente"], rows: g.datos.map((r) => [...r]) }],
+    links: g.enlaces,
+  };
+}
+
 export function buildFichaModel(m: Municipio, index: MunicipioIndexEntry[]): FichaModel {
   const nb = neighborsOf(m, index);
   const canal = canalPhrase(m);
@@ -378,7 +420,11 @@ export function buildFichaModel(m: Municipio, index: MunicipioIndexEntry[]): Fic
     href: escenarioPath(slug),
   }));
 
+  const local = resumenLocal(m);
+  const guia = guiaLocal(m);
   const sections: FichaSection[] = [
+    ...(guia ? [guia] : []),
+    ...(local ? [local] : []),
     {
       id: "que-es",
       title: `Qué es el padrón en ${m.name}`,
@@ -466,7 +512,7 @@ export function buildFichaModel(m: Municipio, index: MunicipioIndexEntry[]): Fic
   ];
 
   const ht = howto(m);
-  const faqItems = faqs(m);
+  const faqItems = [...(GUIAS_LOCALES[m.ine_code]?.faqs ?? []), ...faqs(m)];
   const jsonld: unknown[] = [
     {
       "@context": "https://schema.org",
