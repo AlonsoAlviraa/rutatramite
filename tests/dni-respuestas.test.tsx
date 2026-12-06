@@ -22,8 +22,9 @@ describe("/dni respuestas directas (2026-10-13)", () => {
     expect(html).toContain('"@type":"FAQPage"');
     for (const f of DNI_FAQS) expect(html).toContain(f.q);
   });
-  it("links to cita, pasaporte, descargas and DNI caducado para votar", () => {
-    for (const href of ["/dni/cita-previa", "/pasaporte", "/descargas", "/elecciones/dni-caducado-votar"]) expect(html).toContain(`href="${href}"`);
+  it("links to cita, pasaporte, descargas and KEEP dni renewal guides", () => {
+    for (const href of ["/dni/cita-previa", "/pasaporte", "/descargas", "/dni/renovar-caducado"]) expect(html).toContain(`href="${href}"`);
+    expect(html).not.toContain('href="/elecciones/dni-caducado-votar"');
   });
   it("keeps titles frozen and links /pasaporte and /dni/cita-previa back to /dni", () => {
     expect(PACK_DOCUMENT_HEADINGS.viaje).toBe("Tasas DNI y pasaporte España 2026: 12 € y 30 €, cita previa");

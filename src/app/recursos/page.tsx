@@ -5,7 +5,7 @@ import { aidDataset, aidDatasetJsonLd, AID_DATA_REVIEWED } from "@/lib/aid-data"
 import { pageMetadata } from "@/lib/seo/meta";
 import { DatasetReuse } from "@/components/tramites/DatasetReuse";
 
-export const revalidate = 3600;
+export const dynamic = "force-static";
 export const metadata = pageMetadata({ title: "Datos de ayudas: fuentes, fechas y descargas JSON y CSV", description: "Consulta y descarga la selección de becas y ayudas al alquiler de RutaTrámite, con fuentes oficiales, revisión y documentación de cada campo.", path: "/recursos", modified: AID_DATA_REVIEWED });
 
 const fields = [

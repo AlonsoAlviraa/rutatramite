@@ -13,7 +13,8 @@ describe("voto nulo: hub + casos (19-10-2026)", () => {
       expect(ALL_GUIDES.filter((x) => x.path === g.path)).toHaveLength(1);
       expect(g.description.length).toBeLessThanOrEqual(160);
       expect(g.lead).toMatch(/^Respuesta corta: /);
-      expect(g.sources.some((s) => s.href.includes("BOE-A-1985-11672#anoventayseis"))).toBe(true);
+      expect(g.sources).toBeDefined();
+      expect((g.sources ?? []).some((s) => s.href.includes("BOE-A-1985-11672#anoventayseis"))).toBe(true);
       for (const s of g.sections) for (const r of s.table?.rows ?? []) expect(r.source.href).toMatch(/^https:\/\//);
       for (const p of ["/elecciones/a-quien-beneficia-el-voto-en-blanco", "/elecciones/resultados-y-escrutinio", "/elecciones"]) expect(g.related.some((r) => r.href === p)).toBe(true);
       const h = renderGuideHtml(g.path);

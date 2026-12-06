@@ -114,8 +114,8 @@ export function buildCcaaHub(
     verificadas,
     resumen: resumenOf(name, verificadas),
     kind: "ccaa",
-    h1: `Empadronarse en ${name}: directorio de municipios`,
-    title: `Empadronarse en ${name}: directorio de municipios`,
+    h1: `Empadronarse en ${name}: directorio municipal`,
+    title: `Empadronarse en ${name}: directorio municipal`,
     description: `Encuentra tu municipio en ${name} y consulta su ficha de empadronamiento. ${n} localidades disponibles, con el estado de revisión de cada ficha.`,
     lead: n === 0
       ? `Todavía no hay fichas locales de ${name} en RutaTrámite. Puedes consultar la guía nacional y el trámite de padrón en la web oficial de la ciudad.`

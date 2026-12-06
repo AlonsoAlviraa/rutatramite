@@ -1,7 +1,7 @@
 import { loadIndex } from "@/lib/data/load";
 import { allCcaaHubs, loadTerritories } from "@/lib/geo/territories";
 import { buildIndexableEntries } from "@/lib/seo/sitemapEntries";
-import { isMerged } from "@/lib/seo/consolidacion";
+import { isKeep } from "@/lib/seo/consolidacion";
 import { ALL_GUIDES } from "@/lib/tramites/catalog";
 import { PACK_INDEX_PATH, type GuidePack } from "@/lib/tramites/types";
 import { ESCENARIO_LABELS, ESCENARIO_SLUGS, PRODUCT_NAME, SITE_ORIGIN } from "@/lib/types";
@@ -49,12 +49,21 @@ function mdLink(label: string, path: string): string {
 const LLMS_LISTED = new Set<string>([
   "/", "/empadronarse", "/dni", "/pasaporte", "/extranjeria", "/mudanza", "/colegio", "/comedor", "/fp", "/bebe",
   "/becas", "/ayudas", "/alquiler", "/transporte", "/elecciones", "/ayudas-por-gobierno", "/modelos", "/descargas", "/recursos",
+  "/mayores/descuentos",
+  "/empadronarse/comunidad-de-madrid/madrid/madrid",
+  "/bebe/calendario-vacunal-por-comunidad", "/colegio/escuela-infantil-publica", "/bebe/apoyo-lactancia",
+  "/empadronarse/me-quieren-cobrar", "/empadronarse/cobro-en-el-contrato",
+  "/extranjeria/aviso-citacion-expediente", "/extranjeria/certificado-quien-cobra",
+  "/becas/cobro-al-presentar", "/dni/paginas-clon-cita",
+  "/quienes-somos", "/metodologia", "/fuentes", "/contacto", "/privacidad", "/aviso-legal",
 ]);
-/** Guías con demanda en buscadores primero (vault RutaTrámite, 2026-10-10). */
-const LLMS_PRIORITY = ["/elecciones/tarjeta-censal-cuando-llega", "/elecciones/programas-electorales-29n", "/elecciones/cuando-habra-gobierno-29n", "/elecciones/que-pasa-si-no-voto", "/elecciones/voto-nulo-ejemplos", "/elecciones/quiere-algun-partido-quitar-las-pensiones", "/dni", "/dni/cita-previa", "/extranjeria/autorizacion-regreso", "/inventario-fianza-alquiler", "/elecciones/voto-residentes-extranjero-cera", "/elecciones/pedir-voto-por-correo-por-internet", "/elecciones/enviar-voto-por-correo", "/elecciones/voto-temporalmente-fuera-erta", "/elecciones/que-llevar-a-votar", "/elecciones/miembro-de-mesa", "/elecciones/consultar-censo-electoral", "/elecciones/preguntas-frecuentes-29n"];
+/** Guías evergreen prioritarias para buscadores y asistentes. */
+const LLMS_PRIORITY = ["/dni", "/dni/cita-previa", "/pasaporte", "/empadronarse", "/mayores/descuentos", "/becas/mec", "/alquiler/bono-alquiler-joven", "/extranjeria/autorizacion-regreso", "/trabajo/vida-laboral", "/elecciones/voto-por-correo", "/elecciones/tarjeta-censal-cuando-llega", "/elecciones/consultar-censo-electoral", "/elecciones/excusa-mesa-electoral", "/elecciones/voto-residentes-extranjero-cera"];
 
 const SITE_PAGES: Record<string, string> = {
   "/trabajo": "Trabajo, paro y prestaciones",
+  "/mayores/descuentos": "Descuentos para jubilados y mayores en España (buscador por CP)",
+  "/mayores/descuentos/cambios": "Cambios, prórrogas y lista en revisión de ventajas para mayores",
   "/elecciones/promesas": "Promesas electorales del 29-N: índice por partido y tema",
   "/recursos/padron-municipal": "Datos del padrón municipal",
   "/quienes-somos": "Quiénes somos",
@@ -154,9 +163,10 @@ ${mdLink("Becas", "/becas")}: convocatorias, requisitos y seguimiento.
 ${mdLink("Ayudas y plazos", "/ayudas")}: convocatorias seleccionadas con fase, territorio, revisión y fuente oficial.
 ${mdLink("Ayudas al alquiler", "/alquiler")}: Bono Joven, procedimientos regionales y Plan Estatal de Vivienda.
 ${mdLink("Transporte", "/transporte")}: abonos y tarjetas de transporte joven.
-${mdLink("Elecciones 29 de noviembre de 2026", "/elecciones")}: voto por correo, calendario, censo, coaliciones y la huelga general del 11 de noviembre. Promesas por partido, tema, comunidad y perfil: ${SITE_ORIGIN}/elecciones/promesas
+${mdLink("Elecciones y censo electoral", "/elecciones")}: voto por correo, censo electoral, tarjeta censal y mesas electorales. Índice de propuestas: ${SITE_ORIGIN}/elecciones/promesas
 ${mdLink("Ayudas del Estado según cada gobierno desde 1996", "/ayudas-por-gobierno")}: estudiantes, familias, jóvenes, jubilados, autónomos, parados y dependencia; creaciones y recortes con su norma del BOE, sin valoraciones.
 ${mdLink("Modelos y cartas", "/modelos")}: escritos para adaptar a cada caso.
+${mdLink("Mayores +65 y jubilados", "/mayores/descuentos")}: buscador por CP con 43 descuentos verificados ([JSON](${SITE_ORIGIN}/datos/descuentos-mayores.json), [CSV](${SITE_ORIGIN}/datos/descuentos-mayores.csv)).
 ${mdLink("Descargas", "/descargas")}: formularios oficiales en PDF, con fuente y fecha de verificación.
 ${mdLink("Datos y recursos", "/recursos")}: selección documentada y descargas JSON y CSV.
 
@@ -209,7 +219,8 @@ ${mdLink("Aviso legal", "/aviso-legal")}: alcance informativo del sitio.
 /** Deeper companion for AI crawlers that follow llms-full.txt. */
 export function renderLlmsFullTxt(): string {
   const packs = PACK_ORDER.map((pack) => {
-    const guides = ALL_GUIDES.filter((g) => g.pack === pack && !isMerged(g.path));
+    const guides = ALL_GUIDES.filter((g) => g.pack === pack && isKeep(g.path));
+    if (!guides.length && !isKeep(PACK_INDEX_PATH[pack])) return null;
     const lines = [
       `## ${PACK_HEADING[pack]}`,
       "",
@@ -217,7 +228,7 @@ export function renderLlmsFullTxt(): string {
       ...guides.map((g) => mdLink(g.h1, g.path)),
     ];
     return lines.join("\n");
-  });
+  }).filter((block): block is string => Boolean(block));
 
   return `# ${PRODUCT_NAME} — índice completo
 

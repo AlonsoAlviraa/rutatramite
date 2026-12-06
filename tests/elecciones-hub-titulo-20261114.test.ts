@@ -32,7 +32,7 @@ describe("refuerzo 14-11-2026: cuerpo sin tocar campos protegidos", () => {
   });
   it("tarjeta-censal: title intacto (test CTR hasta 16-11)", () => {
     const g = getGuideByPath("/elecciones/tarjeta-censal-cuando-llega")!;
-    expect(g.title).toBe("Tarjeta censal 29-N: cuándo llega la carta del censo electoral");
+    expect(g.title).toBe("Tarjeta censal 29-N: cuándo llega la carta del censo");
     expect(g.sections.some((s) => s.id === "si-aun-no-llega")).toBe(true);
     expect(JSON.stringify(g)).not.toMatch(/Hasta mediados de noviembre es normal no tenerla/);
   });

@@ -16,7 +16,8 @@ describe("clúster mesa electoral 29-N (23-10-2026)", () => {
       expect(g.reviewedAt).toBe("2026-10-23");
       expect(g.description.length).toBeGreaterThanOrEqual(110);
       expect(g.description.length).toBeLessThanOrEqual(158);
-      expect(g.faqs.length).toBeGreaterThanOrEqual(3);
+      expect(g.faqs).toBeDefined();
+      expect((g.faqs ?? []).length).toBeGreaterThanOrEqual(3);
       expect(g.sections.some((s) => s.id === "como-revisamos")).toBe(true);
       for (const s of g.sources ?? []) expect(s.href).toMatch(OFFICIAL);
     }

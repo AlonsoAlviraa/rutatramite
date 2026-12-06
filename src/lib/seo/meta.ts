@@ -3,6 +3,7 @@ import type { Municipio } from "@/lib/types";
 import { PRODUCT_NAME, SITE_ORIGIN } from "@/lib/types";
 import { absoluteUrl } from "@/lib/geo/paths";
 import { localeAlternates } from "@/lib/seo/hreflang";
+import { isKeep } from "@/lib/seo/consolidacion";
 import { isFichaIndexable } from "@/lib/seo/localSignals";
 import { titleWithExperiment } from "@/lib/seo/titleExperiment";
 
@@ -25,9 +26,9 @@ export function canalMeta(m: Municipio): string {
 
 export function fichaSeo(m: Municipio): { title: string; description: string; canonical: string } {
   const canal = canalMeta(m);
-  const title = `Empadronarse en ${m.name} (${m.province_name}): documentos, cita y sede 2026`;
+  const title = `Empadronarse en ${m.name} 2026: cita y documentos`;
   const description = clipMeta(
-    `Empadronarse en ${m.name}: documentos, ${canal}, órgano Ayuntamiento de ${m.name}. Alta gratuita. ${PRODUCT_NAME} no es Administración.`,
+    `Empadronarse en ${m.name} (${m.province_name}): documentos, ${canal}, órgano Ayuntamiento de ${m.name}. Alta gratuita. ${PRODUCT_NAME} no es Administración.`,
   );
   return { title, description, canonical: absoluteUrl(m.path) };
 }
@@ -43,7 +44,7 @@ export function pageMetadata(opts: {
 }): Metadata {
   const url = absoluteUrl(opts.path);
   const description = clipMeta(opts.description);
-  const index = opts.index !== false;
+  const index = opts.index === false ? false : opts.index === true ? true : isKeep(opts.path);
   return {
     title: titleWithExperiment(opts.title, opts.path),
     description,
@@ -74,7 +75,7 @@ export function fichaPageMetadata(m: Municipio): Metadata {
     title: seo.title,
     description: seo.description,
     path: m.path,
-    index: isFichaIndexable(m),
+    index: isFichaIndexable(m) && isKeep(m.path),
     type: "article",
     modified: m.last_verified,
   });

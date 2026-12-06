@@ -17,3 +17,36 @@ export function isCovered(path: string): boolean {
 export function isMerged(path: string): boolean {
   return Object.prototype.hasOwnProperty.call(REDIRECTS_20261110, path);
 }
+
+const ALLOWED_NON_HTML_PREFIXES = ["/pdf/", "/datos/", "/plantillas/"];
+const ALLOWED_UTILITY_PATHS = new Set([
+  "/buscar",
+  "/feed.xml",
+  "/sitemap.xml",
+  "/sitemap-fuertes.xml",
+  "/llms.txt",
+  "/llms-full.txt",
+  "/robots.txt",
+  "/ads.txt",
+]);
+
+/** True solo si el enlace interno apunta a una ruta HTML indexable (KEEP) o a un activo permitido (/pdf, /datos, /buscar). */
+export function isIndexableInternalHref(href: string): boolean {
+  if (!href) return false;
+  if (href.startsWith("#")) return true;
+  if (/^(https?:|mailto:|tel:)/i.test(href)) {
+    if (!/^https?:\/\/(www\.)?rutatramite\.(com|es)(\/|$)/i.test(href)) return true;
+    try {
+      href = new URL(href).pathname;
+    } catch {
+      return false;
+    }
+  }
+  if (!href.startsWith("/")) return false;
+  const noFrag = href.split("#")[0] ?? "/";
+  const noQuery = noFrag.split("?")[0] ?? "/";
+  const clean = noQuery.length > 1 ? noQuery.replace(/\/+$/, "") : "/";
+  if (ALLOWED_UTILITY_PATHS.has(clean)) return true;
+  if (ALLOWED_NON_HTML_PREFIXES.some((p) => clean.startsWith(p))) return true;
+  return isKeep(clean);
+}

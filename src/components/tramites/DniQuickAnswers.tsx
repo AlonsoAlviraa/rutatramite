@@ -28,7 +28,7 @@ export function DniQuickAnswers() {
       <ol className="mt-3 list-decimal space-y-1 pl-5">{DNI_PASOS.map((p) => <li key={p}>{p}</li>)}</ol>
       <h3 className="mt-5 font-semibold">Documentos que tienes que llevar</h3>
       <ul className="mt-2 list-disc space-y-1 pl-5">{DNI_DOCUMENTOS.map((d) => <li key={d}>{d}</li>)}</ul>
-      <p className="mt-3 text-sm"><a className="underline" href="/dni/cita-previa">Cómo pedir, consultar o anular la cita</a> · <a className="underline" href="/dni/checklist">Lista de documentos</a> · <a className="underline" href="/pasaporte">Pasaporte: precio y cita</a> · <a className="underline" href="/elecciones/dni-caducado-votar">¿Puedo votar con el DNI caducado?</a> · <a className="underline" href="/descargas">Formularios oficiales</a> · <a className="underline" href="/dni/clave-registrarse">Registrarse en Cl@ve</a> · <a className="underline" href="/dni/certificado-digital-fnmt">Certificado digital FNMT</a></p>
+      <p className="mt-3 text-sm"><a className="underline" href="/dni/cita-previa">Cómo pedir, consultar o anular la cita</a> · <a className="underline" href="/dni/checklist">Lista de documentos</a> · <a className="underline" href="/pasaporte">Pasaporte: precio y cita</a> · <a className="underline" href="/descargas">Formularios oficiales</a> · <a className="underline" href="/dni/clave-registrarse">Registrarse en Cl@ve</a> · <a className="underline" href="/dni/certificado-digital-fnmt">Certificado digital FNMT</a></p>
     </section>
     <section id="preguntas-frecuentes" aria-labelledby="dni-faq" className="mt-7" data-dni-faq="">
       <h2 id="dni-faq" className="font-display text-2xl text-mossDark">Preguntas frecuentes sobre el DNI</h2>

@@ -10,8 +10,8 @@ describe("birth registration and children's health records", () => {
     const html = renderToStaticMarkup(createElement(PackIndex, { pack: "bebe" }));
     expect(html).toContain('href="https://www.boe.es/buscar/act.php?id=BOE-A-2011-12628#a46"');
     expect(html).toContain("72 horas");
-    expect(html).toContain("diez días desde el nacimiento");
-    expect(html).toContain("No se suman ambos plazos");
+    expect(html).toContain("diez días");
+    expect(html).not.toContain('href="/bebe/inscripcion-nacimiento-registro-civil"');
   });
 
   it("does not add the hospital and declaration deadlines or send parents to the hospital-only service", () => {

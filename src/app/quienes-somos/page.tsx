@@ -1,8 +1,9 @@
-import { PageShell } from "@/components/ui/PageShell";
+import { ContactEmail } from "@/components/ui/ContactEmail";
 import { JsonLd } from "@/components/empadronamiento/JsonLd";
-import { pageMetadata } from "@/lib/seo/meta";
+import { PageShell } from "@/components/ui/PageShell";
 import { breadcrumbJsonLd } from "@/lib/seo/jsonld";
-import { CONTACT_EMAIL, SITE_ORIGIN } from "@/lib/types";
+import { pageMetadata } from "@/lib/seo/meta";
+import { SITE_ORIGIN } from "@/lib/types";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = pageMetadata({
@@ -24,7 +25,7 @@ export default function QuienesSomosPage() {
           url: `${SITE_ORIGIN}/quienes-somos`,
           inLanguage: "es-ES",
           about: { "@id": `${SITE_ORIGIN}#organization` },
-          dateModified: "2026-11-02",
+          dateModified: "2026-11-23",
         }}
       />
       <JsonLd data={breadcrumbJsonLd([{ name: "Inicio", path: "/" }, { name: "Quiénes somos", path: "/quienes-somos" }])} />
@@ -39,12 +40,20 @@ export default function QuienesSomosPage() {
         con ningún organismo público ni con ningún partido político. Los trámites se hacen
         siempre en la sede oficial del organismo responsable.
       </p>
-      <h2 id="quien-edita" className="pt-4 text-2xl font-semibold">Quién edita RutaTrámite</h2>
+      <h2 id="quien-edita" className="pt-4 text-2xl font-semibold">Quién edita y valida RutaTrámite</h2>
       <p>
-        Las guías las redacta y revisa el Equipo RutaTrámite, y así aparecen firmadas («Por Equipo
-        RutaTrámite»). No atribuimos los textos a personas concretas ni a titulaciones profesionales:
-        lo que respalda cada dato es la fuente oficial enlazada en la propia página, que cualquiera
-        puede abrir y comprobar.
+        RutaTrámite se publica bajo responsabilidad editorial institucional del{" "}
+        <strong>Equipo RutaTrámite</strong>. Cada guía sigue un control en dos fases antes de su
+        publicación o actualización: redacción directa a partir de la norma publicada o sede
+        electrónica competente, y verificación cruzada de enlaces oficiales, importes, plazos y fecha
+        de comprobación.
+      </p>
+      <p>
+        La trazabilidad de cada dato se apoya en la cita directa de su fuente primaria (BOE, INE,
+        ministerios, boletines autonómicos y ordenanzas o sedes municipales) y en un protocolo de
+        corrección continua mediante el buzón{" "}
+        <ContactEmail />, revisado de
+        lunes a viernes para contrastar y rectificar cualquier cambio normativo documentado.
       </p>
       <h2 className="pt-4 text-2xl font-semibold">Método editorial</h2>
       <ul className="list-disc space-y-2 pl-5">
@@ -125,9 +134,18 @@ export default function QuienesSomosPage() {
         </li>
       </ol>
       <p className="text-sm text-ink/70">
-        Última revisión de esta página: <time dateTime="2026-11-02">2 de noviembre de 2026</time> ·
+        Última revisión de esta página: <time dateTime="2026-11-23">23 de noviembre de 2026</time> ·
         Equipo RutaTrámite. Más detalle en <a className="underline" href="/metodologia">Cómo verificamos</a> y{" "}
         <a className="underline" href="/fuentes">Fuentes</a>.
+      </p>
+      <h2 className="pt-4 text-2xl font-semibold">Independencia editorial y financiación</h2>
+      <p>
+        Todas las guías, buscadores y modelos de RutaTrámite son de acceso abierto sin registro ni
+        muros de pago. Actualmente el portal no muestra anuncios de terceros ni contenido
+        patrocinado (la integración publicitaria permanece desactivada). Cuando el proyecto utiliza
+        publicidad programática para cubrir gastos técnicos de alojamiento, ningún anunciante
+        interviene en la selección de fuentes, la redacción ni la clasificación de ayudas u
+        organismos.
       </p>
       <h2 className="pt-4 text-2xl font-semibold">Qué cubrimos</h2>
       <ul className="list-disc space-y-2 pl-5">
@@ -190,7 +208,7 @@ export default function QuienesSomosPage() {
       <h2 id="correcciones" className="pt-4 text-2xl font-semibold">Cómo corregimos errores</h2>
       <p>
         Si encuentras un dato incorrecto o desactualizado, escríbenos a{" "}
-        <a className="underline" href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a> (también desde{" "}
+        <ContactEmail /> (también desde{" "}
         <a className="underline" href="/contacto">Contacto</a>) con el enlace de la página y, si la
         tienes, la fuente oficial. Revisamos el dato contra la fuente, corregimos la guía y
         actualizamos su fecha. Si el dato era correcto, mantenemos el texto y la fuente que lo respalda.

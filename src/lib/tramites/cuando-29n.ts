@@ -866,7 +866,7 @@ export const CUANDO_29N_GUIDES: Guide[] = [
   "reviewedAt": "2026-10-22",
   "path": "/elecciones/tarjeta-censal-cuando-llega",
   "h1": "Tarjeta censal del 29-N: cuándo llega la carta del censo y para qué sirve",
-  "title": "Tarjeta censal 29-N: cuándo llega la carta del censo electoral",
+  "title": "Tarjeta censal 29-N: cuándo llega la carta del censo",
   "description": "El INE envía la tarjeta censal desde el 2 de noviembre con tu mesa y tu colegio. No hace falta para votar. Qué otras cartas electorales pueden llegarte.",
   "lead": "Respuesta corta: la Oficina del Censo Electoral empezará a enviar la tarjeta censal a partir del 2 de noviembre de 2026. Indica tu sección, tu mesa y el local donde votas. No es obligatorio llevarla: para votar basta el DNI, el pasaporte o el carné de conducir con foto.",
   "cta": {

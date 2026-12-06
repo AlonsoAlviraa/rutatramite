@@ -45,7 +45,7 @@ describe("officially checked birth benefits and residence evidence", () => {
     expect(html).toContain("razones excepcionales");
     expect(html).toContain("pasos fronterizos españoles habilitados");
     expect(html).not.toContain("No hay un bot legal");
-    expect(html).toContain('href="/extranjeria/autorizacion-regreso-ex13"');
+    expect(html).not.toContain('href="/extranjeria/autorizacion-regreso-ex13"');
     expect(guide.cta.href).toContain("tramite_autorizacionregreso.php");
   });
 });

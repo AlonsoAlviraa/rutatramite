@@ -23,7 +23,8 @@ describe("front chrome and homepage hierarchy (shipped views)", () => {
     const html = renderToStaticMarkup(createElement(PassportPage));
     expect(html).toContain("Pasaporte en España 2026: cuánto cuesta (30 €), cita y urgente");
     expect(html).toContain('href="/pasaporte/cita-previa"');
-    expect(html).toContain('href="/dni/primera-expedicion-menor"');
+    expect(html).toContain('href="/dni/cita-previa"');
+    expect(html).not.toContain('href="/dni/primera-expedicion-menor"');
     expect(html).not.toContain('href="/dni/caducado-banco"');
     expect(html).not.toContain("El padrón lo gestiona cada Ayuntamiento");
   });
@@ -156,8 +157,8 @@ describe("front chrome and homepage hierarchy (shipped views)", () => {
     expect(comedor).not.toContain("/transporte/t16-como-solicitar");
     expect(comedor).not.toContain("/transporte/abono-joven-estudiante");
     const transporte = renderToStaticMarkup(createElement(PackIndex, { pack: "transporte" }));
-    expect(transporte).toContain("/transporte/t16-como-solicitar");
-    expect(transporte).toContain("/transporte/abono-joven-estudiante");
+    expect(transporte).not.toContain('href="/transporte/t16-como-solicitar"');
+    expect(transporte).not.toContain('href="/transporte/abono-joven-estudiante"');
     expect(transporte).toContain("https://rutatramite.com/transporte");
 
     const extranjeria = renderToStaticMarkup(createElement(PackIndex, { pack: "extranjeria" }));
@@ -346,11 +347,11 @@ describe("front chrome and homepage hierarchy (shipped views)", () => {
     expect(html).toContain("No somos Administración Pública");
   });
 
-  it("keeps one administration phrase in the header, the footer phrase, and the guide disclaimer", () => {
+  it("keeps the header compact without admin boilerplate while footer and guides carry the full disclaimer", () => {
     const header = renderToStaticMarkup(createElement(SiteHeader));
-    expect(header.match(/No somos la Administración/g)).toEqual(["No somos la Administración"]);
+    expect(header).not.toContain("No somos la Administración");
+    expect(header).not.toContain('data-header-disclaimer=""');
     expect(header).toContain("Guía ciudadana independiente");
-    expect(header).toContain('data-header-disclaimer=""');
 
     const footer = renderToStaticMarkup(createElement(SiteFooter));
     expect(footer.match(/No somos Administración/g)).toEqual(["No somos Administración"]);

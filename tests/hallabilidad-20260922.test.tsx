@@ -73,7 +73,7 @@ describe("hallabilidad de las rutas de la auditoría del 22 de septiembre", () =
     const { NO_BRAND_SUFFIX_PATHS, BRAND_SUFFIX, TITLE_MAX, titleWithExperiment } = await import("@/lib/seo/titleExperiment");
     for (const control of ["/dni/cita-previa", "/extranjeria/autorizacion-regreso", "/inventario-fianza-alquiler"]) {
       expect(NO_BRAND_SUFFIX_PATHS.has(control)).toBe(false);
-      expect(titleWithExperiment("x".repeat(70), control)).toBe("x".repeat(70));
+      expect(titleWithExperiment("x".repeat(70), control)).toEqual({ absolute: "x".repeat(70) });
     }
     expect(titleWithExperiment("Corto", "/dni")).toBe("Corto");
     const long = "y".repeat(TITLE_MAX - BRAND_SUFFIX.length + 1);
@@ -87,7 +87,7 @@ describe("hallabilidad de las rutas de la auditoría del 22 de septiembre", () =
       const html = renderToStaticMarkup(await CcaaPage({ params: Promise.resolve({ ccaa: slug }) }));
       const title = heading(meta);
       expect(h1(html)).toBe(title);
-      expect(title).toMatch(/directorio de municipios/);
+      expect(title).toMatch(/directorio municipal/);
       expect(h1(html)).not.toContain(`· ${PRODUCT_NAME}`);
     }
   });
@@ -102,7 +102,9 @@ describe("hallabilidad de las rutas de la auditoría del 22 de septiembre", () =
     const padronLead = before(padron, "Municipios y evidencia");
     expect(padronLead).toContain(cordoba!.name);
     expect(padronLead).toContain(modelo!);
-    expect(padronLead).toContain(`href="${cordoba!.guide_url}"`);
+    expect(padronLead).not.toContain(`href="${cordoba!.guide_url}"`);
+    const madrid = padronDataset().records.find((row) => row.ine_code === "28079");
+    if (madrid) expect(padron).toContain(`href="${madrid.guide_url}"`);
 
     const recursos = renderToStaticMarkup(createElement(RecursosPage));
     const bono = aidDataset().records.find((row) => row.id === "bono-andalucia");

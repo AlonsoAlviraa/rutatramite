@@ -1,9 +1,10 @@
+import { isIndexableInternalHref } from "@/lib/seo/consolidacion";
 import { NEXT_STEPS } from "@/lib/seo/nextSteps";
 
 /** Bloque estático (SSR, sin JS ni medidas dinámicas: no añade CLS). */
 export function NextSteps({ path }: { path: string }) {
-  const steps = NEXT_STEPS[path];
-  if (!steps?.length) return null;
+  const steps = (NEXT_STEPS[path] ?? []).filter((s) => isIndexableInternalHref(s.href));
+  if (!steps.length) return null;
   return (
     <nav aria-labelledby="siguiente-paso-title" className="mt-10 rounded-lg border border-sand p-5" data-next-steps="">
       <h2 id="siguiente-paso-title" className="font-display text-2xl text-mossDark">Tu siguiente paso</h2>

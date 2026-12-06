@@ -10,7 +10,7 @@ import { articleJsonLd } from "@/lib/seo/jsonld";
 import { ccaaBySlug, loadTerritories } from "@/lib/geo/territories";
 import { CIUDADES_AUTONOMAS_PADRON } from "@/lib/hub/ciudadesAutonomas";
 import { GUIA_REGIONAL } from "@/lib/hub/guiaRegional-20261101";
-import { isMerged } from "@/lib/seo/consolidacion";
+import { isIndexableInternalHref, isKeep, isMerged } from "@/lib/seo/consolidacion";
 
 const RELATED_ESCENARIOS = [
   { href: "/empadronarse/sin-contrato", label: "Sin contrato" },
@@ -63,7 +63,11 @@ export function HubView({
       <GeoLead>{model.lead}</GeoLead>
       {provinces.length > 0 ? <nav aria-label="Directorios territoriales" className="mt-6">
         <h2 className="font-display text-2xl text-mossDark">Explorar por territorio</h2>
-        <ul className="mt-3 flex flex-wrap gap-x-5 gap-y-2">{provinces.map(province => <li key={province.code}><a className="inline-flex min-h-11 items-center underline underline-offset-4" href={isMerged(provinciaPath(ccaaSlug, province.slug)) ? (provinces.length > 1 ? `#provincia-${province.slug}` : "#localidades") : provinciaPath(ccaaSlug, province.slug)}>{province.name}</a></li>)}</ul>
+        <ul className="mt-3 flex flex-wrap gap-x-5 gap-y-2">{provinces.map(province => {
+          const pPath = provinciaPath(ccaaSlug, province.slug);
+          const href = isMerged(pPath) ? (provinces.length > 1 ? `#provincia-${province.slug}` : "#localidades") : (isKeep(pPath) ? pPath : null);
+          return <li key={province.code}>{href ? <a className="inline-flex min-h-11 items-center underline underline-offset-4" href={href}>{province.name}</a> : <span className="inline-flex min-h-11 items-center text-ink/80">{province.name}</span>}</li>;
+        })}</ul>
       </nav> : null}
       {model.municipios.length > 0 ? <DirectorySearch label="Buscar municipio" placeholder="Escribe el nombre del municipio" hint="Busca entre los municipios de este listado." entries={model.municipios.map((m) => ({title: m.name, href: m.path, aliases: m.search_alias, category: "Ficha de empadronamiento"}))} /> : null}
       {model.paragraphs.map((p, i) => (
@@ -77,9 +81,15 @@ export function HubView({
           <ul className="mt-4 flex flex-wrap gap-2 text-sm">
             {top.map((m) => (
               <li key={m.ine_code}>
-                <a className="inline-flex min-h-11 items-center underline underline-offset-4 px-3 py-1.5" href={m.path}>
-                  {m.name}
-                </a>
+                {isKeep(m.path) ? (
+                  <a className="inline-flex min-h-11 items-center underline underline-offset-4 px-3 py-1.5" href={m.path}>
+                    {m.name}
+                  </a>
+                ) : (
+                  <span className="inline-flex min-h-11 items-center px-3 py-1.5 text-ink/80">
+                    {m.name}
+                  </span>
+                )}
               </li>
             ))}
           </ul>
@@ -111,9 +121,15 @@ export function HubView({
           <ul className="mt-4 flex flex-wrap gap-2 text-sm">
             {rest.map((m) => (
               <li key={m.ine_code}>
-                <a className="inline-flex min-h-11 items-center underline underline-offset-4 px-3 py-1.5" href={m.path}>
-                  {m.name}
-                </a>
+                {isKeep(m.path) ? (
+                  <a className="inline-flex min-h-11 items-center underline underline-offset-4 px-3 py-1.5" href={m.path}>
+                    {m.name}
+                  </a>
+                ) : (
+                  <span className="inline-flex min-h-11 items-center px-3 py-1.5 text-ink/80">
+                    {m.name}
+                  </span>
+                )}
               </li>
             ))}
           </ul>
@@ -127,7 +143,7 @@ export function HubView({
             return (
               <div key={pr.code} id={`provincia-${pr.slug}`} className="mt-4">
                 <h3 className="font-display text-xl text-mossDark">Provincia de {pr.name} ({ms.length} localidades)</h3>
-                <ul className="mt-2 flex flex-wrap gap-2 text-sm">{ms.map((m) => <li key={m.ine_code}><a className="inline-flex min-h-11 items-center underline underline-offset-4 px-3 py-1.5" href={m.path}>{m.name}</a></li>)}</ul>
+                <ul className="mt-2 flex flex-wrap gap-2 text-sm">{ms.map((m) => <li key={m.ine_code}>{isKeep(m.path) ? <a className="inline-flex min-h-11 items-center underline underline-offset-4 px-3 py-1.5" href={m.path}>{m.name}</a> : <span className="inline-flex min-h-11 items-center px-3 py-1.5 text-ink/80">{m.name}</span>}</li>)}</ul>
               </div>
             );
           })}
@@ -139,7 +155,7 @@ export function HubView({
           {model.resumen.map((p, i) => <p key={i} className="mt-3 leading-relaxed">{p}</p>)}
           {model.verificadas.map((c) => (
             <div key={c.path} className="mt-6 break-words">
-              <h3 className="font-display text-xl text-mossDark"><a className="underline underline-offset-4" href={c.path}>{c.name}</a></h3>
+              <h3 className="font-display text-xl text-mossDark">{isKeep(c.path) ? <a className="underline underline-offset-4" href={c.path}>{c.name}</a> : c.name}</h3>
               <ul className="mt-2 list-disc space-y-1 pl-5">
                 <li><strong>Canal:</strong> {c.canal}.</li>
                 <li><strong>Cita:</strong> {c.cita}.</li>
@@ -162,7 +178,7 @@ export function HubView({
           {guia.intro.map((p, i) => <p key={i} className="mt-3 leading-relaxed">{p}</p>)}
           {guia.ciudades.map((c) => (
             <div key={c.ficha} className="mt-6 break-words">
-              <h3 className="font-display text-xl text-mossDark"><a className="underline underline-offset-4" href={c.ficha}>{c.nombre}</a></h3>
+              <h3 className="font-display text-xl text-mossDark">{isKeep(c.ficha) ? <a className="underline underline-offset-4" href={c.ficha}>{c.nombre}</a> : c.nombre}</h3>
               <ul className="mt-2 list-disc space-y-1 pl-5">{c.datos.map((d, i) => <li key={i}>{d}</li>)}</ul>
               <p className="mt-2 text-sm">{c.fuentes.map((l, i) => <span key={l.href}>{i ? " · " : ""}<a className="inline-flex min-h-11 items-center underline underline-offset-4" href={l.href} rel="noopener">{l.label}</a></span>)}</p>
             </div>
@@ -171,7 +187,7 @@ export function HubView({
           <ol className="mt-2 list-decimal space-y-1 pl-5">{guia.ejemplo.pasos.map((p, i) => <li key={i}>{p}</li>)}</ol>
           <h3 className="mt-6 font-display text-xl text-mossDark">Preguntas frecuentes</h3>
           {guia.faqs.map((f, i) => <div key={i} className="mt-3"><p className="font-semibold">{f.q}</p><p className="leading-relaxed">{f.a}</p></div>)}
-          <p className="mt-4 text-sm">{guia.enlaces.map((l, i) => <span key={l.href}>{i ? " · " : ""}<a className="inline-flex min-h-11 items-center underline underline-offset-4" href={l.href}>{l.label}</a></span>)}</p>
+          <p className="mt-4 text-sm">{guia.enlaces.filter((l) => isIndexableInternalHref(l.href)).map((l, i) => <span key={l.href}>{i ? " · " : ""}<a className="inline-flex min-h-11 items-center underline underline-offset-4" href={l.href}>{l.label}</a></span>)}</p>
           <p className="mt-2 text-sm text-ink/70">Por Equipo RutaTrámite · revisado el <time dateTime={guia.reviewedOn}>{guia.reviewedOn}</time> contra las fuentes oficiales enlazadas.</p>
         </section>
       ) : null}

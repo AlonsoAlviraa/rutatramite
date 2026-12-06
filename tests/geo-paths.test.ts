@@ -3,6 +3,7 @@ import { loadIndex } from "@/lib/data/load";
 import { ccaaPath, municipioPath, provinciaPath } from "@/lib/geo/paths";
 import { allCcaaHubs, loadTerritories } from "@/lib/geo/territories";
 import { renderCcaaHubHtml, renderProvinciaHubHtml } from "@/lib/render/server";
+import { isKeep } from "@/lib/seo/consolidacion";
 
 describe("SITE_MAP geo URLs and hubs", () => {
   it("every catalog ine_code resolves to /empadronarse/{ccaa}/{provincia}/{municipio}", () => {
@@ -38,8 +39,11 @@ describe("SITE_MAP geo URLs and hubs", () => {
         c.slug,
         c.province_codes.map((code) => t.provinces[code].name),
       );
+      const decoded = html.replace(/&#x27;/g, "'");
       for (const m of listed) {
-        expect(html, m.ine_code).toContain(m.path);
+        expect(decoded, m.ine_code).toContain(m.name);
+        if (isKeep(m.path)) expect(html, m.ine_code).toContain(`href="${m.path}"`);
+        else expect(html, m.ine_code).not.toContain(`href="${m.path}"`);
       }
     }
 
@@ -48,9 +52,12 @@ describe("SITE_MAP geo URLs and hubs", () => {
         const p = t.provinces[code];
         const listed = index.filter((m) => m.province_code === code);
         const html = renderProvinciaHubHtml(p.name, c.name, c.slug, p.slug);
-        expect(html).toContain(provinciaPath(c.slug, p.slug).split("/")[2] ? p.name : p.name);
+        const decoded = html.replace(/&#x27;/g, "'");
+        expect(decoded).toContain(provinciaPath(c.slug, p.slug).split("/")[2] ? p.name : p.name);
         for (const m of listed) {
-          expect(html, m.ine_code).toContain(m.path);
+          expect(decoded, m.ine_code).toContain(m.name);
+          if (isKeep(m.path)) expect(html, m.ine_code).toContain(`href="${m.path}"`);
+          else expect(html, m.ine_code).not.toContain(`href="${m.path}"`);
         }
       }
     }

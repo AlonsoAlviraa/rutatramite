@@ -1,4 +1,5 @@
 import { escenarioPath } from "@/lib/geo/paths";
+import { isIndexableInternalHref, isKeep } from "@/lib/seo/consolidacion";
 import { isFichaIndexable } from "@/lib/seo/localSignals";
 import { fichaSeo } from "@/lib/seo/meta";
 import type { Municipio, MunicipioIndexEntry } from "@/lib/types";
@@ -362,7 +363,7 @@ function legalBlock(m: Municipio): string[] {
 
 export function neighborsOf(m: Municipio, index: MunicipioIndexEntry[], n = 5): MunicipioIndexEntry[] {
   return index
-    .filter((x) => x.province_code === m.province_code && x.ine_code !== m.ine_code)
+    .filter((x) => x.province_code === m.province_code && x.ine_code !== m.ine_code && isKeep(x.path))
     .sort((a, b) => (b.poblacion ?? 0) - (a.poblacion ?? 0))
     .slice(0, n);
 }
@@ -402,7 +403,7 @@ function guiaLocal(m: Municipio): FichaSection | null {
     paragraphs: [...g.intro, `Por Equipo RutaTrámite · revisado el ${g.reviewedOn} contra las fuentes oficiales enlazadas.`],
     lists: [[g.ejemplo.titulo, ...g.ejemplo.pasos]],
     tables: [{ caption: `Datos oficiales comprobados el ${g.reviewedOn}`, headers: ["Dato", "Qué dice la fuente", "Fuente"], rows: g.datos.map((r) => [...r]) }],
-    links: g.enlaces,
+    links: g.enlaces.filter((l) => isIndexableInternalHref(l.href)),
   };
 }
 
@@ -534,15 +535,6 @@ export function buildFichaModel(m: Municipio, index: MunicipioIndexEntry[]): Fic
         name: f.q,
         acceptedAnswer: { "@type": "Answer", text: f.a },
       })),
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "GovernmentService",
-      name: `Alta en el Padrón municipal de ${m.name}`,
-      provider: { "@type": "GovernmentOrganization", name: org },
-      serviceType: "Empadronamiento",
-      areaServed: m.name,
-      ...(m.sede_url ? { url: m.sede_url } : {}),
     },
   ];
   for (const o of m.oficinas ?? []) {

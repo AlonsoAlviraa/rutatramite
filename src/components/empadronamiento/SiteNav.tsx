@@ -4,16 +4,17 @@ import { useRef, useState, type KeyboardEvent } from "react";
 import { usePathname } from "next/navigation";
 
 export const NAV_LINKS = [
-  { href: "/#tramites", label: "Explorar trámites" },
-  { href: "/elecciones", label: "Elecciones" },
   { href: "/empadronarse", label: "Padrón" },
+  { href: "/mayores/descuentos", label: "Mayores +65" },
+  { href: "/trabajo", label: "Pensiones" },
   { href: "/dni", label: "DNI y pasaporte" },
-  { href: "/transporte", label: "Transporte" },
-  { href: "/modelos", label: "Modelos" },
-  { href: "/ayudas", label: "Ayudas y plazos" },
-  { href: "/alquiler", label: "Alquiler" },
   { href: "/extranjeria", label: "Extranjería" },
   { href: "/becas", label: "Becas" },
+  { href: "/alquiler", label: "Alquiler" },
+  { href: "/ayudas", label: "Ayudas y plazos" },
+  { href: "/transporte", label: "Transporte" },
+  { href: "/modelos", label: "Modelos" },
+  { href: "/elecciones", label: "Elecciones" },
 ] as const;
 
 export const NAV_MOBILE_LINKS = [
@@ -62,8 +63,8 @@ export function SiteNav({ pathname: pathnameOverride }: { pathname?: string | nu
         id="nav-principal"
         className={
           open
-            ? "site-nav is-open flex w-full min-w-0 flex-col flex-wrap items-stretch gap-0 border-t border-sand py-3 min-[1280px]:w-auto min-[1280px]:flex-row min-[1280px]:items-center min-[1280px]:justify-end min-[1280px]:!gap-x-3 min-[1280px]:border-0 min-[1280px]:py-0"
-            : "site-nav hidden min-w-0 flex-wrap min-[1280px]:flex min-[1280px]:items-center min-[1280px]:justify-end min-[1280px]:!gap-x-3"
+            ? "site-nav is-open flex w-full flex-col flex-wrap items-stretch gap-0 border-t border-sand py-3 min-[1280px]:w-auto min-[1280px]:flex-row min-[1280px]:flex-wrap min-[1280px]:items-center min-[1280px]:justify-end min-[1280px]:!gap-x-3 min-[1280px]:border-0 min-[1280px]:py-0"
+            : "site-nav hidden flex-wrap min-[1280px]:flex min-[1280px]:flex-wrap min-[1280px]:items-center min-[1280px]:justify-end min-[1280px]:!gap-x-3"
         }
         aria-label="Secciones"
         onKeyDown={closeOnEscape}

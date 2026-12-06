@@ -23,7 +23,7 @@ import { AYUDAS_GOBIERNO_NOTE } from "@/lib/tramites/ayudas-por-gobierno";
 import { PromesasDataBar, PromesasMatrix } from "@/components/tramites/PromesasData";
 import { PROMESAS_29N_NOTE, PROMESAS_29N_UPDATED } from "@/lib/tramites/promesas-29n";
 import { absoluteUrl } from "@/lib/geo/paths";
-import { isMerged } from "@/lib/seo/consolidacion";
+import { isIndexableInternalHref, isKeep, isMerged } from "@/lib/seo/consolidacion";
 import { PromesasPorComunidad } from "@/components/tramites/PromesasPorComunidad";
 import { articleJsonLd } from "@/lib/seo/jsonld";
 import { ELECCIONES_HUB_REVIEWED } from "@/lib/seo/elecciones-hub";
@@ -111,7 +111,10 @@ const titles: Record<GuidePack, { h1: string; lead: string }> = {
 };
 
 function RelatedLinks({ path }: { path: string }) {
-  const items = (RELATED_LINKS[path] ?? []).map((p) => ALL_GUIDES.find((g) => g.path === p)).filter((g): g is NonNullable<typeof g> => Boolean(g));
+  const items = (RELATED_LINKS[path] ?? [])
+    .filter((p) => isIndexableInternalHref(p))
+    .map((p) => ALL_GUIDES.find((g) => g.path === p))
+    .filter((g): g is NonNullable<typeof g> => Boolean(g));
   if (!items.length) return null;
   return (
     <nav aria-labelledby="relacionadas-title" className="mt-8" data-related-links="">
@@ -129,8 +132,8 @@ export function PackIndex({ pack, focus }: { pack: GuidePack; focus?: "pasaporte
     h1: PACK_DOCUMENT_HEADINGS.pasaporte,
     lead: "Respuesta corta: el pasaporte cuesta 30 € en 2026, salvo exención, y la cita es gratuita en citapreviadnie.es o en el 060. El DNI cuesta 12 €. Aquí tienes cómo pedir cita, qué documentos llevar, el pasaporte urgente, el de menores y qué hacer ante un viaje próximo o una pérdida en el extranjero.",
   } : titles[pack];
-  const sinCita = passport ? guidesByPack("viaje").find((guide) => guide.path === "/pasaporte/caducado-sin-cita") : undefined;
-  const guides = guidesByPack(pack).filter((guide) => !isMerged(guide.path)).filter((guide) => !passport ||
+  const sinCita = passport ? guidesByPack("viaje").find((guide) => guide.path === "/pasaporte/caducado-sin-cita" && isKeep(guide.path)) : undefined;
+  const guides = guidesByPack(pack).filter((guide) => isKeep(guide.path) && !isMerged(guide.path)).filter((guide) => !passport ||
     guide.path.startsWith("/pasaporte/") ||
     ["/dni/primera-expedicion-menor", "/dni/misma-cita-pasaporte", "/dni/checklist"].includes(guide.path));
   return (
@@ -147,15 +150,12 @@ export function PackIndex({ pack, focus }: { pack: GuidePack; focus?: "pasaporte
         <nav aria-labelledby="empieza-29n-title" className="mt-6 border border-sand p-4" data-elecciones-empieza="">
           <h2 id="empieza-29n-title" className="font-display text-2xl text-mossDark">Empieza aquí</h2>
           <ul className="mt-3 list-disc space-y-1 pl-5">
-            <li><a className="underline" href="/elecciones/calendario-29-noviembre">Calendario de las elecciones del 29 de noviembre: todas las fechas oficiales</a></li>
+            <li>Calendario de las elecciones del 29 de noviembre (RD 806/2026)</li>
             <li><a className="underline" href="/elecciones/consultar-censo-electoral">Consultar el censo electoral: comprueba tu inscripción y tu mesa</a></li>
             <li><a className="underline" href="/elecciones/tarjeta-censal-cuando-llega">Tarjeta censal: cuándo llega y si hace falta para votar</a></li>
             <li><a className="underline" href="/elecciones/voto-por-correo">Voto por correo: solicitud hasta el 19 de noviembre</a></li>
             <li><a className="underline" href="/elecciones/que-pasa-si-no-voto">¿Qué pasa si no voto? No hay multa</a></li>
-            <li><a className="underline" href="/elecciones/programas-electorales-29n">Programas electorales del 29-N: cuáles se han publicado</a></li>
-            <li><a className="underline" href="/elecciones/promesas">Promesas del 29-N: qué propone cada partido</a> · Fichas (orden por votos en 2023):{" "}
-              {PARTY_PAGES.map((p, i) => (<span key={p.href}>{i ? " · " : ""}<a className="underline" href={p.href}>{p.label}</a></span>))}
-            </li>
+            <li><a className="underline" href="/elecciones/promesas">Promesas del 29-N: qué propone cada partido</a> ({PARTY_PAGES.map((p) => p.label).join(" · ")})</li>
           </ul>
           <p className="mt-3 text-sm" data-elecciones-reviewed="">Por Equipo RutaTrámite · Revisado el <time dateTime={ELECCIONES_HUB_REVIEWED}>14 de noviembre de 2026</time>. Fuentes: <a className="underline" href="https://www.boe.es/eli/es/rd/2026/10/05/806">BOE, Real Decreto 806/2026</a> · <a className="underline" href="https://www.juntaelectoralcentral.es/cs/jec/documentos/eg2026_calendario.pdf">calendario de la Junta Electoral Central</a> · <a className="underline" href="https://www.ine.es/dyngs/Prensa/EG2026.htm">nota del INE</a> · <a className="underline" href="https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672">LOREG</a>.</p>
         </nav>
@@ -255,12 +255,12 @@ export function PackIndex({ pack, focus }: { pack: GuidePack; focus?: "pasaporte
           <PromesasPorComunidad />
           <section id="preguntas" className="mt-8 space-y-3" data-promesas-faq="">
             <h2 className="font-display text-2xl text-mossDark">Preguntas frecuentes</h2>
-            <p><strong>¿Están publicados los programas electorales?</strong> A 14 de noviembre de 2026, el PP, Vox y Democracia 21 han presentado el suyo; el PSOE lo presenta el 15 de noviembre, según la prensa; de Frente Amplio y Podemos no hemos localizado el programa completo. Las medidas de esta página son anteriores a los programas. Estado de cada uno, con fuente: <a className="underline" href="/elecciones/programas-electorales-29n">programas electorales del 29-N</a>.</p>
+            <p><strong>¿Están publicados los programas electorales?</strong> A 14 de noviembre de 2026, el PP, Vox y Democracia 21 han presentado el suyo; el PSOE lo presenta el 15 de noviembre, según la prensa; de Frente Amplio y Podemos no hemos localizado el programa completo. Las medidas de esta página son anteriores a los programas.</p>
             <p><strong>¿Cómo afectan las promesas en mi comunidad?</strong> Mira la <a className="underline" href="#por-comunidad">tabla por comunidad</a>: qué medidas se aplicarían igual, cuáles necesitarían también al gobierno autonómico y cuáles solo en parte o no tal cual, con la fuente de cada una.</p>
             <p><strong>¿Recomendáis algún voto?</strong> No. Mismo formato para todos los partidos y sin valoraciones.</p>
             <p><strong>¿Puedo descargar los datos?</strong> Sí: <a className="underline" href="/datos/promesas-29n.csv">CSV</a> y <a className="underline" href="/datos/promesas-29n.json">JSON</a>, con cita, enlace y fecha de cada medida.</p>
           </section>
-          <p className="mt-4 text-sm" data-neutrality-note="">{PROMESAS_29N_NOTE} Actualizado el <time dateTime={PROMESAS_29N_UPDATED}>{PROMESAS_29N_UPDATED}</time>. <a className="underline" href="/elecciones/promesas/metodologia">Metodología</a></p>
+          <p className="mt-4 text-sm" data-neutrality-note="">{PROMESAS_29N_NOTE} Actualizado el <time dateTime={PROMESAS_29N_UPDATED}>{PROMESAS_29N_UPDATED}</time>.</p>
         </>
       ) : null}
       {pack === "elecciones" ? (
@@ -269,11 +269,6 @@ export function PackIndex({ pack, focus }: { pack: GuidePack; focus?: "pasaporte
           <p className="mt-2">Recogemos las medidas y declaraciones de PP, PSOE, Vox, Frente Amplio, Podemos y Democracia 21 con cita, fuente y fecha, en el mismo formato para todos y sin valoraciones.</p>
           <ul className="mt-2 list-disc space-y-1 pl-5">
             <li><a className="underline" href="/elecciones/promesas">Promesas del 29-N: qué propone cada partido, por comunidad y perfil</a></li>
-            <li><a className="underline" href="/elecciones/promesas/que-propone-cada-partido-vivienda">Vivienda: qué propone cada partido</a></li>
-            <li><a className="underline" href="/elecciones/promesas/que-propone-cada-partido-sanidad">Sanidad: qué propone cada partido</a></li>
-            <li data-partidos-simetricos="">Ficha de cada partido (orden por votos en 2023):{" "}
-              {PARTY_PAGES.map((p, i) => (<span key={p.href}>{i ? " · " : ""}<a className="underline" href={p.href}>{p.label}</a></span>))}
-            </li>
             <li><a className="underline" href="/ayudas-por-gobierno">Ayudas del Estado según cada gobierno desde 1996 (informativo, no partidista)</a></li>
           </ul>
         </section>
@@ -331,6 +326,28 @@ export function PackIndex({ pack, focus }: { pack: GuidePack; focus?: "pasaporte
         <p className="mt-8 text-sm">
           Las guías pueden describir convocatorias cerradas. Revisa el año académico y los avisos del organismo antes de presentar una solicitud.
         </p>
+      ) : null}
+      {pack === "transporte" ? (
+        <section aria-labelledby="transporte-guia-rapida" className="mt-8 space-y-3 border-t border-sand pt-6">
+          <h2 id="transporte-guia-rapida" className="font-display text-2xl text-mossDark">Cómo elegir abono de transporte según edad y ciudad</h2>
+          <p>En España cada consorcio metropolitano o ayuntamiento fija las condiciones de sus tarjetas nominativas de transporte público. Antes de pedir una tarjeta presencialmente, conviene revisar qué tres requisitos suelen comprobar los organismos:</p>
+          <ul className="list-disc space-y-2 pl-5">
+            <li><strong>Edad y situación personal:</strong> títulos infantiles gratuitos (como la T-16 de Barcelona), abonos jóvenes por tramo autonómico (como el Abono Joven del CRTM en Madrid) y tarifas sénior o gratuitas para mayores de 60 o 65 años y pensionistas.</li>
+            <li><strong>Empadronamiento o residencia:</strong> muchos abonos municipales subvencionados (EMT València, TUSSAM Sevilla, AMB Barcelona o CRTM Madrid) exigen constar en el padrón municipal del ámbito del consorcio, en ocasiones con una antigüedad mínima.</li>
+            <li><strong>Tarjeta soporte personal e incidencias estatales:</strong> casi todos los abonos bonificados requieren emitir una tarjeta nominativa con fotografía y documento de identidad en vigor (tasa de soporte o emisión única). Si viajas en trenes de media o larga distancia, revisa también las condiciones de reembolso ante incidencias y la <a className="underline" href="/mayores/descuentos/tarjeta-dorada-renfe">Tarjeta Dorada de Renfe</a> o el <a className="underline" href="/mayores/descuentos">buscador de descuentos en transporte por código postal</a>.</li>
+          </ul>
+        </section>
+      ) : null}
+      {pack === "fp" ? (
+        <section aria-labelledby="fp-guia-rapida" className="mt-8 space-y-3 border-t border-sand pt-6">
+          <h2 id="fp-guia-rapida" className="font-display text-2xl text-mossDark">Claves de la admisión y matrícula en Formación Profesional</h2>
+          <p>A diferencia de una convocatoria única nacional, las fechas de preinscripción, publicación de listas de admitidos, adjudicación de vacantes de septiembre y solicitudes de convalidación las gestiona cada comunidad autónoma a través de su consejería de Educación:</p>
+          <ul className="list-disc space-y-2 pl-5">
+            <li><strong>Reserva dentro de plazo:</strong> presentar la solicitud ordinaria en la sede autonómica es obligatorio aunque estés pendiente de aprobar módulos o pruebas de acceso; si se pasa la fecha ordinaria, deberás esperar a la fase extraordinaria o a resultas/vacantes presenciales.</li>
+            <li><strong>Documentación académica previa:</strong> prepara el certificado oficial de notas o título previo (ESO, Bachillerato, Técnico o prueba de acceso), el DNI o NIE y la acreditación de requisitos de acceso o exención de tasas en su caso.</li>
+            <li><strong>Convalidaciones y compatibilidad con becas:</strong> una vez matriculado en el centro docente, puedes tramitar la convalidación de módulos superados previamente aportando el certificado académico oficial. Recuerda revisar por separado los plazos de las <a className="underline" href="/becas">becas MEC o autonómicas de estudios no universitarios</a>.</li>
+          </ul>
+        </section>
       ) : null}
       <footer className="mt-12 border-t border-sand pt-6">
         <Disclaimer text={DISCLAIMER_GENERICO} />

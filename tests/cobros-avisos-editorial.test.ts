@@ -55,7 +55,7 @@ describe("cobros y avisos que no son el trámite", () => {
     expect(html).toContain("https://administracion.gob.es/tramites-electronicos/servicioselectronicosfrecuentes/obtencion-certificado-electronico-fnmt");
     expect(html).toContain("2,99 € más impuestos");
     expect(html).toContain("forma gratuita");
-    expect(html).toContain('href="/extranjeria/certificado-digital-nie"');
+    expect(html).not.toContain('href="/extranjeria/certificado-digital-nie"');
   });
 
   it("limita la beca al recurso sin coste y no declara gratuita la solicitud", () => {

@@ -12,32 +12,61 @@ import { GuideChartSvg } from "@/components/tramites/GuideChartSvg";
 import { NextSteps } from "@/components/tramites/NextSteps";
 import { MapaVotoUtilSection } from "@/components/elecciones/MapaVotoUtilSection";
 import { DocumentChecklist } from "@/components/tramites/DocumentChecklist";
+import { CalculadoraJubilacion } from "@/components/trabajo/CalculadoraJubilacion";
+import { ComprobadorBonoSocial } from "@/components/mayores/ComprobadorBonoSocial";
+import { AlertCaptureBox } from "@/components/conversion/AlertCaptureBox";
+import { PartnerHelpCard } from "@/components/conversion/PartnerHelpCard";
+import { isIndexableInternalHref, isKeep } from "@/lib/seo/consolidacion";
+import type { PartnerCategory } from "@/lib/monetization/partners";
 import type { DocumentProcedure } from "@/lib/tramites/document-checklists";
+
+const PENSION_CALC_PATHS = new Set([
+  "/trabajo/como-pedir-la-jubilacion",
+  "/trabajo/revalorizacion-pensiones-2026",
+  "/trabajo/jubilacion-anticipada-2026",
+  "/trabajo/pension-no-contributiva-2026",
+]);
+
+function partnerCategoryForGuide(guide: Guide): PartnerCategory | null {
+  if (guide.path === "/mayores/descuentos/bono-social-electrico-pensionistas") return "energia";
+  if (guide.path.startsWith("/mayores/")) return "seguros-senior";
+  if (guide.pack === "trabajo" || guide.pack === "extranjeria" || guide.pack === "alquiler") return "gestoria";
+  return null;
+}
 
 /** Section hubs that differ from the pack index (e.g. /pasaporte/* lives in the DNI pack). */
 const SECTION_HUBS: Record<string, string> = {
   "/pasaporte": "Pasaporte: precio, cita y pasaporte urgente",
   "/dni": "DNI: cita previa, precio y renovación",
+  "/mayores/descuentos": "Descuentos para jubilados y mayores (buscador 2026)",
 };
 
 export function GuideView({ guide }: { guide: Guide }) {
   const faqs = guideFaqs(guide);
   const formularios = descargasForGuide(guide.path);
-  const sectionHub = "/" + guide.path.split("/")[1];
+  const sectionHub = guide.path.startsWith("/mayores/descuentos/")
+    ? "/mayores/descuentos"
+    : "/" + guide.path.split("/")[1];
   const hubLink = SECTION_HUBS[sectionHub] && sectionHub !== guide.path && sectionHub !== PACK_INDEX_PATH[guide.pack]
     ? [{ href: sectionHub, label: SECTION_HUBS[sectionHub] }] : [];
   const related = [...guide.related, ...hubLink].filter((link, index, links) =>
-    link.href !== guide.path && links.findIndex((item) => item.href === link.href) === index,
+    link.href !== guide.path && isIndexableInternalHref(link.href) && links.findIndex((item) => item.href === link.href) === index,
   );
+  const keepGuide = isKeep(guide.path);
+  const partnerCategory = keepGuide ? partnerCategoryForGuide(guide) : null;
+  const showAlerts = keepGuide && (guide.path.startsWith("/mayores/") || guide.pack === "trabajo" || guide.pack === "alquiler" || guide.pack === "becas");
   const modified = guide.reviewedAt ?? LAST_VERIFIED;
   const checklist = ({ "/dni/checklist": "dni-renovacion", "/dni/renovar-caducado": "dni-renovacion", "/dni/primera-expedicion-menor": "dni-primero", "/pasaporte/cita-previa": "pasaporte", "/pasaporte/bebe": "pasaporte-menor" } as Record<string,DocumentProcedure>)[guide.path];
   const indexPath = PACK_INDEX_PATH[guide.pack];
+  const parentCrumb = guide.path.startsWith("/mayores/descuentos/")
+    ? { name: "Descuentos para mayores", path: "/mayores/descuentos" }
+    : { name: packLabel(guide.pack), path: indexPath };
   const crumbs =
     guide.path === indexPath
       ? [{ name: "Inicio", path: "/" }, { name: guide.h1, path: guide.path }]
       : [
           { name: "Inicio", path: "/" },
-          { name: packLabel(guide.pack), path: indexPath },
+          parentCrumb,
           { name: guide.h1, path: guide.path },
         ];
   return (
@@ -70,6 +99,8 @@ export function GuideView({ guide }: { guide: Guide }) {
       </nav>
       <div className="guide-reading min-w-0 max-w-full" data-reading-column="">
       {checklist && <DocumentChecklist initial={checklist} />}
+      {PENSION_CALC_PATHS.has(guide.path) && <CalculadoraJubilacion />}
+      {guide.path === "/mayores/descuentos/bono-social-electrico-pensionistas" && <ComprobadorBonoSocial />}
       {guide.sections.map((s) => (
         <section key={s.id} id={s.id} className="mt-10 space-y-4">
           <h2 className="font-display text-2xl text-mossDark">{s.title}</h2>
@@ -87,7 +118,7 @@ export function GuideView({ guide }: { guide: Guide }) {
           ))}
           {s.chart ? <GuideChartSvg chart={s.chart} /> : null}
           {s.table ? (
-            <div className="guide-table-wrap" data-guide-table="">
+            <div className="guide-table-wrap" data-guide-table="" role="region" aria-label={s.table.caption} tabIndex={0}>
               <table className="guide-table w-full border-collapse text-left">
                 <caption className="mb-2 text-left font-semibold">{s.table.caption}</caption>
                 <thead>
@@ -131,6 +162,10 @@ export function GuideView({ guide }: { guide: Guide }) {
         </section>
       )}
       <NextSteps path={guide.path} />
+      {showAlerts ? (
+        <AlertCaptureBox shareUrl={`https://rutatramite.com${guide.path}`} shareLabel={guide.h1} />
+      ) : null}
+      {partnerCategory ? <PartnerHelpCard category={partnerCategory} /> : null}
       <section id="fuentes" className="mt-10 border-t border-sand pt-5">
         <h2 className="font-display text-2xl text-mossDark">Fuentes y comprobación</h2>
         <p className="mt-3">{guide.pack === "modelos"

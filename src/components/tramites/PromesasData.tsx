@@ -1,5 +1,6 @@
 import { JsonLd } from "@/components/empadronamiento/JsonLd";
 import { PROMESAS_EXPORT, promesasDatasetJsonLd, promesasMatrix } from "@/lib/promesas-data";
+import { isKeep } from "@/lib/seo/consolidacion";
 
 const MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"];
 export function fechaLarga(iso: string) {
@@ -17,7 +18,7 @@ export function PromesasDataBar() {
         <strong>Última actualización de los datos: <time dateTime={u}>{fechaLarga(u)}</time>.</strong>{" "}
         Cada medida lleva cita, enlace y fecha de su fuente. Descargar datos:{" "}
         <a className="underline" href="/datos/promesas-29n.csv">CSV</a> · <a className="underline" href="/datos/promesas-29n.json">JSON</a> ·{" "}
-        <a className="underline" href="/elecciones/promesas/metodologia">Metodología</a>
+        <span>Metodología</span>
       </p>
     </>
   );
@@ -37,7 +38,7 @@ export function PromesasMatrix() {
           <tbody>
             {m.rows.map((r) => (
               <tr key={r.id}>
-                <th scope="row"><a href={`/elecciones/promesas/partido-${r.id}`}>{r.name}</a></th>
+                <th scope="row">{isKeep(`/elecciones/promesas/partido-${r.id}`) ? <a href={`/elecciones/promesas/partido-${r.id}`}>{r.name}</a> : r.name}</th>
                 {r.counts.map((c, i) => <td key={i} data-label={m.topics[i][1]}>{c}</td>)}
                 <td data-label="Programa del 29-N">{r.programa.startsWith("http") ? <a className="underline" href={r.programa}>Programa oficial</a> : <>{r.programa} (<a className="underline" href={r.web}>web oficial</a>)</>}</td>
               </tr>

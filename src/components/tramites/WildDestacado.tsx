@@ -37,7 +37,7 @@ export function WildDestacado() {
         <li>Alberto Núñez Feijóo (PP), Santiago Abascal (Vox) y Ada Colau (Frente Amplio) también han aceptado ir a The Wild Project, según Jordi Wild (<a className="underline" href={WILD_JORDI_PLAN.href}>22 de octubre</a>).</li>
         <li>Pedro Sánchez fue a La Revuelta (La 1) el 22 de octubre.</li>
       </ul>
-      <p className="mt-3">Todas las entrevistas de los candidatos, con su fuente: <a className="underline" href="/elecciones/podcasts-entrevistas-candidatos-29n">Pedro Sánchez, Jordi Wild y los demás candidatos en pódcast y TV</a>.</p>
+      <p className="mt-3">Todas las entrevistas de los candidatos quedan recogidas en el hub de <a className="underline" href="/elecciones">Elecciones 29-N</a>.</p>
     </section>
   );
 }

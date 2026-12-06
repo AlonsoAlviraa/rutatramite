@@ -49,7 +49,7 @@ describe("family guides for vaccines, public nursery and lactation", () => {
     expect(html).toContain("30 %");
     expect(html).toContain("No consta en el Real Decreto 95/2022");
     expect(html).not.toMatch(/plazo nacional|el plazo es el \d|cuesta \d+ €/i);
-    expect(html).toContain('href="/colegio/lista-espera-escuela-infantil"');
+    expect(html).not.toContain('href="/colegio/lista-espera-escuela-infantil"');
   });
 
   it("sends lactation questions to the ministry pages and not to a personal feeding plan", () => {

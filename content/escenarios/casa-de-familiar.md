@@ -30,7 +30,7 @@ No añadas como requisito general una prueba del parentesco entre adultos. Ident
 
 Las controversias de propiedad o alquiler no deciden por sí mismas la inscripción. El apartado 2.3 permite verificar dónde vives mediante otros documentos, informe de Policía Local o inspección municipal. El padrón tampoco resuelve quién tiene derecho a ocupar el inmueble.
 
-La [consulta 17.2 del Consejo de Empadronamiento de abril de 2026](https://idapadron.ine.es/repositorio/legislacion/A290426.HTML) confirma que la negativa de los residentes inscritos no impide el alta cuando el ayuntamiento ha comprobado la residencia efectiva. No garantiza un alta inmediata: presenta la solicitud, explica qué autorización falta y pide que comprueben tu situación. La [declaración orientativa](/declaracion-responsable-padron) ayuda a formular esa petición; no sustituye la comprobación.
+La [consulta 17.2 del Consejo de Empadronamiento de abril de 2026](https://idapadron.ine.es/repositorio/legislacion/A290426.HTML) confirma que la negativa de los residentes inscritos no impide el alta cuando el ayuntamiento ha comprobado la residencia efectiva. No garantiza un alta inmediata: presenta la solicitud, explica qué autorización falta y pide que comprueben tu situación. La guía de [empadronamiento sin contrato](/empadronarse/sin-contrato) ayuda a formular esa petición; no sustituye la comprobación.
 
 No atribuyas a un copropietario un veto automático ni simules el consentimiento de quien discrepa. Conserva los documentos que describen tu alojamiento y las respuestas municipales.
 

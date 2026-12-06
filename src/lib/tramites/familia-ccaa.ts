@@ -273,17 +273,19 @@ export const FAMILIA_CCAA_GUIDES: Guide[] = [
     sections: [
       {
         id: "resolucion",
-        title: "Página y resolución",
+        title: "Página oficial y resolución vigente",
         paragraphs: [
-          "Abre la página HTML, no un cartel guardado en el móvil. Desde ahí están el cartel, la resolución de 13 de marzo de 2026 y un dosier. El histórico de calendarios infantiles y de adultos es otro material.",
+          "Consulta siempre directamente la página HTML de Vacunaciones de la Conselleria de Sanidad de la Generalitat Valenciana en lugar de guiarte por carteles antiguos guardados en el móvil o reenviados por mensajería. En esa ficha oficial se agrupan enlazados el cartel actualizado, la resolución de 13 de marzo de 2026 que aprueba la actualización del calendario sistemático a lo largo de la vida y el dosier técnico para profesionales y familias.",
+          "Los calendarios de años anteriores pasan al archivo histórico de la misma web, por lo que conviene verificar siempre el encabezamiento de 2026 antes de preparar citas.",
           NO_TABLA,
         ],
       },
       {
         id: "campana",
-        title: "Campaña de otoño e invierno",
+        title: "Diferencia con campañas estacionales y documentos de tu bebé",
         paragraphs: [
-          "El menú de la misma web separa el calendario sistemático de las campañas. La campaña de otoño-invierno 2026-2027 tiene su propia página. No la uses como si fuera el calendario de toda la vida.",
+          "El portal autonómico separa expresamente el calendario sistemático a lo largo de toda la vida de las campañas estacionales puntuales (como la campaña de otoño-invierno 2026-2027 frente a virus respiratorios o gripe), que cuentan con sus propias fechas, grupos diana y puntos de citación.",
+          "Ten en cuenta además que este calendario muestra únicamente la recomendación poblacional oficial en la Comunitat Valenciana: no acredita qué dosis concretas figuran administradas a un menor. Para consultar el registro individual, pide cita en tu centro de salud con la tarjeta SIP del menor o revisa los canales digitales de tu historia clínica en la Conselleria de Sanidad.",
         ],
       },
     ],
@@ -405,7 +407,7 @@ export const FAMILIA_CCAA_GUIDES: Guide[] = [
     path: "/bebe/apoyo-lactancia",
     reviewedAt: REVIEWED,
     h1: "Dónde pedir apoyo a la lactancia materna",
-    title: "Apoyo a la lactancia: centro de salud y páginas del Ministerio",
+    title: "Apoyo a la lactancia: centros y guías oficiales",
     description:
       "El Ministerio indica que muchos centros de salud tienen grupos de lactancia y publica las recomendaciones de la OMS y UNICEF. No es una pauta para un caso concreto.",
     lead:
@@ -473,7 +475,7 @@ export const FAMILIA_CCAA_GUIDES: Guide[] = [
     path: "/colegio/escuela-infantil-publica",
     reviewedAt: REVIEWED,
     h1: "Escuela infantil pública 0-3: plaza, baremo y plazo",
-    title: "Escuela infantil pública 0-3: qué fija la ley y qué fija tu comunidad",
+    title: "Escuela infantil pública 0-3: ley y comunidades",
     description:
       "El primer ciclo de Infantil es voluntario. La plaza, el baremo y el plazo los publica la comunidad o el ayuntamiento. No hay un plazo nacional de 2026.",
     lead:

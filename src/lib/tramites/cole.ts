@@ -6,7 +6,7 @@ export const COLE_GUIDES: Guide[] = [
     "path": "/colegio/cambiar-de-colegio-fuera-de-plazo",
     "pack": "colegio",
     "h1": "Admisión escolar fuera de plazo: solicitar plaza y expresar preferencias",
-    "title": "Admisión escolar fuera de plazo: solicitar plaza y expresar preferencias",
+    "title": "Admisión escolar fuera de plazo: cómo pedir plaza",
     "description": "Distingue solicitud tardía, cambio de centro y matrícula no formalizada. La garantía de escolarización no asegura plaza en un centro concreto.",
     "lead": "La enseñanza básica es obligatoria y gratuita y la incorporación tardía está garantizada en edad de escolarización obligatoria. Eso no equivale a una plaza inmediata en el centro elegido. Fuera del calendario ordinario, comprueba el procedimiento de tu comunidad, la etapa y las vacantes; no des por perdido todo derecho a expresar preferencias.",
     "reviewedAt": "2026-09-16",
