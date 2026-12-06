@@ -1,10 +1,11 @@
-import type { ReactNode } from "react";
+import { useId, type ReactNode } from "react";
 import type { GuideChart } from "@/lib/tramites/types";
 
 const fmt = (n: number) => n.toLocaleString("es-ES", { maximumFractionDigits: 1, minimumFractionDigits: n % 1 ? 1 : 0 });
 
 /** Static, accessible inline SVG chart. No scripts, no external assets (CSP-safe). */
 export function GuideChartSvg({ chart }: { chart: GuideChart }) {
+  const captionId = useId();
   const rowH = 30, labelW = 120, plotW = 200, pad = 8, valueW = 0;
   const groups = chart.rows.map((r) => r.group).filter((g, i, a) => g && a.indexOf(g) === i);
   const headerRows = groups.length;
@@ -38,12 +39,11 @@ export function GuideChartSvg({ chart }: { chart: GuideChart }) {
   const W = labelW + plotW + valueW + (chart.kind === "ranges" ? 150 : 70);
   return (
     <figure className="mt-6 overflow-x-auto" data-guide-chart="">
-      <svg role="img" viewBox={`0 0 ${W} ${height}`} width="100%" preserveAspectRatio="xMinYMin meet" className="max-w-full text-ink">
-        <title>{chart.caption}</title>
+      <svg role="img" aria-labelledby={captionId} viewBox={`0 0 ${W} ${height}`} width="100%" preserveAspectRatio="xMinYMin meet" className="max-w-full text-ink">
         {chart.kind === "bars" && lo < 0 ? <line x1={x(0)} x2={x(0)} y1={pad} y2={height - 18} stroke="currentColor" strokeWidth={1} /> : null}
         {items}
       </svg>
-      <figcaption className="mt-2 text-sm text-ink/80">{chart.caption}{chart.note ? ` ${chart.note}` : ""}</figcaption>
+      <figcaption id={captionId} className="mt-2 text-sm text-ink/80">{chart.caption}{chart.note ? ` ${chart.note}` : ""}</figcaption>
     </figure>
   );
 }

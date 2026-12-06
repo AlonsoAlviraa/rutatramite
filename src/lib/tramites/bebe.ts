@@ -64,15 +64,30 @@ export const BEBE_GUIDES: Guide[] = [
     sections: [
       {
         id: "donde", title: "Qué pedir en el centro de salud",
-        paragraphs: ["Explica si buscas la primera cartilla, recuperar una perdida o aportar un documento a una entidad. Ten a mano la identificación sanitaria del bebé y consulta cómo acreditar que actúas en su representación. Pide el nombre exacto del documento y el canal para obtenerlo; evita reservar una consulta clínica solo para resolver una duda de acceso administrativo."],
+        paragraphs: [
+          "Explica en el mostrador administrativo o en pediatría/enfermería si buscas la primera cartilla tras el alta hospitalaria, un duplicado por pérdida o un justificante para guardería o actividad escolar. Lleva la identificación sanitaria del bebé (tarjeta SIP, TSI o justificante provisional del alta en el servicio autonómico) y el DNI del progenitor o representante legal.",
+          "Pide el nombre exacto del documento que emite tu servicio autonómico y el canal digital para descargarlo en el futuro: muchas comunidades registran ya cada vacuna directamente en la historia clínica electrónica y reducen o complementan el soporte en papel.",
+        ],
       },
       {
         id: "duplicado", title: "Si perdiste la cartilla o faltan anotaciones",
-        paragraphs: ["Reúne las copias e informes que conserves y pide al centro que compruebe qué consta en la historia. Como muestra La Meva Salut, el contenido visible depende de la información incorporada al registro. Una pantalla incompleta no permite deducir qué vacunas recibió una persona. La revisión de los antecedentes y cualquier decisión sanitaria corresponden al profesional."],
+        paragraphs: [
+          "Reúne las copias en papel, informes de urgencias o partes de vacunación escolar que conserves y pide al centro que contraste qué dosis figuran grabadas en la historia clínica electrónica. Como muestra La Meva Salut en Cataluña o los portales autonómicos equivalentes, la información visible en la app depende de lo que el centro haya volcado al sistema.",
+          "Una pantalla incompleta o una cartilla extraviada no significa por sí sola que falten dosis: la verificación de antecedentes y la pauta correctora corresponden siempre al equipo de enfermería y pediatría de Atención Primaria.",
+        ],
       },
       {
-        id: "documento-para-tramite", title: "Si te solicitan documentación para una actividad",
-        paragraphs: ["Pregunta a la entidad destinataria el documento, la finalidad y el formato que admite antes de descargar o entregar información sanitaria. Un calendario oficial describe recomendaciones generales: no acredita las vacunas de tu hijo. Para localizar un informe personal, consulta la guía de descarga; incluye un ejemplo comprobado de Cataluña y las limitaciones del acceso en Madrid."],
+        id: "documento-para-tramite", title: "Diferencia entre cartilla, informe individual y calendario oficial",
+        paragraphs: [
+          "Pregunta a la entidad destinataria el documento, la finalidad y el formato que admite antes de descargar o entregar información sanitaria. Antes de pedir cita o presentar papeles, distingue tres documentos que suelen confundirse en colegios y escuelas infantiles:",
+        ],
+        lists: [
+          [
+            "Calendario sistemático autonómico: tabla informativa general por edades que publica tu comunidad; no sirve para acreditar qué dosis concretas ha recibido tu hijo.",
+            "Cartilla física o documento de salud infantil: cuaderno sellado en el centro sanitario con fechas, lotes y firma profesional de cada administración.",
+            "Certificado o informe individual de estado vacunal: extracto oficial de la historia clínica descargable desde el portal sanitario autonómico (como La Meva Salut) o expedido en el centro de salud cuando te exigen justificante nominativo.",
+          ],
+        ],
       },
     ],
   },

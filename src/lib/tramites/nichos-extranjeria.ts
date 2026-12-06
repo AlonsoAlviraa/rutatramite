@@ -31,25 +31,25 @@ export const EXTRANJERIA_NICHOS_GUIDES: Guide[] = [
     sections: [
       {
         id: "que-funciona",
-        title: "Comprueba el trámite y la oficina",
+        title: "Comprueba el trámite, la provincia y la oficina correcta",
         paragraphs: [
-          "Revisa la provincia, el procedimiento seleccionado y las instrucciones antes de reservar. Una cita para otro procedimiento puede no servir. Si la oficina no aparece o tienes dudas sobre dónde te corresponde acudir, consulta con ella; no todas usan este sistema de cita previa.",
-          "Conserva el mensaje y la fecha de los intentos para explicar la incidencia. No des por ampliado un plazo por guardar capturas o por no encontrar cita: consulta las instrucciones de tu resolución y contacta con la oficina competente si el vencimiento se aproxima.",
+          "Revisa minuciosamente la provincia, el procedimiento exacto seleccionado y las instrucciones particulares antes de intentar reservar. Elegir un trámite policial distinto al de tu resolución (por ejemplo, toma de huellas frente a autorización de regreso o certificados) puede hacer que no aparezcan huecos o que la comisaría inadmita la cita al llegar.",
+          "Si una oficina concreta no aparece en el desplegable o dudas sobre qué comisaría u Oficina de Extranjería corresponde a tu domicilio empadronado, confirma el canal antes de seguir probando. Conserva capturas o el registro del mensaje y la fecha de los intentos por si necesitas acreditar una incidencia técnica, aunque recuerda que guardar capturas no prorroga por sí solo un plazo administrativo vigente.",
         ],
       },
       {
         id: "mercado",
-        title: "Falta de citas o error técnico",
+        title: "Diferencia entre falta de citas y error técnico del portal",
         paragraphs: [
-          "Si el portal funciona pero no muestra disponibilidad, vuelve a consultar más adelante. Para dudas sobre la cita, contacta con la oficina o con el 060. Si falla la aplicación, utiliza el formulario de incidencias técnicas enlazado en las fuentes y selecciona Cita Previa; ese canal no atiende consultas sobre el estado del expediente. La llamada al 060 tiene coste según tu operador.",
-          "Si no puedes acudir a una cita reservada, entra con los mismos datos de identidad y usa la opción de anulación con su número de justificante. Guarda el justificante de cualquier nueva reserva.",
+          "Cuando la plataforma oficial carga con normalidad pero muestra el aviso de que no existen citas disponibles en ese momento, significa que los cupos publicados por esa oficina están completos y conviene volver a comprobar en otro momento del día sin recurrir a intermediarios de pago.",
+          "Si el problema es un bloqueo real de la aplicación (error de servidor, fallo de validación tras introducir tus datos o error tras el código SMS), envía el aviso mediante el formulario oficial de incidencias técnicas enlazado en las fuentes seleccionando «Cita Previa» y adjuntando la pantalla del error (ese formulario técnico no atiende consultas sobre el estado de expedientes). Si ya tienes cita y no puedes asistir, anúlala con antelación usando tu número de justificante para liberar el hueco.",
         ],
       },
       {
         id: "dni",
-        title: "No mezcles canales",
+        title: "No mezcles canales ni compres citas a terceros",
         paragraphs: [
-          "Utiliza el portal oficial de cita de extranjería y sigue las instrucciones del procedimiento. citapreviadnie.es corresponde al DNI y al pasaporte españoles; no es el canal para reservar la toma de huellas de la TIE.",
+          "Utiliza siempre el portal oficial de cita de extranjería del Ministerio (administracionespublicas.gob.es) y sigue las instrucciones de la comisaría correspondiente. La web citapreviadnie.es sirve únicamente para DNI y pasaporte españoles y no permite tramitar ni recoger la TIE. La reserva oficial de cita previa es gratuita.",
         ],
       },
     ],

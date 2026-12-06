@@ -11,7 +11,7 @@ export function sectionOf(url: string): SitemapSection {
   const seg = p.split("/")[1] ?? "";
   if (p.startsWith("/elecciones/promesas")) return "promesas";
   if (seg === "elecciones") return "elecciones";
-  if (["ayudas", "ayudas-por-gobierno", "alquiler"].includes(seg)) return "ayudas";
+  if (["ayudas", "ayudas-por-gobierno", "alquiler", "mayores"].includes(seg)) return "ayudas";
   if (seg === "becas") return "becas";
   if (seg === "trabajo") return "trabajo";
   if (["dni", "pasaporte"].includes(seg)) return "dni";

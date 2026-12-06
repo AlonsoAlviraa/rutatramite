@@ -1,5 +1,5 @@
 import fs from "node:fs";
-import { CONSOLIDACION_20261110, isCovered, isKeep, isMerged } from "@/lib/seo/consolidacion";
+import { CONSOLIDACION_20261110, isCovered, isKeep } from "@/lib/seo/consolidacion";
 import path from "node:path";
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
@@ -125,8 +125,8 @@ describe("SEO+GEO mega contracts", () => {
     expect(short.split("\n").length).toBeLessThan(200);
     expect(full).toContain("llms.txt");
     for (const guide of ALL_GUIDES) {
-      if (isMerged(guide.path)) expect(full, guide.path).not.toContain(`${SITE_ORIGIN}${guide.path})`);
-      else expect(full, guide.path).toContain(`${SITE_ORIGIN}${guide.path}`);
+      if (isKeep(guide.path)) expect(full, guide.path).toContain(`${SITE_ORIGIN}${guide.path})`);
+      else expect(full, guide.path).not.toContain(`${SITE_ORIGIN}${guide.path})`);
     }
     const publicShort = fs.readFileSync(path.join(process.cwd(), "public/llms.txt"), "utf8");
     expect(publicShort).toBe(short);

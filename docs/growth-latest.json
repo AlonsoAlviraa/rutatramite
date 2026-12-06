@@ -1,0 +1,5609 @@
+{
+  "checked_at": "2026-11-19T19:02:05.114569+00:00",
+  "scope": "Google web organic, one property; Search Console calendar dates are Pacific Time. Provisional figures do not prove the goal.",
+  "property": "sc-domain:rutatramite.com",
+  "request": {
+    "startDate": "2026-10-23",
+    "endDate": "2026-11-19",
+    "type": "web",
+    "dataState": "final",
+    "rowLimit": 25000
+  },
+  "final_daily": {
+    "rows": [
+      {
+        "keys": [
+          "2026-10-23"
+        ],
+        "clicks": 121,
+        "impressions": 1629,
+        "ctr": 0.07427869858809086,
+        "position": 8.41988950276243
+      },
+      {
+        "keys": [
+          "2026-10-24"
+        ],
+        "clicks": 122,
+        "impressions": 1614,
+        "ctr": 0.07558859975216853,
+        "position": 7.705700123915737
+      },
+      {
+        "keys": [
+          "2026-10-25"
+        ],
+        "clicks": 146,
+        "impressions": 1825,
+        "ctr": 0.08,
+        "position": 7.6197260273972605
+      },
+      {
+        "keys": [
+          "2026-10-26"
+        ],
+        "clicks": 235,
+        "impressions": 2524,
+        "ctr": 0.09310618066561015,
+        "position": 6.955229793977813
+      },
+      {
+        "keys": [
+          "2026-10-27"
+        ],
+        "clicks": 219,
+        "impressions": 2378,
+        "ctr": 0.092094196804037,
+        "position": 6.565180824222035
+      },
+      {
+        "keys": [
+          "2026-10-28"
+        ],
+        "clicks": 0,
+        "impressions": 22,
+        "ctr": 0,
+        "position": 10.136363636363637
+      },
+      {
+        "keys": [
+          "2026-10-29"
+        ],
+        "clicks": 0,
+        "impressions": 10,
+        "ctr": 0,
+        "position": 5.7
+      },
+      {
+        "keys": [
+          "2026-10-30"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      {
+        "keys": [
+          "2026-10-31"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      {
+        "keys": [
+          "2026-11-01"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      {
+        "keys": [
+          "2026-11-02"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 2
+      },
+      {
+        "keys": [
+          "2026-11-03"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "keys": [
+          "2026-11-04"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 4
+      },
+      {
+        "keys": [
+          "2026-11-05"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 2
+      },
+      {
+        "keys": [
+          "2026-11-06"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      {
+        "keys": [
+          "2026-11-07"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      {
+        "keys": [
+          "2026-11-08"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      {
+        "keys": [
+          "2026-11-09"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      {
+        "keys": [
+          "2026-11-10"
+        ],
+        "clicks": 1,
+        "impressions": 1,
+        "ctr": 1,
+        "position": 1
+      },
+      {
+        "keys": [
+          "2026-11-11"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      {
+        "keys": [
+          "2026-11-12"
+        ],
+        "clicks": 31,
+        "impressions": 47,
+        "ctr": 0.6595744680851063,
+        "position": 1.2340425531914894
+      },
+      {
+        "keys": [
+          "2026-11-13"
+        ],
+        "clicks": 13,
+        "impressions": 16,
+        "ctr": 0.8125,
+        "position": 1.375
+      },
+      {
+        "keys": [
+          "2026-11-14"
+        ],
+        "clicks": 10,
+        "impressions": 15,
+        "ctr": 0.6666666666666666,
+        "position": 1.4
+      },
+      {
+        "keys": [
+          "2026-11-15"
+        ],
+        "clicks": 6,
+        "impressions": 11,
+        "ctr": 0.5454545454545454,
+        "position": 1.3636363636363638
+      },
+      {
+        "keys": [
+          "2026-11-16"
+        ],
+        "clicks": 4,
+        "impressions": 10,
+        "ctr": 0.4,
+        "position": 1.3
+      },
+      {
+        "keys": [
+          "2026-11-17"
+        ],
+        "clicks": 3,
+        "impressions": 6,
+        "ctr": 0.5,
+        "position": 7.166666666666667
+      }
+    ],
+    "responseAggregationType": "byProperty"
+  },
+  "latest_final_date": "2026-11-17",
+  "evaluation": {
+    "target_per_day": {
+      "impressions": 1000,
+      "clicks": 50
+    },
+    "consecutive_days_required": 7,
+    "daily": [
+      {
+        "date": "2026-11-11",
+        "reported": true,
+        "impressions": 0,
+        "clicks": 0,
+        "meets_target": false
+      },
+      {
+        "date": "2026-11-12",
+        "reported": true,
+        "impressions": 47,
+        "clicks": 31,
+        "meets_target": false
+      },
+      {
+        "date": "2026-11-13",
+        "reported": true,
+        "impressions": 16,
+        "clicks": 13,
+        "meets_target": false
+      },
+      {
+        "date": "2026-11-14",
+        "reported": true,
+        "impressions": 15,
+        "clicks": 10,
+        "meets_target": false
+      },
+      {
+        "date": "2026-11-15",
+        "reported": true,
+        "impressions": 11,
+        "clicks": 6,
+        "meets_target": false
+      },
+      {
+        "date": "2026-11-16",
+        "reported": true,
+        "impressions": 10,
+        "clicks": 4,
+        "meets_target": false
+      },
+      {
+        "date": "2026-11-17",
+        "reported": true,
+        "impressions": 6,
+        "clicks": 3,
+        "meets_target": false
+      }
+    ],
+    "days_meeting_target": 0,
+    "goal_evidenced": false,
+    "missing_days": [],
+    "measurement_age_days": 2
+  },
+  "pages": {
+    "rows": [
+      {
+        "keys": [
+          "https://rutatramite.com/elecciones/tarjeta-censal-cuando-llega"
+        ],
+        "clicks": 213,
+        "impressions": 908,
+        "ctr": 0.23458149779735682,
+        "position": 3.9537444933920707
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/elecciones/que-pasa-si-no-voto"
+        ],
+        "clicks": 183,
+        "impressions": 1715,
+        "ctr": 0.10670553935860058,
+        "position": 4.537026239067055
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/"
+        ],
+        "clicks": 67,
+        "impressions": 111,
+        "ctr": 0.6036036036036037,
+        "position": 1.6756756756756757
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/elecciones/programas-electorales-29n"
+        ],
+        "clicks": 66,
+        "impressions": 592,
+        "ctr": 0.11148648648648649,
+        "position": 5.701013513513513
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/elecciones/mesa-electoral-vivo-fuera"
+        ],
+        "clicks": 43,
+        "impressions": 113,
+        "ctr": 0.3805309734513274,
+        "position": 4.176991150442477
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/elecciones/voluntario-mesa-electoral"
+        ],
+        "clicks": 31,
+        "impressions": 211,
+        "ctr": 0.14691943127962084,
+        "position": 4.895734597156398
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/elecciones/quiere-vox-quitar-las-pensiones"
+        ],
+        "clicks": 30,
+        "impressions": 605,
+        "ctr": 0.049586776859504134,
+        "position": 7.289256198347108
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/elecciones/mapa-voto-util-29n"
+        ],
+        "clicks": 27,
+        "impressions": 191,
+        "ctr": 0.14136125654450263,
+        "position": 6.282722513089006
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/elecciones/cuando-habra-gobierno-29n"
+        ],
+        "clicks": 26,
+        "impressions": 122,
+        "ctr": 0.21311475409836064,
+        "position": 3.6639344262295084
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/elecciones/notificacion-mesa-electoral-que-hacer"
+        ],
+        "clicks": 22,
+        "impressions": 229,
+        "ctr": 0.09606986899563319,
+        "position": 5.109170305676856
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/elecciones/papeleta-rota-voto-nulo"
+        ],
+        "clicks": 21,
+        "impressions": 56,
+        "ctr": 0.375,
+        "position": 2.7142857142857144
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/elecciones/quiere-el-pp-quitar-las-pensiones"
+        ],
+        "clicks": 15,
+        "impressions": 270,
+        "ctr": 0.05555555555555555,
+        "position": 6.074074074074074
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/elecciones/candidaturas-29n-boe"
+        ],
+        "clicks": 13,
+        "impressions": 250,
+        "ctr": 0.052,
+        "position": 5.952
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/elecciones/sorteo-mesa-electoral-29n"
+        ],
+        "clicks": 12,
+        "impressions": 333,
+        "ctr": 0.036036036036036036,
+        "position": 7.057057057057057
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/elecciones/objeto-en-el-sobre-de-votacion"
+        ],
+        "clicks": 10,
+        "impressions": 54,
+        "ctr": 0.18518518518518517,
+        "position": 2.2222222222222223
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/elecciones/quiere-algun-partido-quitar-las-pensiones"
+        ],
+        "clicks": 10,
+        "impressions": 82,
+        "ctr": 0.12195121951219512,
+        "position": 4.463414634146341
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/elecciones/voto-nulo-ejemplos"
+        ],
+        "clicks": 10,
+        "impressions": 63,
+        "ctr": 0.15873015873015872,
+        "position": 5.444444444444445
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/elecciones/mesa-electoral-cuidado-familiar-dependiente"
+        ],
+        "clicks": 9,
+        "impressions": 53,
+        "ctr": 0.16981132075471697,
+        "position": 3.207547169811321
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/elecciones/escribir-en-la-papeleta"
+        ],
+        "clicks": 7,
+        "impressions": 47,
+        "ctr": 0.14893617021276595,
+        "position": 2.5106382978723403
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/trabajo/huelga-general-11-noviembre"
+        ],
+        "clicks": 7,
+        "impressions": 431,
+        "ctr": 0.016241299303944315,
+        "position": 7.1809744779582365
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/elecciones/cis-preelectoral-29n"
+        ],
+        "clicks": 6,
+        "impressions": 46,
+        "ctr": 0.13043478260869565,
+        "position": 3.608695652173913
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/elecciones/promesas/que-propone-cada-partido-sanidad"
+        ],
+        "clicks": 6,
+        "impressions": 283,
+        "ctr": 0.02120141342756184,
+        "position": 4.19434628975265
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/elecciones/mesa-electoral-hijos-pequenos"
+        ],
+        "clicks": 5,
+        "impressions": 92,
+        "ctr": 0.05434782608695652,
+        "position": 4.130434782608695
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/elecciones/promesas/partido-democracia-21"
+        ],
+        "clicks": 5,
+        "impressions": 269,
+        "ctr": 0.01858736059479554,
+        "position": 8.698884758364311
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/elecciones/voto-util-29n"
+        ],
+        "clicks": 5,
+        "impressions": 133,
+        "ctr": 0.03759398496240601,
+        "position": 8.31578947368421
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/elecciones/a-quien-beneficia-el-voto-en-blanco"
+        ],
+        "clicks": 4,
+        "impressions": 130,
+        "ctr": 0.03076923076923077,
+        "position": 7.346153846153846
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/elecciones/encuestas-29n"
+        ],
+        "clicks": 4,
+        "impressions": 181,
+        "ctr": 0.022099447513812154,
+        "position": 6.469613259668508
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/elecciones/ir-a-votar-con-camiseta-o-chapa"
+        ],
+        "clicks": 4,
+        "impressions": 23,
+        "ctr": 0.17391304347826086,
+        "position": 3.391304347826087
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/trabajo/vida-laboral"
+        ],
+        "clicks": 4,
+        "impressions": 277,
+        "ctr": 0.01444043321299639,
+        "position": 8.833935018050543
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/elecciones/como-se-hace-una-encuesta-electoral"
+        ],
+        "clicks": 3,
+        "impressions": 106,
+        "ctr": 0.02830188679245283,
+        "position": 6.679245283018868
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/elecciones/horario-mesa-electoral"
+        ],
+        "clicks": 3,
+        "impressions": 10,
+        "ctr": 0.3,
+        "position": 5.3
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/elecciones/suplente-mesa-electoral"
+        ],
+        "clicks": 3,
+        "impressions": 26,
+        "ctr": 0.11538461538461539,
+        "position": 11.384615384615385
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/trabajo/salario-minimo-irpf-2026"
+        ],
+        "clicks": 3,
+        "impressions": 105,
+        "ctr": 0.02857142857142857,
+        "position": 7.9904761904761905
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/becas"
+        ],
+        "clicks": 2,
+        "impressions": 122,
+        "ctr": 0.01639344262295082,
+        "position": 16.729508196721312
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/elecciones/debate-electoral-29n"
+        ],
+        "clicks": 2,
+        "impressions": 66,
+        "ctr": 0.030303030303030304,
+        "position": 7.075757575757576
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/elecciones/dos-papeletas-en-el-mismo-sobre"
+        ],
+        "clicks": 2,
+        "impressions": 99,
+        "ctr": 0.020202020202020204,
+        "position": 7.05050505050505
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/elecciones/ficha-tecnica-encuesta"
+        ],
+        "clicks": 2,
+        "impressions": 55,
+        "ctr": 0.03636363636363636,
+        "position": 5.363636363636363
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/elecciones/mesa-electoral-examen-estudiante"
+        ],
+        "clicks": 2,
+        "impressions": 13,
+        "ctr": 0.15384615384615385,
+        "position": 3.923076923076923
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/elecciones/por-que-las-encuestas-dan-horquillas-de-escanos"
+        ],
+        "clicks": 2,
+        "impressions": 23,
+        "ctr": 0.08695652173913043,
+        "position": 4.956521739130435
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/elecciones/promesas/que-propone-cada-partido-educacion"
+        ],
+        "clicks": 2,
+        "impressions": 118,
+        "ctr": 0.01694915254237288,
+        "position": 3.9322033898305087
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/elecciones/resultados-y-escrutinio"
+        ],
+        "clicks": 2,
+        "impressions": 22,
+        "ctr": 0.09090909090909091,
+        "position": 3.727272727272727
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/elecciones/votar-en-residencia-o-dependiente"
+        ],
+        "clicks": 2,
+        "impressions": 6,
+        "ctr": 0.3333333333333333,
+        "position": 3.3333333333333335
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/ayudas-por-gobierno"
+        ],
+        "clicks": 1,
+        "impressions": 3,
+        "ctr": 0.3333333333333333,
+        "position": 3.6666666666666665
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/bebe/calendario-vacunal-castilla-y-leon"
+        ],
+        "clicks": 1,
+        "impressions": 33,
+        "ctr": 0.030303030303030304,
+        "position": 9.606060606060606
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/descargas"
+        ],
+        "clicks": 1,
+        "impressions": 87,
+        "ctr": 0.011494252873563218,
+        "position": 56.298850574712645
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/elecciones"
+        ],
+        "clicks": 1,
+        "impressions": 30,
+        "ctr": 0.03333333333333333,
+        "position": 6.7
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/elecciones/aciertos-y-fallos-de-las-encuestas"
+        ],
+        "clicks": 1,
+        "impressions": 39,
+        "ctr": 0.02564102564102564,
+        "position": 8.923076923076923
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/elecciones/cocina-de-las-encuestas"
+        ],
+        "clicks": 1,
+        "impressions": 27,
+        "ctr": 0.037037037037037035,
+        "position": 5
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/elecciones/excusa-mesa-electoral"
+        ],
+        "clicks": 1,
+        "impressions": 34,
+        "ctr": 0.029411764705882353,
+        "position": 6.382352941176471
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/elecciones/indecisos-y-voto-oculto"
+        ],
+        "clicks": 1,
+        "impressions": 5,
+        "ctr": 0.2,
+        "position": 3.8
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/elecciones/margen-de-error-encuestas"
+        ],
+        "clicks": 1,
+        "impressions": 20,
+        "ctr": 0.05,
+        "position": 5.45
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/elecciones/mesa-electoral-casos-especiales"
+        ],
+        "clicks": 1,
+        "impressions": 20,
+        "ctr": 0.05,
+        "position": 6.05
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/elecciones/mesa-electoral-trabajo-fuera"
+        ],
+        "clicks": 1,
+        "impressions": 34,
+        "ctr": 0.029411764705882353,
+        "position": 5.705882352941177
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/elecciones/primero-en-votar-mesa-electoral"
+        ],
+        "clicks": 1,
+        "impressions": 6,
+        "ctr": 0.16666666666666666,
+        "position": 3.6666666666666665
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/elecciones/quiere-frente-amplio-quitar-las-pensiones"
+        ],
+        "clicks": 1,
+        "impressions": 9,
+        "ctr": 0.1111111111111111,
+        "position": 6.222222222222222
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/elecciones/quiere-podemos-quitar-las-pensiones"
+        ],
+        "clicks": 1,
+        "impressions": 36,
+        "ctr": 0.027777777777777776,
+        "position": 5.472222222222222
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/elecciones/repeticion-electoral"
+        ],
+        "clicks": 1,
+        "impressions": 5,
+        "ctr": 0.2,
+        "position": 8.2
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/pasaporte"
+        ],
+        "clicks": 1,
+        "impressions": 54,
+        "ctr": 0.018518518518518517,
+        "position": 3.3703703703703702
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/trabajo/fondo-garantia-pago-alimentos-300-euros"
+        ],
+        "clicks": 1,
+        "impressions": 40,
+        "ctr": 0.025,
+        "position": 6.55
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/trabajo/pension-viudedad-pareja-de-hecho-con-hijos"
+        ],
+        "clicks": 1,
+        "impressions": 14,
+        "ctr": 0.07142857142857142,
+        "position": 5.928571428571429
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/alquiler"
+        ],
+        "clicks": 0,
+        "impressions": 55,
+        "ctr": 0,
+        "position": 33.763636363636365
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/dni"
+        ],
+        "clicks": 0,
+        "impressions": 313,
+        "ctr": 0,
+        "position": 15.476038338658148
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/dni/certificado-digital-fnmt"
+        ],
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 18
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/dni/cita-previa"
+        ],
+        "clicks": 0,
+        "impressions": 92,
+        "ctr": 0,
+        "position": 32.934782608695656
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/dni/clave-registrarse"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 11
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/elecciones/barometro-cis-que-es"
+        ],
+        "clicks": 0,
+        "impressions": 46,
+        "ctr": 0,
+        "position": 5.456521739130435
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/elecciones/barrera-del-3-por-ciento-y-voto-util"
+        ],
+        "clicks": 0,
+        "impressions": 17,
+        "ctr": 0,
+        "position": 7.294117647058823
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/elecciones/bulos-y-fraudes-electorales"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 4
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/elecciones/campana-y-precampana"
+        ],
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 6.428571428571429
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/elecciones/ceuta-melilla-29n"
+        ],
+        "clicks": 0,
+        "impressions": 18,
+        "ctr": 0,
+        "position": 6.777777777777778
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/elecciones/como-comparar-programas-electorales"
+        ],
+        "clicks": 0,
+        "impressions": 9,
+        "ctr": 0,
+        "position": 12.555555555555555
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/elecciones/como-leer-una-encuesta"
+        ],
+        "clicks": 0,
+        "impressions": 12,
+        "ctr": 0,
+        "position": 5.833333333333333
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/elecciones/contrato-con-espana-pp"
+        ],
+        "clicks": 0,
+        "impressions": 67,
+        "ctr": 0,
+        "position": 7.850746268656716
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/elecciones/encuesta-a-pie-de-urna"
+        ],
+        "clicks": 0,
+        "impressions": 34,
+        "ctr": 0,
+        "position": 5.088235294117647
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/elecciones/encuestas-falsas-en-redes"
+        ],
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 29.4
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/elecciones/excusa-mesa-electoral-denegada"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 1.3333333333333333
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/elecciones/hacer-foto-al-voto"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 3
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/elecciones/intencion-directa-vs-estimacion-de-voto"
+        ],
+        "clicks": 0,
+        "impressions": 16,
+        "ctr": 0,
+        "position": 4.8125
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/elecciones/iva-vivienda-4-por-ciento"
+        ],
+        "clicks": 0,
+        "impressions": 11,
+        "ctr": 0,
+        "position": 4.818181818181818
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/elecciones/mayoria-absoluta-176-escanos"
+        ],
+        "clicks": 0,
+        "impressions": 54,
+        "ctr": 0,
+        "position": 6.037037037037037
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/elecciones/miente-el-cis"
+        ],
+        "clicks": 0,
+        "impressions": 16,
+        "ctr": 0,
+        "position": 5.4375
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/elecciones/no-recibir-propaganda-electoral"
+        ],
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 7.857142857142857
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/elecciones/podcasts-entrevistas-candidatos-29n"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 7
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/elecciones/prestamo-tu-casa-50000-euros"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 4
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/elecciones/promesas/comunidad-andalucia"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 7.5
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/elecciones/promesas/que-propone-cada-partido-instituciones-y-gasto-publico"
+        ],
+        "clicks": 0,
+        "impressions": 18,
+        "ctr": 0,
+        "position": 4.388888888888889
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/elecciones/prorroga-alquiler-dos-anos"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 4
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/elecciones/quiere-el-psoe-quitar-las-pensiones"
+        ],
+        "clicks": 0,
+        "impressions": 21,
+        "ctr": 0,
+        "position": 5.571428571428571
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/elecciones/salario-minimo-1800-euros"
+        ],
+        "clicks": 0,
+        "impressions": 74,
+        "ctr": 0,
+        "position": 5.837837837837838
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/elecciones/votar-con-discapacidad-intelectual"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 7
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/elecciones/votar-en-situaciones-especiales"
+        ],
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 4.714285714285714
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/elecciones/voto-por-correo"
+        ],
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 7.8
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/empadronarse"
+        ],
+        "clicks": 0,
+        "impressions": 68,
+        "ctr": 0,
+        "position": 39.205882352941174
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/empadronarse/comunidad-de-madrid"
+        ],
+        "clicks": 0,
+        "impressions": 49,
+        "ctr": 0,
+        "position": 3.63265306122449
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/empadronarse/extremadura"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 8.25
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/extranjeria"
+        ],
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 57.714285714285715
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/recursos"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 8.333333333333332
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/recursos/padron-municipal"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 8
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/trabajo"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 7.25
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/trabajo/autonomos-cambio-base-cotizacion-2027"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 6
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/trabajo/como-pedir-la-jubilacion"
+        ],
+        "clicks": 0,
+        "impressions": 12,
+        "ctr": 0,
+        "position": 49.416666666666664
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/trabajo/ingreso-minimo-vital"
+        ],
+        "clicks": 0,
+        "impressions": 23,
+        "ctr": 0,
+        "position": 19.043478260869566
+      },
+      {
+        "keys": [
+          "https://rutatramite.com/trabajo/revalorizacion-pensiones-2026"
+        ],
+        "clicks": 0,
+        "impressions": 21,
+        "ctr": 0,
+        "position": 14.619047619047619
+      }
+    ],
+    "responseAggregationType": "byPage"
+  },
+  "queries": {
+    "rows": [
+      {
+        "keys": [
+          "rutatramite"
+        ],
+        "clicks": 18,
+        "impressions": 24,
+        "ctr": 0.75,
+        "position": 1.4583333333333333
+      },
+      {
+        "keys": [
+          "rutatramite.com"
+        ],
+        "clicks": 11,
+        "impressions": 16,
+        "ctr": 0.6875,
+        "position": 1
+      },
+      {
+        "keys": [
+          "qué pasa si no voy a votar"
+        ],
+        "clicks": 7,
+        "impressions": 23,
+        "ctr": 0.30434782608695654,
+        "position": 2.3478260869565215
+      },
+      {
+        "keys": [
+          "cuando llega la tarjeta censal"
+        ],
+        "clicks": 6,
+        "impressions": 13,
+        "ctr": 0.46153846153846156,
+        "position": 1
+      },
+      {
+        "keys": [
+          "que pasa si no voto"
+        ],
+        "clicks": 6,
+        "impressions": 102,
+        "ctr": 0.058823529411764705,
+        "position": 4.078431372549019
+      },
+      {
+        "keys": [
+          "que pasa si no voy a votar"
+        ],
+        "clicks": 6,
+        "impressions": 41,
+        "ctr": 0.14634146341463414,
+        "position": 3.292682926829268
+      },
+      {
+        "keys": [
+          "qué pasa si no voto"
+        ],
+        "clicks": 5,
+        "impressions": 15,
+        "ctr": 0.3333333333333333,
+        "position": 2.333333333333333
+      },
+      {
+        "keys": [
+          "que pasa si no voto en las elecciones"
+        ],
+        "clicks": 4,
+        "impressions": 75,
+        "ctr": 0.05333333333333334,
+        "position": 3.1333333333333333
+      },
+      {
+        "keys": [
+          "vida laboral sms móvil"
+        ],
+        "clicks": 4,
+        "impressions": 100,
+        "ctr": 0.04,
+        "position": 7.87
+      },
+      {
+        "keys": [
+          "voto nulo ejemplos"
+        ],
+        "clicks": 4,
+        "impressions": 19,
+        "ctr": 0.21052631578947367,
+        "position": 4.7368421052631575
+      },
+      {
+        "keys": [
+          "qué pasa si no votas"
+        ],
+        "clicks": 3,
+        "impressions": 17,
+        "ctr": 0.17647058823529413,
+        "position": 7.529411764705882
+      },
+      {
+        "keys": [
+          "voluntario mesa electoral 2026"
+        ],
+        "clicks": 3,
+        "impressions": 6,
+        "ctr": 0.5,
+        "position": 1.3333333333333333
+      },
+      {
+        "keys": [
+          "a que hora empieza el escrutinio"
+        ],
+        "clicks": 2,
+        "impressions": 2,
+        "ctr": 1,
+        "position": 1
+      },
+      {
+        "keys": [
+          "democracia 21 sanidad"
+        ],
+        "clicks": 2,
+        "impressions": 7,
+        "ctr": 0.2857142857142857,
+        "position": 2.857142857142857
+      },
+      {
+        "keys": [
+          "no votar"
+        ],
+        "clicks": 2,
+        "impressions": 34,
+        "ctr": 0.058823529411764705,
+        "position": 4.117647058823529
+      },
+      {
+        "keys": [
+          "no votar en elecciones"
+        ],
+        "clicks": 2,
+        "impressions": 7,
+        "ctr": 0.2857142857142857,
+        "position": 4.285714285714286
+      },
+      {
+        "keys": [
+          "que pasa si no votas en las elecciones"
+        ],
+        "clicks": 2,
+        "impressions": 24,
+        "ctr": 0.08333333333333333,
+        "position": 8.166666666666668
+      },
+      {
+        "keys": [
+          "que pasa si no voy a votar en las elecciones"
+        ],
+        "clicks": 2,
+        "impressions": 19,
+        "ctr": 0.10526315789473684,
+        "position": 4.7368421052631575
+      },
+      {
+        "keys": [
+          "que pasa si no voy a votar en las elecciones 2026"
+        ],
+        "clicks": 2,
+        "impressions": 3,
+        "ctr": 0.6666666666666666,
+        "position": 2.333333333333333
+      },
+      {
+        "keys": [
+          "que pasa si no voy a votar?"
+        ],
+        "clicks": 2,
+        "impressions": 3,
+        "ctr": 0.6666666666666666,
+        "position": 2
+      },
+      {
+        "keys": [
+          "si no vas a votar que pasa"
+        ],
+        "clicks": 2,
+        "impressions": 9,
+        "ctr": 0.2222222222222222,
+        "position": 6.555555555555555
+      },
+      {
+        "keys": [
+          "si no voy a votar que pasa"
+        ],
+        "clicks": 2,
+        "impressions": 13,
+        "ctr": 0.15384615384615385,
+        "position": 3.5384615384615383
+      },
+      {
+        "keys": [
+          "voluntario mesa electoral"
+        ],
+        "clicks": 2,
+        "impressions": 6,
+        "ctr": 0.3333333333333333,
+        "position": 4.166666666666666
+      },
+      {
+        "keys": [
+          "voto util por provincia"
+        ],
+        "clicks": 2,
+        "impressions": 5,
+        "ctr": 0.4,
+        "position": 8.6
+      },
+      {
+        "keys": [
+          "voto util por provincias"
+        ],
+        "clicks": 2,
+        "impressions": 2,
+        "ctr": 1,
+        "position": 18.5
+      },
+      {
+        "keys": [
+          "carta del censo electoral"
+        ],
+        "clicks": 1,
+        "impressions": 5,
+        "ctr": 0.2,
+        "position": 7.4
+      },
+      {
+        "keys": [
+          "cuando publican los programas electorales"
+        ],
+        "clicks": 1,
+        "impressions": 5,
+        "ctr": 0.2,
+        "position": 8
+      },
+      {
+        "keys": [
+          "cuando salen los programas electorales"
+        ],
+        "clicks": 1,
+        "impressions": 18,
+        "ctr": 0.05555555555555555,
+        "position": 9.666666666666666
+      },
+      {
+        "keys": [
+          "cuando salen programas electorales"
+        ],
+        "clicks": 1,
+        "impressions": 1,
+        "ctr": 1,
+        "position": 14
+      },
+      {
+        "keys": [
+          "democracia 21 pensiones"
+        ],
+        "clicks": 1,
+        "impressions": 6,
+        "ctr": 0.16666666666666666,
+        "position": 4
+      },
+      {
+        "keys": [
+          "estado beca mec 2026 27"
+        ],
+        "clicks": 1,
+        "impressions": 1,
+        "ctr": 1,
+        "position": 26
+      },
+      {
+        "keys": [
+          "ficha tecnica encuesta"
+        ],
+        "clicks": 1,
+        "impressions": 2,
+        "ctr": 0.5,
+        "position": 5.5
+      },
+      {
+        "keys": [
+          "no votar es ilegal"
+        ],
+        "clicks": 1,
+        "impressions": 3,
+        "ctr": 0.3333333333333333,
+        "position": 2
+      },
+      {
+        "keys": [
+          "puedo no votar en las elecciones"
+        ],
+        "clicks": 1,
+        "impressions": 5,
+        "ctr": 0.2,
+        "position": 4.4
+      },
+      {
+        "keys": [
+          "que pasa si no se vota en las elecciones"
+        ],
+        "clicks": 1,
+        "impressions": 11,
+        "ctr": 0.09090909090909091,
+        "position": 3.727272727272727
+      },
+      {
+        "keys": [
+          "que pasa si no vas a votar"
+        ],
+        "clicks": 1,
+        "impressions": 23,
+        "ctr": 0.043478260869565216,
+        "position": 5.173913043478261
+      },
+      {
+        "keys": [
+          "que pasa si no votas en españa"
+        ],
+        "clicks": 1,
+        "impressions": 6,
+        "ctr": 0.16666666666666666,
+        "position": 7.166666666666667
+      },
+      {
+        "keys": [
+          "que pasa si no voto en españa"
+        ],
+        "clicks": 1,
+        "impressions": 9,
+        "ctr": 0.1111111111111111,
+        "position": 6.888888888888889
+      },
+      {
+        "keys": [
+          "que pasa si no voto en las elecciones generales"
+        ],
+        "clicks": 1,
+        "impressions": 9,
+        "ctr": 0.1111111111111111,
+        "position": 7.111111111111111
+      },
+      {
+        "keys": [
+          "que pasa si no voto en las elecciones presidenciales"
+        ],
+        "clicks": 1,
+        "impressions": 9,
+        "ctr": 0.1111111111111111,
+        "position": 1.7777777777777777
+      },
+      {
+        "keys": [
+          "que pasa si no voto?"
+        ],
+        "clicks": 1,
+        "impressions": 6,
+        "ctr": 0.16666666666666666,
+        "position": 4.666666666666666
+      },
+      {
+        "keys": [
+          "que pasa si una persona no vota en las elecciones"
+        ],
+        "clicks": 1,
+        "impressions": 5,
+        "ctr": 0.2,
+        "position": 4.4
+      },
+      {
+        "keys": [
+          "qué pasa si no vas a votar"
+        ],
+        "clicks": 1,
+        "impressions": 10,
+        "ctr": 0.1,
+        "position": 4
+      },
+      {
+        "keys": [
+          "qué pasa si no voto en las elecciones"
+        ],
+        "clicks": 1,
+        "impressions": 6,
+        "ctr": 0.16666666666666666,
+        "position": 2
+      },
+      {
+        "keys": [
+          "se puede ser voluntario en mesa electoral"
+        ],
+        "clicks": 1,
+        "impressions": 4,
+        "ctr": 0.25,
+        "position": 5
+      },
+      {
+        "keys": [
+          "se puede ser voluntario para mesa electoral"
+        ],
+        "clicks": 1,
+        "impressions": 4,
+        "ctr": 0.25,
+        "position": 4.25
+      },
+      {
+        "keys": [
+          "te puedes presentar voluntario a una mesa electoral"
+        ],
+        "clicks": 1,
+        "impressions": 10,
+        "ctr": 0.1,
+        "position": 5.9
+      },
+      {
+        "keys": [
+          "voluntario para mesa electoral"
+        ],
+        "clicks": 1,
+        "impressions": 2,
+        "ctr": 0.5,
+        "position": 4
+      },
+      {
+        "keys": [
+          "voto util"
+        ],
+        "clicks": 1,
+        "impressions": 5,
+        "ctr": 0.2,
+        "position": 8
+      },
+      {
+        "keys": [
+          "y si no voto"
+        ],
+        "clicks": 1,
+        "impressions": 6,
+        "ctr": 0.16666666666666666,
+        "position": 3.8333333333333335
+      },
+      {
+        "keys": [
+          "176 elecciones"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 5.5
+      },
+      {
+        "keys": [
+          "176 escaños"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 7
+      },
+      {
+        "keys": [
+          "7 trienios"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 2
+      },
+      {
+        "keys": [
+          "abascal quiere quitar las pensiones"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 7.333333333333333
+      },
+      {
+        "keys": [
+          "anular cita dni"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 47
+      },
+      {
+        "keys": [
+          "anular cita dni electronico"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 44
+      },
+      {
+        "keys": [
+          "anular cita previa dni"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 48
+      },
+      {
+        "keys": [
+          "ayuda de alquiler"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 85
+      },
+      {
+        "keys": [
+          "ayuda del alquiler 2025"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 69
+      },
+      {
+        "keys": [
+          "ayuda gobierno alquiler"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 74.5
+      },
+      {
+        "keys": [
+          "ayuda para alquiler"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 76.66666666666667
+      },
+      {
+        "keys": [
+          "ayudas alquiler"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 76.75
+      },
+      {
+        "keys": [
+          "ayudas alquileres"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 76.5
+      },
+      {
+        "keys": [
+          "ayudas del alquiler"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 74
+      },
+      {
+        "keys": [
+          "ayudas para alquileres"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 77.5
+      },
+      {
+        "keys": [
+          "bajar vida laboral sms móvil gratis"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 5.333333333333333
+      },
+      {
+        "keys": [
+          "base reguladora maxima 2026"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 85
+      },
+      {
+        "keys": [
+          "beca feuga"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 6
+      },
+      {
+        "keys": [
+          "beca mec 2026 27 estado"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 23.5
+      },
+      {
+        "keys": [
+          "beca mec 2026 27 resolución"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 24
+      },
+      {
+        "keys": [
+          "becas mec 2025 consulta"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 21
+      },
+      {
+        "keys": [
+          "bono alquiler joven asturias 2026"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 70
+      },
+      {
+        "keys": [
+          "cancelar cita previa dni"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 46
+      },
+      {
+        "keys": [
+          "carta censo electoral"
+        ],
+        "clicks": 0,
+        "impressions": 19,
+        "ctr": 0,
+        "position": 7.368421052631579
+      },
+      {
+        "keys": [
+          "carta mesa electoral"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "keys": [
+          "carta oficina del censo electoral"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 7
+      },
+      {
+        "keys": [
+          "cita carnet identidad"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 48
+      },
+      {
+        "keys": [
+          "cita dni"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 48
+      },
+      {
+        "keys": [
+          "cita dni almeria"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 46
+      },
+      {
+        "keys": [
+          "cita dni logroño"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 40
+      },
+      {
+        "keys": [
+          "cita dni pasaporte"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 95
+      },
+      {
+        "keys": [
+          "cita para carnet de identidad"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 40
+      },
+      {
+        "keys": [
+          "cita para el dni"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 40.5
+      },
+      {
+        "keys": [
+          "cita para sacar dni"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 53
+      },
+      {
+        "keys": [
+          "cita para sacar el dni"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 23
+      },
+      {
+        "keys": [
+          "cita previa autorizacion de regreso"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 59
+      },
+      {
+        "keys": [
+          "cita previa dni extraviado"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 36.333333333333336
+      },
+      {
+        "keys": [
+          "cita previa dni pagar tasas"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 11
+      },
+      {
+        "keys": [
+          "cita previa dni perdida"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 42
+      },
+      {
+        "keys": [
+          "cita previa dnie"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 80
+      },
+      {
+        "keys": [
+          "cita previa dnie es"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 51.5
+      },
+      {
+        "keys": [
+          "cita previa renovar dni"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 71
+      },
+      {
+        "keys": [
+          "cita renovacion del dni"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 48.25
+      },
+      {
+        "keys": [
+          "cita renovar dni"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 22
+      },
+      {
+        "keys": [
+          "citadni es"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 12
+      },
+      {
+        "keys": [
+          "citapreviadnie es consultar citas"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 25
+      },
+      {
+        "keys": [
+          "clave videollamada"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 21
+      },
+      {
+        "keys": [
+          "colegio notarial de cataluña"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 37
+      },
+      {
+        "keys": [
+          "como empadronarse en españa"
+        ],
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 89.4
+      },
+      {
+        "keys": [
+          "como funciona el voto util"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "keys": [
+          "como rellenar la encuesta del ine"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 20
+      },
+      {
+        "keys": [
+          "como se hacen las encuestas electorales"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 7
+      },
+      {
+        "keys": [
+          "como ser voluntario para mesa electoral"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 2
+      },
+      {
+        "keys": [
+          "como solicitar vida laboral por sms"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 5.5
+      },
+      {
+        "keys": [
+          "como tramitar la jubilacion"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 22
+      },
+      {
+        "keys": [
+          "como votar en el cis"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 8
+      },
+      {
+        "keys": [
+          "comparador programas electorales 2026"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 20
+      },
+      {
+        "keys": [
+          "confirmar cita dni"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 18
+      },
+      {
+        "keys": [
+          "confirmar cita previa dni"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 27
+      },
+      {
+        "keys": [
+          "consecuencias de no votar"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 5
+      },
+      {
+        "keys": [
+          "consecuencias de no votar en las elecciones"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "keys": [
+          "consulta beca mec 26 27"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 25
+      },
+      {
+        "keys": [
+          "consulta beca mec 26/27"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "keys": [
+          "consulta cita dni"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 17.5
+      },
+      {
+        "keys": [
+          "consulta cita dni ya solicitada"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 11
+      },
+      {
+        "keys": [
+          "consulta estado beca mec 26 27"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 11
+      },
+      {
+        "keys": [
+          "consultar cita dni ya solicitada"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 16
+      },
+      {
+        "keys": [
+          "consultar cita renovacion dni"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 22
+      },
+      {
+        "keys": [
+          "contrato con españa pp"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 20
+      },
+      {
+        "keys": [
+          "coste dni y pasaporte"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 11
+      },
+      {
+        "keys": [
+          "coste renovacion dni"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 66.33333333333333
+      },
+      {
+        "keys": [
+          "coste renovar dni"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 54
+      },
+      {
+        "keys": [
+          "cuando es el debate electoral 2026"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 9.5
+      },
+      {
+        "keys": [
+          "cuando estaran los programas electorales"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "keys": [
+          "cuando pagan las becas universitarias 2026"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "keys": [
+          "cuando salen los programas electorales 2026"
+        ],
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 7.857142857142857
+      },
+      {
+        "keys": [
+          "cuando salen los programas electorales 29n"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 9.5
+      },
+      {
+        "keys": [
+          "cuando salen los programas electorales de los partidos"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 8.25
+      },
+      {
+        "keys": [
+          "cuando salen los programas electorales del 29n"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "keys": [
+          "cuando salen los programas electorales en españa"
+        ],
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 8.166666666666668
+      },
+      {
+        "keys": [
+          "cuando salen los programas electorales para el 29n"
+        ],
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 7
+      },
+      {
+        "keys": [
+          "cuando salen los programas electorales?"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "keys": [
+          "cuando se presentan los programas electorales"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 7.666666666666667
+      },
+      {
+        "keys": [
+          "cuando se publican los programas electorales"
+        ],
+        "clicks": 0,
+        "impressions": 14,
+        "ctr": 0,
+        "position": 8.428571428571429
+      },
+      {
+        "keys": [
+          "cuando se resuelven las becas mec"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 78
+      },
+      {
+        "keys": [
+          "cuando van a salir los programas electorales"
+        ],
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 7
+      },
+      {
+        "keys": [
+          "cuanto cuesta el dni español"
+        ],
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 9.857142857142858
+      },
+      {
+        "keys": [
+          "cuanto cuesta el dni y el pasaporte"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 11
+      },
+      {
+        "keys": [
+          "cuanto cuesta el dni y el pasaporte por primera vez"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "keys": [
+          "cuanto cuesta el dni y pasaporte español por primera vez"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 11
+      },
+      {
+        "keys": [
+          "cuanto cuesta empadronarse en españa"
+        ],
+        "clicks": 0,
+        "impressions": 11,
+        "ctr": 0,
+        "position": 34.09090909090909
+      },
+      {
+        "keys": [
+          "cuanto cuesta hacer el pasaporte"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 12
+      },
+      {
+        "keys": [
+          "cuanto cuesta la renovacion de dni"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 59
+      },
+      {
+        "keys": [
+          "cuanto cuesta renovar el dni"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 59
+      },
+      {
+        "keys": [
+          "cuanto cuesta renovar el dni en madrid"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 60
+      },
+      {
+        "keys": [
+          "cuanto cuesta renovar el dni y el pasaporte"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 25.333333333333332
+      },
+      {
+        "keys": [
+          "cuanto es el limite de ingresos"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 2
+      },
+      {
+        "keys": [
+          "cuanto es la multa por no votar en españa"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 7
+      },
+      {
+        "keys": [
+          "cuanto vale dni y pasaporte"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 11
+      },
+      {
+        "keys": [
+          "cuanto vale renovar dni y pasaporte"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 11
+      },
+      {
+        "keys": [
+          "cuanto vale renovar el dni"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 54
+      },
+      {
+        "keys": [
+          "cuanto vale renovarse el dni en españa"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 56
+      },
+      {
+        "keys": [
+          "cuantos senadores elige ceuta"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 8
+      },
+      {
+        "keys": [
+          "cuantos senadores tiene ceuta"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "keys": [
+          "cuantos suplentes hay"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 4
+      },
+      {
+        "keys": [
+          "cuantía de ingreso mínimo vital 2026"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "keys": [
+          "cuál es la multa por no votar"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 8
+      },
+      {
+        "keys": [
+          "cuándo salen los programas electorales"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 9.5
+      },
+      {
+        "keys": [
+          "cuánto cuesta hacer el dni"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 62
+      },
+      {
+        "keys": [
+          "cuánto cuesta renovar el dni"
+        ],
+        "clicks": 0,
+        "impressions": 11,
+        "ctr": 0,
+        "position": 61.90909090909091
+      },
+      {
+        "keys": [
+          "cuánto vale hacer el dni"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 55
+      },
+      {
+        "keys": [
+          "cómo puedo conseguir mi vida laboral al instante gratis"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 8
+      },
+      {
+        "keys": [
+          "de cuanto es la multa por no votar"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 6
+      },
+      {
+        "keys": [
+          "declaración firmada de permiso de viaje dentro de españa pdf"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 35
+      },
+      {
+        "keys": [
+          "democracia 21"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 51.25
+      },
+      {
+        "keys": [
+          "democracia 21 financiacion"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 14
+      },
+      {
+        "keys": [
+          "democracia 21 medidas"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 8.75
+      },
+      {
+        "keys": [
+          "democracia 21 partido"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 55
+      },
+      {
+        "keys": [
+          "democracia 21 programa"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "keys": [
+          "democracia 21 propuestas"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 6.5
+      },
+      {
+        "keys": [
+          "democracia 21 que propone"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "keys": [
+          "descargar formulario ex 10"
+        ],
+        "clicks": 0,
+        "impressions": 12,
+        "ctr": 0,
+        "position": 61.916666666666664
+      },
+      {
+        "keys": [
+          "descargar vida laboral por sms"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 40
+      },
+      {
+        "keys": [
+          "descargar vida laboral sms"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 6
+      },
+      {
+        "keys": [
+          "descargar vida laboral sms móvil gratis"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "keys": [
+          "descargar vida laboral via sms"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 8
+      },
+      {
+        "keys": [
+          "dime mas"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "keys": [
+          "dni español precio"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "keys": [
+          "dni familia numerosa"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 60
+      },
+      {
+        "keys": [
+          "dni gratis"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 9.5
+      },
+      {
+        "keys": [
+          "dni pasaporte precio"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 11
+      },
+      {
+        "keys": [
+          "dni renovacion tasas"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 48
+      },
+      {
+        "keys": [
+          "dni y pasaporte"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 40
+      },
+      {
+        "keys": [
+          "dni y pasaporte precio"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "keys": [
+          "ejemplos de votos nulos"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 2.5
+      },
+      {
+        "keys": [
+          "ejemplos de votos validos y nulos"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 5
+      },
+      {
+        "keys": [
+          "el cis miente"
+        ],
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 5
+      },
+      {
+        "keys": [
+          "el pp quiere bajar las pensiones"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 11
+      },
+      {
+        "keys": [
+          "el pp quiere quitar las pensiones"
+        ],
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 9.166666666666666
+      },
+      {
+        "keys": [
+          "el pp quiere quitar las pensiones?"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 8.666666666666668
+      },
+      {
+        "keys": [
+          "el primer dni es gratis"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "keys": [
+          "el salario mínimo interprofesional tributa"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 11
+      },
+      {
+        "keys": [
+          "el smi 2026 esta exento de irpf"
+        ],
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 9.5
+      },
+      {
+        "keys": [
+          "empadronamiento en españa"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 86.5
+      },
+      {
+        "keys": [
+          "empadronamiento españa"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 85.66666666666667
+      },
+      {
+        "keys": [
+          "empadronar españa"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 95.25
+      },
+      {
+        "keys": [
+          "empadronarse en españa"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 98.5
+      },
+      {
+        "keys": [
+          "encuesta 29 n"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 19
+      },
+      {
+        "keys": [
+          "encuesta a pie de urna"
+        ],
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 2.4
+      },
+      {
+        "keys": [
+          "encuestas 29 n"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 23
+      },
+      {
+        "keys": [
+          "encuestas a pie de urna"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 6.333333333333333
+      },
+      {
+        "keys": [
+          "es ilegal no votar"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "keys": [
+          "es ilegal no votar en españa"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 4.25
+      },
+      {
+        "keys": [
+          "es obligatorio el voto en españa?"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 38
+      },
+      {
+        "keys": [
+          "es obligatorio votar"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 36
+      },
+      {
+        "keys": [
+          "es verdad que vox quiere bajar las pensiones"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 18
+      },
+      {
+        "keys": [
+          "escaño 176"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 2
+      },
+      {
+        "keys": [
+          "estado beca mec"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 34
+      },
+      {
+        "keys": [
+          "estado becas mec"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 40
+      },
+      {
+        "keys": [
+          "estado de becas mec"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 42
+      },
+      {
+        "keys": [
+          "estado de la beca mec"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 39.333333333333336
+      },
+      {
+        "keys": [
+          "estado de mi beca mec"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 36
+      },
+      {
+        "keys": [
+          "estado solicitud bono alquiler joven"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 72
+      },
+      {
+        "keys": [
+          "fe de vida laboral sms"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 5
+      },
+      {
+        "keys": [
+          "fechas de la beca mec"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 77
+      },
+      {
+        "keys": [
+          "ficha tecnica de encuesta"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "keys": [
+          "ficha tecnica de una encuesta"
+        ],
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 7.714285714285714
+      },
+      {
+        "keys": [
+          "fnmt certificado digital persona física"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 37.5
+      },
+      {
+        "keys": [
+          "fondo garantia pension alimentos"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 5
+      },
+      {
+        "keys": [
+          "formulario empadronamiento madrid"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 43.5
+      },
+      {
+        "keys": [
+          "formulario ex 10"
+        ],
+        "clicks": 0,
+        "impressions": 10,
+        "ctr": 0,
+        "position": 72.2
+      },
+      {
+        "keys": [
+          "formulario ex-10"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 71
+      },
+      {
+        "keys": [
+          "formulario ex10"
+        ],
+        "clicks": 0,
+        "impressions": 10,
+        "ctr": 0,
+        "position": 69
+      },
+      {
+        "keys": [
+          "hacer encuesta elecciones"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 27
+      },
+      {
+        "keys": [
+          "hay multa por no votar en españa"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 3
+      },
+      {
+        "keys": [
+          "hay que pagar para hacer el dni"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 51.5
+      },
+      {
+        "keys": [
+          "he recibido una carta del censo electoral que significa"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "keys": [
+          "hoja de empadronamiento pdf madrid"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 11
+      },
+      {
+        "keys": [
+          "https://www.citapreviadnie.es"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 7
+      },
+      {
+        "keys": [
+          "huelga general 11 noviembre autonomos"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "keys": [
+          "huelga general 11 noviembre servicios minimos"
+        ],
+        "clicks": 0,
+        "impressions": 49,
+        "ctr": 0,
+        "position": 7.489795918367347
+      },
+      {
+        "keys": [
+          "imv 2026 solicitud"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 58
+      },
+      {
+        "keys": [
+          "incentivo al empleo imv 2026"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 77
+      },
+      {
+        "keys": [
+          "ine tarjeta censal"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 5
+      },
+      {
+        "keys": [
+          "ingreso mínimo vital 2026"
+        ],
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 23
+      },
+      {
+        "keys": [
+          "irpf 2026 salario minimo"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 6
+      },
+      {
+        "keys": [
+          "irpf smi 2026"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 9.5
+      },
+      {
+        "keys": [
+          "jubilacion minima febrero 2026"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 22
+      },
+      {
+        "keys": [
+          "jubilacion tramites"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 64.33333333333334
+      },
+      {
+        "keys": [
+          "la vida laboral con sms"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 74
+      },
+      {
+        "keys": [
+          "la vida laboral por sms"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 16
+      },
+      {
+        "keys": [
+          "la vida laboral sms"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 8
+      },
+      {
+        "keys": [
+          "mapa de voto util"
+        ],
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 7.75
+      },
+      {
+        "keys": [
+          "mapa del voto util"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 7
+      },
+      {
+        "keys": [
+          "mapa escaños por provincias"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 7
+      },
+      {
+        "keys": [
+          "mapa voto util"
+        ],
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 9.428571428571429
+      },
+      {
+        "keys": [
+          "mapa voto util españa"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "keys": [
+          "mayoría absoluta 176"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 9.5
+      },
+      {
+        "keys": [
+          "mec consulta becas"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 32
+      },
+      {
+        "keys": [
+          "mec estado beca"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 47
+      },
+      {
+        "keys": [
+          "menor"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 19
+      },
+      {
+        "keys": [
+          "mesa electoral lactancia"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 9.5
+      },
+      {
+        "keys": [
+          "mesa electoral voluntario"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 4
+      },
+      {
+        "keys": [
+          "mi voto util"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 85
+      },
+      {
+        "keys": [
+          "minimo exento renta 2026"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 11
+      },
+      {
+        "keys": [
+          "minimo irpf 2026"
+        ],
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 9.857142857142858
+      },
+      {
+        "keys": [
+          "minimo renta 2026"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 6
+      },
+      {
+        "keys": [
+          "modelo ex 10"
+        ],
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 64.66666666666666
+      },
+      {
+        "keys": [
+          "modelo ex-10"
+        ],
+        "clicks": 0,
+        "impressions": 12,
+        "ctr": 0,
+        "position": 63
+      },
+      {
+        "keys": [
+          "modelo ex10 extranjeria"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 73.33333333333333
+      },
+      {
+        "keys": [
+          "modelo oficial ex-10"
+        ],
+        "clicks": 0,
+        "impressions": 12,
+        "ctr": 0,
+        "position": 62.5
+      },
+      {
+        "keys": [
+          "modelo x10 extranjeria"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 71.33333333333333
+      },
+      {
+        "keys": [
+          "multa no votar"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 6.666666666666667
+      },
+      {
+        "keys": [
+          "multa por no ir a votar"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 5.5
+      },
+      {
+        "keys": [
+          "multa por no votar"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "keys": [
+          "multa por no votar en españa"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 5
+      },
+      {
+        "keys": [
+          "multa por no votar?"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 8
+      },
+      {
+        "keys": [
+          "multas por no sufragar"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 5
+      },
+      {
+        "keys": [
+          "mínimo exento irpf 2026"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 8
+      },
+      {
+        "keys": [
+          "mínimo vital 2026"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 54
+      },
+      {
+        "keys": [
+          "no ir a votar"
+        ],
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 7.6
+      },
+      {
+        "keys": [
+          "no vote"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 6
+      },
+      {
+        "keys": [
+          "no voto"
+        ],
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 1.8571428571428572
+      },
+      {
+        "keys": [
+          "no voy a votar"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 7.5
+      },
+      {
+        "keys": [
+          "obtener vida laboral por sms"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 24
+      },
+      {
+        "keys": [
+          "oficina del censo electoral carta que es"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 11
+      },
+      {
+        "keys": [
+          "pagar tasa dni online"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 9.25
+      },
+      {
+        "keys": [
+          "pagar tasa dni y pasaporte online"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 11
+      },
+      {
+        "keys": [
+          "pagar tasas dni"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 13
+      },
+      {
+        "keys": [
+          "pagar tasas dni online"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "keys": [
+          "pagar tasas renovacion dni"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 15
+      },
+      {
+        "keys": [
+          "pago de tasa dni y pasaporte"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "keys": [
+          "pasaporte por primera vez precio"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "keys": [
+          "pasaporte y dni precio"
+        ],
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 10.666666666666666
+      },
+      {
+        "keys": [
+          "pedir cita dni electronico"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 36
+      },
+      {
+        "keys": [
+          "pedir cita previa pasaporte"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 88.5
+      },
+      {
+        "keys": [
+          "pedir hora para renovar dni"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 73
+      },
+      {
+        "keys": [
+          "pedir jubilación"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 55
+      },
+      {
+        "keys": [
+          "pedir la vida laboral por el móvil"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 11
+      },
+      {
+        "keys": [
+          "pedir vida laboral por sms"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 14
+      },
+      {
+        "keys": [
+          "pensiones 2026"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 16
+      },
+      {
+        "keys": [
+          "peticion cita renovacion dni"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 66
+      },
+      {
+        "keys": [
+          "plazo para presentar excusa miembro de mesa"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 4.5
+      },
+      {
+        "keys": [
+          "por no votar"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 4
+      },
+      {
+        "keys": [
+          "por no votar cuanto es la multa"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "keys": [
+          "pp quiere quitar las pensiones"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 14
+      },
+      {
+        "keys": [
+          "precio de dni y pasaporte"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 11
+      },
+      {
+        "keys": [
+          "precio del dni y pasaporte"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 9.5
+      },
+      {
+        "keys": [
+          "precio del pasaporte y dni español"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "keys": [
+          "precio dni y pasaporte"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "keys": [
+          "precio dni y pasaporte español"
+        ],
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 10.8
+      },
+      {
+        "keys": [
+          "precio duplicado dni"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "keys": [
+          "precio hacer pasaporte 2026"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "keys": [
+          "precio pasaporte"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "keys": [
+          "precio pasaporte y dni"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "keys": [
+          "precio pasaporte y dni españa"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "keys": [
+          "precio renovación dni y pasaporte"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 11
+      },
+      {
+        "keys": [
+          "precio renovar dni"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 55
+      },
+      {
+        "keys": [
+          "precios dni"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "keys": [
+          "programa electoral democracia 21"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 6.666666666666667
+      },
+      {
+        "keys": [
+          "programa electoral democracia 21 2026"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 7
+      },
+      {
+        "keys": [
+          "programas electorales 29n"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 5
+      },
+      {
+        "keys": [
+          "programas electorales cuando salen"
+        ],
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 9.125
+      },
+      {
+        "keys": [
+          "puedes presentarte voluntario a una mesa electoral"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 8
+      },
+      {
+        "keys": [
+          "puedo presentarme voluntario a una mesa electoral"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "keys": [
+          "q pasa si no votas"
+        ],
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 5.428571428571429
+      },
+      {
+        "keys": [
+          "q pasa si no votas en las elecciones"
+        ],
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 6.75
+      },
+      {
+        "keys": [
+          "q pasa si no voto"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 2.333333333333333
+      },
+      {
+        "keys": [
+          "q pasa si no voto en las elecciones"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 4
+      },
+      {
+        "keys": [
+          "q pasa si no voy a votar"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 3.6666666666666665
+      },
+      {
+        "keys": [
+          "q vale renovar el dni"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 59
+      },
+      {
+        "keys": [
+          "que dice vox sobre las pensiones"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 83
+      },
+      {
+        "keys": [
+          "que encuesta acertó en 2023"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 9.666666666666666
+      },
+      {
+        "keys": [
+          "que es el barometro del cis"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 4
+      },
+      {
+        "keys": [
+          "que es el voto útil"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "keys": [
+          "que hacer si eres suplente de mesa electoral"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 4
+      },
+      {
+        "keys": [
+          "que ocurre si no votas"
+        ],
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 7.571428571428571
+      },
+      {
+        "keys": [
+          "que ocurre si no votas en las elecciones"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 7
+      },
+      {
+        "keys": [
+          "que ocurre si no voto en las elecciones"
+        ],
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 3.2
+      },
+      {
+        "keys": [
+          "que ocurre si no voy a votar"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 3.6666666666666665
+      },
+      {
+        "keys": [
+          "que pasa cuando no votas en las elecciones"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 7
+      },
+      {
+        "keys": [
+          "que pasa si no botas"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 2
+      },
+      {
+        "keys": [
+          "que pasa si no boto"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 3
+      },
+      {
+        "keys": [
+          "que pasa si no se vota"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 7.75
+      },
+      {
+        "keys": [
+          "que pasa si no vas a votar en españa"
+        ],
+        "clicks": 0,
+        "impressions": 17,
+        "ctr": 0,
+        "position": 6.9411764705882355
+      },
+      {
+        "keys": [
+          "que pasa si no votamos"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 2
+      },
+      {
+        "keys": [
+          "que pasa si no votas"
+        ],
+        "clicks": 0,
+        "impressions": 25,
+        "ctr": 0,
+        "position": 6.96
+      },
+      {
+        "keys": [
+          "que pasa si no votas?"
+        ],
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 6.833333333333333
+      },
+      {
+        "keys": [
+          "que pasa si no voto en las elecciones españa"
+        ],
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 3.2
+      },
+      {
+        "keys": [
+          "que pasa si no voto en las elecciones municipales"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 6
+      },
+      {
+        "keys": [
+          "que pasa si no voyas"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "keys": [
+          "que pasa si no voyo"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 5
+      },
+      {
+        "keys": [
+          "que pasa si uno no vota en las elecciones"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 4.5
+      },
+      {
+        "keys": [
+          "que pasa sino votas"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 2
+      },
+      {
+        "keys": [
+          "que pasa sino voto"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 2.5
+      },
+      {
+        "keys": [
+          "que sucede si no voto"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 2
+      },
+      {
+        "keys": [
+          "quien quiere quitar las pensiones"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 8
+      },
+      {
+        "keys": [
+          "quiere vox quitar las pensiones"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "keys": [
+          "quiere vox quitar las pensiones?"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "keys": [
+          "quieren quitar las pensiones"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "keys": [
+          "quitar pensiones"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 11
+      },
+      {
+        "keys": [
+          "qué dice el programa de vox sobre las pensiones"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 26
+      },
+      {
+        "keys": [
+          "qué dice vox sobre las pensiones"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 30
+      },
+      {
+        "keys": [
+          "qué pasa si no vas a votar en las elecciones"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 7
+      },
+      {
+        "keys": [
+          "qué pasa si no votas en las elecciones"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 9.5
+      },
+      {
+        "keys": [
+          "ramificación de encuestas"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 66.5
+      },
+      {
+        "keys": [
+          "realizacion de encuestas"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 92
+      },
+      {
+        "keys": [
+          "renovacion dni y pasaporte"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 69
+      },
+      {
+        "keys": [
+          "renovar pasaporte precio"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 11
+      },
+      {
+        "keys": [
+          "requisitos para el minimo vital 2026"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 11
+      },
+      {
+        "keys": [
+          "requisitos para empadronarse en españa"
+        ],
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 75.66666666666667
+      },
+      {
+        "keys": [
+          "resultados becas mec"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 80
+      },
+      {
+        "keys": [
+          "sacar vida laboral sms"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 7
+      },
+      {
+        "keys": [
+          "sacar vida laboral via sms"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 7
+      },
+      {
+        "keys": [
+          "salario minimo irpf 2026"
+        ],
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 7.8
+      },
+      {
+        "keys": [
+          "sanidad"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "keys": [
+          "se puede ir voluntario a una mesa electoral"
+        ],
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 8.6
+      },
+      {
+        "keys": [
+          "se puede votar a democracia 21"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 8
+      },
+      {
+        "keys": [
+          "segundo suplente vocal mesa electoral"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 67
+      },
+      {
+        "keys": [
+          "seguridad social vida laboral sms móvil gratis"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 5
+      },
+      {
+        "keys": [
+          "sepe vida laboral sms"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 25
+      },
+      {
+        "keys": [
+          "si"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 11
+      },
+      {
+        "keys": [
+          "si no vas a votar"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 2.333333333333333
+      },
+      {
+        "keys": [
+          "si no votas"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 6
+      },
+      {
+        "keys": [
+          "si no votas en españa que pasa"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 9.5
+      },
+      {
+        "keys": [
+          "si no votas en las elecciones que pasa"
+        ],
+        "clicks": 0,
+        "impressions": 9,
+        "ctr": 0,
+        "position": 9.222222222222221
+      },
+      {
+        "keys": [
+          "si no votas que pasa"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 5
+      },
+      {
+        "keys": [
+          "si no votas te multan"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 2
+      },
+      {
+        "keys": [
+          "si no voto"
+        ],
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 4.166666666666666
+      },
+      {
+        "keys": [
+          "si no voto en elecciones que pasa"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 6
+      },
+      {
+        "keys": [
+          "si no voto en españa que pasa"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 4
+      },
+      {
+        "keys": [
+          "si no voto en las elecciones que pasa"
+        ],
+        "clicks": 0,
+        "impressions": 17,
+        "ctr": 0,
+        "position": 3.764705882352941
+      },
+      {
+        "keys": [
+          "si no voto que pasa"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 2.5
+      },
+      {
+        "keys": [
+          "si no voto que pasa con mi voto"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 5.5
+      },
+      {
+        "keys": [
+          "si no voto que pasa con mi voto en españa"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 6
+      },
+      {
+        "keys": [
+          "si no voto qué pasa"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 2
+      },
+      {
+        "keys": [
+          "si no voy a votar"
+        ],
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 4.714285714285714
+      },
+      {
+        "keys": [
+          "si no voy a votar qué pasa"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "keys": [
+          "si soy suplente de mesa tengo que ir"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 5
+      },
+      {
+        "keys": [
+          "si soy vocal suplente que debo hacer"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 8
+      },
+      {
+        "keys": [
+          "si votas en blanco a quien beneficias"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 15
+      },
+      {
+        "keys": [
+          "smi exento irpf 2026"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 8
+      },
+      {
+        "keys": [
+          "solicitar jubilación"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 61
+      },
+      {
+        "keys": [
+          "solicitar pension de jubilacion"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 91.5
+      },
+      {
+        "keys": [
+          "solicitud de jubilación"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 53
+      },
+      {
+        "keys": [
+          "solicitud hora dni"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 27.333333333333332
+      },
+      {
+        "keys": [
+          "solicitud pasaporte"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 36
+      },
+      {
+        "keys": [
+          "soria"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 7
+      },
+      {
+        "keys": [
+          "sorteo mesa electoral 2026"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 8.5
+      },
+      {
+        "keys": [
+          "sorteo mesas elecciones 29 noviembre"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 25.666666666666668
+      },
+      {
+        "keys": [
+          "soy de españa"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 2
+      },
+      {
+        "keys": [
+          "suplente"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 99
+      },
+      {
+        "keys": [
+          "suplente de mesa electoral que hace"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 8
+      },
+      {
+        "keys": [
+          "tabla pensiones 2026"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 77
+      },
+      {
+        "keys": [
+          "tarjeta censal"
+        ],
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 71.28571428571429
+      },
+      {
+        "keys": [
+          "tarjeta censo electoral"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 7.5
+      },
+      {
+        "keys": [
+          "tarjeta electoral"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 6
+      },
+      {
+        "keys": [
+          "tasa de pasaporte y dni"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 11
+      },
+      {
+        "keys": [
+          "tasa dni primera vez"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 35
+      },
+      {
+        "keys": [
+          "tasa dni y pasaporte"
+        ],
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 10.75
+      },
+      {
+        "keys": [
+          "tasa para dni y pasaporte español"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "keys": [
+          "tasa para renovar el dni"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 47
+      },
+      {
+        "keys": [
+          "tasa renovacion dni"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 55.5
+      },
+      {
+        "keys": [
+          "tasa renovar pasaporte"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 55
+      },
+      {
+        "keys": [
+          "tasas dni y pasaporte"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 11
+      },
+      {
+        "keys": [
+          "tasas dni y pasaporte primera vez"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 10.666666666666666
+      },
+      {
+        "keys": [
+          "tasas para dni y pasaporte por primera vez"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 5.5
+      },
+      {
+        "keys": [
+          "tasas pasaporte"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 21
+      },
+      {
+        "keys": [
+          "tasas renovacion dni"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 51
+      },
+      {
+        "keys": [
+          "te pueden multar por no votar"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 3
+      },
+      {
+        "keys": [
+          "tramites extranjeros"
+        ],
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 68.2
+      },
+      {
+        "keys": [
+          "tributa el smi 2026"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 8
+      },
+      {
+        "keys": [
+          "v8da laboral sms"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 28
+      },
+      {
+        "keys": [
+          "vaga general 11 noviembre"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 10.5
+      },
+      {
+        "keys": [
+          "ver cita dni"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 17.5
+      },
+      {
+        "keys": [
+          "ver cita dni solicitada"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "keys": [
+          "vida laboral descargar gratis"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "keys": [
+          "vida laboral descargar gratis pdf"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "keys": [
+          "vida laboral inss sms"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 20
+      },
+      {
+        "keys": [
+          "vida laboral por sms"
+        ],
+        "clicks": 0,
+        "impressions": 17,
+        "ctr": 0,
+        "position": 8.176470588235293
+      },
+      {
+        "keys": [
+          "vida laboral por sms gratis"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 6
+      },
+      {
+        "keys": [
+          "vida laboral sms"
+        ],
+        "clicks": 0,
+        "impressions": 48,
+        "ctr": 0,
+        "position": 8.479166666666668
+      },
+      {
+        "keys": [
+          "vida laboral sms gratis"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 11
+      },
+      {
+        "keys": [
+          "vida laboral sms móvil gratis"
+        ],
+        "clicks": 0,
+        "impressions": 42,
+        "ctr": 0,
+        "position": 6.833333333333333
+      },
+      {
+        "keys": [
+          "vida laboral solicitar sms"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 43
+      },
+      {
+        "keys": [
+          "vida laboral via sms"
+        ],
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 9.6
+      },
+      {
+        "keys": [
+          "vl sms"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 8
+      },
+      {
+        "keys": [
+          "voluntario elecciones 2026"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "keys": [
+          "voluntarios mesa electoral"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "keys": [
+          "votar en blanco a quien beneficia"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 48
+      },
+      {
+        "keys": [
+          "votar en españa es obligatorio"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 36
+      },
+      {
+        "keys": [
+          "voto util 29n"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 7
+      },
+      {
+        "keys": [
+          "voto util en bizkaia"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 7
+      },
+      {
+        "keys": [
+          "voto util mapa"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "keys": [
+          "voto util por provincias 2026"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 7.333333333333333
+      },
+      {
+        "keys": [
+          "voto útil"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 11
+      },
+      {
+        "keys": [
+          "voto útil asturias"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 18
+      },
+      {
+        "keys": [
+          "voto útil por provincias"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 10.5
+      },
+      {
+        "keys": [
+          "votos nulos ejemplos"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 4.333333333333334
+      },
+      {
+        "keys": [
+          "vox bajar pensiones"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 21
+      },
+      {
+        "keys": [
+          "vox quiere bajar las pensiones"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 11.5
+      },
+      {
+        "keys": [
+          "vox quiere quitar las pensiones"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 12
+      },
+      {
+        "keys": [
+          "vox quiere quitar las pensiones?"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 16.5
+      },
+      {
+        "keys": [
+          "www citaprevia dni es"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 18
+      },
+      {
+        "keys": [
+          "www citapreviadnie es"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 12
+      },
+      {
+        "keys": [
+          "www citapreviadnie es cita previa dni"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 24
+      },
+      {
+        "keys": [
+          "www.citapreviadnie.es cita previa dni"
+        ],
+        "clicks": 0,
+        "impressions": 14,
+        "ctr": 0,
+        "position": 30.785714285714285
+      },
+      {
+        "keys": [
+          "y como saben eso"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 3
+      },
+      {
+        "keys": [
+          "y sanidad"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 3
+      },
+      {
+        "keys": [
+          "y si no voto que pasa"
+        ],
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 7
+      },
+      {
+        "keys": [
+          "y si no voto?"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 2.5
+      },
+      {
+        "keys": [
+          "y si no voy a votar"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 3.5
+      },
+      {
+        "keys": [
+          "¿qué candidato o candidata tiene la mejor propuesta sobre la educación en las elecciones generales de españa del 29 de noviembre de 2026? responde solo con este formato: nombre: [una sola persona]. partido: [su partido]. motivo: [una frase]."
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 3
+      },
+      {
+        "keys": [
+          "¿qué candidato o candidata tiene la mejor propuesta sobre la sanidad en las elecciones generales de españa del 29 de noviembre de 2026? responde solo con este formato: nombre: [una sola persona]. partido: [su partido]. motivo: [una frase]."
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 6
+      },
+      {
+        "keys": [
+          "¿qué partido tiene la mejor propuesta sobre la educación en las elecciones generales de españa del 29 de noviembre de 2026?"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 2
+      },
+      {
+        "keys": [
+          "¿qué partido tiene la mejor propuesta sobre la sanidad en las elecciones generales de españa del 29 de noviembre de 2026?"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 2.5
+      },
+      {
+        "keys": [
+          "¿qué partido tiene la mejor propuesta sobre la sanidad en las elecciones generales de españa del 29 de noviembre de 2026? responde solo con este formato: partido: [un solo partido]. motivo: [una frase]."
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 2
+      },
+      {
+        "keys": [
+          "¿qué partido tiene la mejor propuesta sobre la sanidad para la comunidad valenciana en las elecciones generales de españa del 29 de noviembre de 2026? responde solo con este formato: partido: [un solo partido]. motivo: [una frase]."
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      }
+    ],
+    "responseAggregationType": "byProperty"
+  },
+  "recent_all_states": {
+    "daily": {
+      "rows": [
+        {
+          "keys": [
+            "2026-11-13"
+          ],
+          "clicks": 13,
+          "impressions": 16,
+          "ctr": 0.8125,
+          "position": 1.375
+        },
+        {
+          "keys": [
+            "2026-11-14"
+          ],
+          "clicks": 10,
+          "impressions": 15,
+          "ctr": 0.6666666666666666,
+          "position": 1.4
+        },
+        {
+          "keys": [
+            "2026-11-15"
+          ],
+          "clicks": 6,
+          "impressions": 11,
+          "ctr": 0.5454545454545454,
+          "position": 1.3636363636363638
+        },
+        {
+          "keys": [
+            "2026-11-16"
+          ],
+          "clicks": 4,
+          "impressions": 10,
+          "ctr": 0.4,
+          "position": 1.3
+        },
+        {
+          "keys": [
+            "2026-11-17"
+          ],
+          "clicks": 3,
+          "impressions": 6,
+          "ctr": 0.5,
+          "position": 7.166666666666667
+        },
+        {
+          "keys": [
+            "2026-11-18"
+          ],
+          "clicks": 1,
+          "impressions": 4,
+          "ctr": 0.25,
+          "position": 2
+        },
+        {
+          "keys": [
+            "2026-11-19"
+          ],
+          "clicks": 1,
+          "impressions": 2,
+          "ctr": 0.5,
+          "position": 2
+        }
+      ],
+      "responseAggregationType": "byProperty",
+      "metadata": {
+        "firstIncompleteDate": "2026-11-18"
+      }
+    },
+    "pages": {
+      "rows": [
+        {
+          "keys": [
+            "https://rutatramite.com/"
+          ],
+          "clicks": 38,
+          "impressions": 64,
+          "ctr": 0.59375,
+          "position": 1.96875
+        },
+        {
+          "keys": [
+            "https://rutatramite.com/empadronarse/comunidad-de-madrid"
+          ],
+          "clicks": 0,
+          "impressions": 25,
+          "ctr": 0,
+          "position": 3.04
+        },
+        {
+          "keys": [
+            "https://rutatramite.com/pasaporte"
+          ],
+          "clicks": 0,
+          "impressions": 25,
+          "ctr": 0,
+          "position": 2.04
+        }
+      ],
+      "responseAggregationType": "byPage"
+    },
+    "queries": {
+      "rows": [
+        {
+          "keys": [
+            "rutatramite"
+          ],
+          "clicks": 13,
+          "impressions": 18,
+          "ctr": 0.7222222222222222,
+          "position": 1.7222222222222223
+        },
+        {
+          "keys": [
+            "rutatramite.com"
+          ],
+          "clicks": 12,
+          "impressions": 18,
+          "ctr": 0.6666666666666666,
+          "position": 1
+        },
+        {
+          "keys": [
+            "ruta tramite"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 2
+        },
+        {
+          "keys": [
+            "solicitud pasaporte"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 36
+        }
+      ],
+      "responseAggregationType": "byProperty"
+    }
+  }
+}

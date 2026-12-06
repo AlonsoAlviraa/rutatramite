@@ -76,7 +76,8 @@ for path, p in pages.items():
         continue
     if 'noindex' not in p.meta.get('robots',''):
         indexable[path] = p
-        if path not in sitemap and path not in KEEP_OUT: issue(path,'indexable page missing from sitemap')
+        if path in KEEP_OUT: issue(path,'keep_out page is still indexable')
+        if path not in sitemap: issue(path,'indexable page missing from sitemap')
         expected = ORIGIN + (path if path != '/' else '')
         if len(p.canonicals) != 1 or p.canonicals[0].rstrip('/') != expected: issue(path,'canonical',p.canonicals)
         if not p.title: issue(path,'missing title')

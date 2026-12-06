@@ -11,3 +11,17 @@ tmp/
 __pycache__/
 *.py[cod]
 scripts/gen/_drafts/
+
+# Private workspace, local agent skills, archives and secrets (public repo guard)
+vault/
+_tramite-extra/
+_seo-patches/
+Mega-auditoria-SEO-GEO.md
+.agents/
+.env
+.env.*
+*.pem
+*.key
+token.json
+client_secrets.json
+servidor.env

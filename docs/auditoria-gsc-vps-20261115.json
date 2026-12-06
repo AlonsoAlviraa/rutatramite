@@ -1,0 +1,2531 @@
+{
+  "generated_at": "2026-11-15T10:15:00Z",
+  "note": "Non-secret forensic evidence from GSC API + VPS vault/logs + post-deploy verification",
+  "gsc_sitemaps_before": {
+    "sitemap": [
+      {
+        "path": "https://rutatramite.com/sitemap-fuertes.xml",
+        "lastSubmitted": "2026-11-02T09:26:43.255Z",
+        "isPending": false,
+        "isSitemapsIndex": false,
+        "type": "sitemap",
+        "lastDownloaded": "2026-11-13T14:51:53.042Z",
+        "warnings": "0",
+        "errors": "0",
+        "contents": [
+          {
+            "type": "web",
+            "submitted": "38",
+            "indexed": "0"
+          }
+        ]
+      },
+      {
+        "path": "https://rutatramite.com/sitemap-index.xml",
+        "lastSubmitted": "2026-11-01T23:45:36.291Z",
+        "isPending": false,
+        "isSitemapsIndex": true,
+        "lastDownloaded": "2026-11-01T23:45:38.529Z",
+        "warnings": "0",
+        "errors": "0"
+      },
+      {
+        "path": "https://rutatramite.com/sitemap.xml",
+        "lastSubmitted": "2026-11-01T23:45:36.151Z",
+        "isPending": false,
+        "isSitemapsIndex": false,
+        "type": "sitemap",
+        "lastDownloaded": "2026-11-14T00:12:32.998Z",
+        "warnings": "0",
+        "errors": "0",
+        "contents": [
+          {
+            "type": "web",
+            "submitted": "110",
+            "indexed": "0"
+          }
+        ]
+      }
+    ]
+  },
+  "gsc_daily_web": [
+    {
+      "keys": [
+        "2026-09-03"
+      ],
+      "clicks": 0,
+      "impressions": 0,
+      "ctr": 0,
+      "position": 0
+    },
+    {
+      "keys": [
+        "2026-09-04"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 1.5
+    },
+    {
+      "keys": [
+        "2026-09-05"
+      ],
+      "clicks": 0,
+      "impressions": 0,
+      "ctr": 0,
+      "position": 0
+    },
+    {
+      "keys": [
+        "2026-09-06"
+      ],
+      "clicks": 0,
+      "impressions": 0,
+      "ctr": 0,
+      "position": 0
+    },
+    {
+      "keys": [
+        "2026-09-07"
+      ],
+      "clicks": 0,
+      "impressions": 0,
+      "ctr": 0,
+      "position": 0
+    },
+    {
+      "keys": [
+        "2026-09-08"
+      ],
+      "clicks": 0,
+      "impressions": 0,
+      "ctr": 0,
+      "position": 0
+    },
+    {
+      "keys": [
+        "2026-09-09"
+      ],
+      "clicks": 0,
+      "impressions": 0,
+      "ctr": 0,
+      "position": 0
+    },
+    {
+      "keys": [
+        "2026-09-10"
+      ],
+      "clicks": 0,
+      "impressions": 0,
+      "ctr": 0,
+      "position": 0
+    },
+    {
+      "keys": [
+        "2026-09-11"
+      ],
+      "clicks": 0,
+      "impressions": 0,
+      "ctr": 0,
+      "position": 0
+    },
+    {
+      "keys": [
+        "2026-09-12"
+      ],
+      "clicks": 0,
+      "impressions": 12,
+      "ctr": 0,
+      "position": 18.75
+    },
+    {
+      "keys": [
+        "2026-09-13"
+      ],
+      "clicks": 0,
+      "impressions": 34,
+      "ctr": 0,
+      "position": 28.735294117647058
+    },
+    {
+      "keys": [
+        "2026-09-14"
+      ],
+      "clicks": 0,
+      "impressions": 53,
+      "ctr": 0,
+      "position": 15.320754716981131
+    },
+    {
+      "keys": [
+        "2026-09-15"
+      ],
+      "clicks": 0,
+      "impressions": 56,
+      "ctr": 0,
+      "position": 21.232142857142858
+    },
+    {
+      "keys": [
+        "2026-09-16"
+      ],
+      "clicks": 0,
+      "impressions": 48,
+      "ctr": 0,
+      "position": 12.520833333333334
+    },
+    {
+      "keys": [
+        "2026-09-17"
+      ],
+      "clicks": 0,
+      "impressions": 31,
+      "ctr": 0,
+      "position": 11.387096774193548
+    },
+    {
+      "keys": [
+        "2026-09-18"
+      ],
+      "clicks": 0,
+      "impressions": 20,
+      "ctr": 0,
+      "position": 16
+    },
+    {
+      "keys": [
+        "2026-09-19"
+      ],
+      "clicks": 0,
+      "impressions": 27,
+      "ctr": 0,
+      "position": 23.666666666666668
+    },
+    {
+      "keys": [
+        "2026-09-20"
+      ],
+      "clicks": 0,
+      "impressions": 36,
+      "ctr": 0,
+      "position": 15.25
+    },
+    {
+      "keys": [
+        "2026-09-21"
+      ],
+      "clicks": 0,
+      "impressions": 65,
+      "ctr": 0,
+      "position": 11.276923076923078
+    },
+    {
+      "keys": [
+        "2026-09-22"
+      ],
+      "clicks": 0,
+      "impressions": 64,
+      "ctr": 0,
+      "position": 12
+    },
+    {
+      "keys": [
+        "2026-09-23"
+      ],
+      "clicks": 0,
+      "impressions": 42,
+      "ctr": 0,
+      "position": 12.119047619047619
+    },
+    {
+      "keys": [
+        "2026-09-24"
+      ],
+      "clicks": 1,
+      "impressions": 34,
+      "ctr": 0.029411764705882353,
+      "position": 20.147058823529413
+    },
+    {
+      "keys": [
+        "2026-09-25"
+      ],
+      "clicks": 0,
+      "impressions": 39,
+      "ctr": 0,
+      "position": 16.025641025641026
+    },
+    {
+      "keys": [
+        "2026-09-26"
+      ],
+      "clicks": 0,
+      "impressions": 50,
+      "ctr": 0,
+      "position": 19.32
+    },
+    {
+      "keys": [
+        "2026-09-27"
+      ],
+      "clicks": 0,
+      "impressions": 61,
+      "ctr": 0,
+      "position": 9.754098360655737
+    },
+    {
+      "keys": [
+        "2026-09-28"
+      ],
+      "clicks": 0,
+      "impressions": 70,
+      "ctr": 0,
+      "position": 12.3
+    },
+    {
+      "keys": [
+        "2026-09-29"
+      ],
+      "clicks": 0,
+      "impressions": 53,
+      "ctr": 0,
+      "position": 14.735849056603774
+    },
+    {
+      "keys": [
+        "2026-09-30"
+      ],
+      "clicks": 1,
+      "impressions": 63,
+      "ctr": 0.015873015873015872,
+      "position": 12.031746031746032
+    },
+    {
+      "keys": [
+        "2026-10-01"
+      ],
+      "clicks": 1,
+      "impressions": 141,
+      "ctr": 0.0070921985815602835,
+      "position": 15.5177304964539
+    },
+    {
+      "keys": [
+        "2026-10-02"
+      ],
+      "clicks": 0,
+      "impressions": 165,
+      "ctr": 0,
+      "position": 30.63030303030303
+    },
+    {
+      "keys": [
+        "2026-10-03"
+      ],
+      "clicks": 0,
+      "impressions": 247,
+      "ctr": 0,
+      "position": 37.48987854251012
+    },
+    {
+      "keys": [
+        "2026-10-04"
+      ],
+      "clicks": 0,
+      "impressions": 283,
+      "ctr": 0,
+      "position": 36.946996466431095
+    },
+    {
+      "keys": [
+        "2026-10-05"
+      ],
+      "clicks": 1,
+      "impressions": 232,
+      "ctr": 0.004310344827586207,
+      "position": 22.650862068965516
+    },
+    {
+      "keys": [
+        "2026-10-06"
+      ],
+      "clicks": 3,
+      "impressions": 159,
+      "ctr": 0.018867924528301886,
+      "position": 18.81132075471698
+    },
+    {
+      "keys": [
+        "2026-10-07"
+      ],
+      "clicks": 0,
+      "impressions": 143,
+      "ctr": 0,
+      "position": 19.46153846153846
+    },
+    {
+      "keys": [
+        "2026-10-08"
+      ],
+      "clicks": 0,
+      "impressions": 112,
+      "ctr": 0,
+      "position": 13.464285714285714
+    },
+    {
+      "keys": [
+        "2026-10-09"
+      ],
+      "clicks": 0,
+      "impressions": 108,
+      "ctr": 0,
+      "position": 18.86111111111111
+    },
+    {
+      "keys": [
+        "2026-10-10"
+      ],
+      "clicks": 0,
+      "impressions": 93,
+      "ctr": 0,
+      "position": 21.29032258064516
+    },
+    {
+      "keys": [
+        "2026-10-11"
+      ],
+      "clicks": 0,
+      "impressions": 99,
+      "ctr": 0,
+      "position": 16.373737373737374
+    },
+    {
+      "keys": [
+        "2026-10-12"
+      ],
+      "clicks": 0,
+      "impressions": 71,
+      "ctr": 0,
+      "position": 30.985915492957748
+    },
+    {
+      "keys": [
+        "2026-10-13"
+      ],
+      "clicks": 0,
+      "impressions": 102,
+      "ctr": 0,
+      "position": 26.441176470588236
+    },
+    {
+      "keys": [
+        "2026-10-14"
+      ],
+      "clicks": 0,
+      "impressions": 166,
+      "ctr": 0,
+      "position": 27.259036144578314
+    },
+    {
+      "keys": [
+        "2026-10-15"
+      ],
+      "clicks": 2,
+      "impressions": 192,
+      "ctr": 0.010416666666666666,
+      "position": 21.296875
+    },
+    {
+      "keys": [
+        "2026-10-16"
+      ],
+      "clicks": 7,
+      "impressions": 170,
+      "ctr": 0.041176470588235294,
+      "position": 22.011764705882353
+    },
+    {
+      "keys": [
+        "2026-10-17"
+      ],
+      "clicks": 19,
+      "impressions": 194,
+      "ctr": 0.0979381443298969,
+      "position": 17.835051546391753
+    },
+    {
+      "keys": [
+        "2026-10-18"
+      ],
+      "clicks": 13,
+      "impressions": 205,
+      "ctr": 0.06341463414634146,
+      "position": 15.414634146341463
+    },
+    {
+      "keys": [
+        "2026-10-19"
+      ],
+      "clicks": 18,
+      "impressions": 384,
+      "ctr": 0.046875,
+      "position": 13.114583333333334
+    },
+    {
+      "keys": [
+        "2026-10-20"
+      ],
+      "clicks": 64,
+      "impressions": 1002,
+      "ctr": 0.06387225548902195,
+      "position": 8.107784431137723
+    },
+    {
+      "keys": [
+        "2026-10-21"
+      ],
+      "clicks": 106,
+      "impressions": 1667,
+      "ctr": 0.0635872825434913,
+      "position": 8.464307138572286
+    },
+    {
+      "keys": [
+        "2026-10-22"
+      ],
+      "clicks": 129,
+      "impressions": 1940,
+      "ctr": 0.06649484536082474,
+      "position": 7.892268041237114
+    },
+    {
+      "keys": [
+        "2026-10-23"
+      ],
+      "clicks": 121,
+      "impressions": 1629,
+      "ctr": 0.07427869858809086,
+      "position": 8.41988950276243
+    },
+    {
+      "keys": [
+        "2026-10-24"
+      ],
+      "clicks": 122,
+      "impressions": 1614,
+      "ctr": 0.07558859975216853,
+      "position": 7.705700123915737
+    },
+    {
+      "keys": [
+        "2026-10-25"
+      ],
+      "clicks": 146,
+      "impressions": 1825,
+      "ctr": 0.08,
+      "position": 7.6197260273972605
+    },
+    {
+      "keys": [
+        "2026-10-26"
+      ],
+      "clicks": 235,
+      "impressions": 2524,
+      "ctr": 0.09310618066561015,
+      "position": 6.955229793977813
+    },
+    {
+      "keys": [
+        "2026-10-27"
+      ],
+      "clicks": 219,
+      "impressions": 2378,
+      "ctr": 0.092094196804037,
+      "position": 6.565180824222035
+    },
+    {
+      "keys": [
+        "2026-10-28"
+      ],
+      "clicks": 0,
+      "impressions": 22,
+      "ctr": 0,
+      "position": 10.136363636363637
+    },
+    {
+      "keys": [
+        "2026-10-29"
+      ],
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 5.7
+    },
+    {
+      "keys": [
+        "2026-10-30"
+      ],
+      "clicks": 0,
+      "impressions": 0,
+      "ctr": 0,
+      "position": 0
+    },
+    {
+      "keys": [
+        "2026-10-31"
+      ],
+      "clicks": 0,
+      "impressions": 0,
+      "ctr": 0,
+      "position": 0
+    },
+    {
+      "keys": [
+        "2026-11-01"
+      ],
+      "clicks": 0,
+      "impressions": 0,
+      "ctr": 0,
+      "position": 0
+    },
+    {
+      "keys": [
+        "2026-11-02"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 2
+    },
+    {
+      "keys": [
+        "2026-11-03"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1
+    },
+    {
+      "keys": [
+        "2026-11-04"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 4
+    },
+    {
+      "keys": [
+        "2026-11-05"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 2
+    },
+    {
+      "keys": [
+        "2026-11-06"
+      ],
+      "clicks": 0,
+      "impressions": 0,
+      "ctr": 0,
+      "position": 0
+    },
+    {
+      "keys": [
+        "2026-11-07"
+      ],
+      "clicks": 0,
+      "impressions": 0,
+      "ctr": 0,
+      "position": 0
+    },
+    {
+      "keys": [
+        "2026-11-08"
+      ],
+      "clicks": 0,
+      "impressions": 0,
+      "ctr": 0,
+      "position": 0
+    },
+    {
+      "keys": [
+        "2026-11-09"
+      ],
+      "clicks": 0,
+      "impressions": 0,
+      "ctr": 0,
+      "position": 0
+    },
+    {
+      "keys": [
+        "2026-11-10"
+      ],
+      "clicks": 1,
+      "impressions": 1,
+      "ctr": 1,
+      "position": 1
+    },
+    {
+      "keys": [
+        "2026-11-11"
+      ],
+      "clicks": 0,
+      "impressions": 0,
+      "ctr": 0,
+      "position": 0
+    },
+    {
+      "keys": [
+        "2026-11-12"
+      ],
+      "clicks": 31,
+      "impressions": 47,
+      "ctr": 0.6595744680851063,
+      "position": 1.2340425531914894
+    },
+    {
+      "keys": [
+        "2026-11-13"
+      ],
+      "clicks": 13,
+      "impressions": 16,
+      "ctr": 0.8125,
+      "position": 1.375
+    },
+    {
+      "keys": [
+        "2026-11-14"
+      ],
+      "clicks": 9,
+      "impressions": 14,
+      "ctr": 0.6428571428571429,
+      "position": 1.4285714285714286
+    }
+  ],
+  "gsc_devices_peak_oct12_oct27": [
+    {
+      "keys": [
+        "MOBILE"
+      ],
+      "clicks": 983,
+      "impressions": 11385,
+      "ctr": 0.08634167764602547,
+      "position": 7.041985068072025
+    },
+    {
+      "keys": [
+        "DESKTOP"
+      ],
+      "clicks": 205,
+      "impressions": 4551,
+      "ctr": 0.04504504504504504,
+      "position": 12.803999121072291
+    },
+    {
+      "keys": [
+        "TABLET"
+      ],
+      "clicks": 13,
+      "impressions": 127,
+      "ctr": 0.10236220472440945,
+      "position": 9.73228346456693
+    }
+  ],
+  "gsc_devices_post_oct28_nov15": [
+    {
+      "keys": [
+        "MOBILE"
+      ],
+      "clicks": 48,
+      "impressions": 74,
+      "ctr": 0.6486486486486487,
+      "position": 2.891891891891892
+    },
+    {
+      "keys": [
+        "DESKTOP"
+      ],
+      "clicks": 6,
+      "impressions": 40,
+      "ctr": 0.15,
+      "position": 4.4
+    }
+  ],
+  "gsc_peak_totals": {
+    "urls": 104,
+    "clicks": 1203,
+    "impressions": 16146
+  },
+  "gsc_top_peak_pages": [
+    {
+      "keys": [
+        "https://rutatramite.com/elecciones/tarjeta-censal-cuando-llega"
+      ],
+      "clicks": 300,
+      "impressions": 1220,
+      "ctr": 0.2459016393442623,
+      "position": 3.6172131147540982
+    },
+    {
+      "keys": [
+        "https://rutatramite.com/elecciones/que-pasa-si-no-voto"
+      ],
+      "clicks": 218,
+      "impressions": 2229,
+      "ctr": 0.09780170480035891,
+      "position": 4.79766711529834
+    },
+    {
+      "keys": [
+        "https://rutatramite.com/elecciones/programas-electorales-29n"
+      ],
+      "clicks": 127,
+      "impressions": 1052,
+      "ctr": 0.12072243346007605,
+      "position": 5.559885931558935
+    },
+    {
+      "keys": [
+        "https://rutatramite.com/elecciones/cuando-habra-gobierno-29n"
+      ],
+      "clicks": 62,
+      "impressions": 257,
+      "ctr": 0.24124513618677043,
+      "position": 3.762645914396887
+    },
+    {
+      "keys": [
+        "https://rutatramite.com/elecciones/quiere-vox-quitar-las-pensiones"
+      ],
+      "clicks": 53,
+      "impressions": 1153,
+      "ctr": 0.04596704249783174,
+      "position": 6.72419774501301
+    },
+    {
+      "keys": [
+        "https://rutatramite.com/elecciones/mesa-electoral-vivo-fuera"
+      ],
+      "clicks": 43,
+      "impressions": 113,
+      "ctr": 0.3805309734513274,
+      "position": 4.176991150442477
+    },
+    {
+      "keys": [
+        "https://rutatramite.com/elecciones/voluntario-mesa-electoral"
+      ],
+      "clicks": 31,
+      "impressions": 211,
+      "ctr": 0.14691943127962084,
+      "position": 4.895734597156398
+    },
+    {
+      "keys": [
+        "https://rutatramite.com/elecciones/mapa-voto-util-29n"
+      ],
+      "clicks": 27,
+      "impressions": 190,
+      "ctr": 0.14210526315789473,
+      "position": 6.3052631578947365
+    },
+    {
+      "keys": [
+        "https://rutatramite.com/elecciones/papeleta-rota-voto-nulo"
+      ],
+      "clicks": 27,
+      "impressions": 90,
+      "ctr": 0.3,
+      "position": 5.133333333333334
+    },
+    {
+      "keys": [
+        "https://rutatramite.com/elecciones/quiere-el-pp-quitar-las-pensiones"
+      ],
+      "clicks": 26,
+      "impressions": 437,
+      "ctr": 0.059496567505720827,
+      "position": 5.906178489702517
+    },
+    {
+      "keys": [
+        "https://rutatramite.com/elecciones/notificacion-mesa-electoral-que-hacer"
+      ],
+      "clicks": 22,
+      "impressions": 229,
+      "ctr": 0.09606986899563319,
+      "position": 5.109170305676856
+    },
+    {
+      "keys": [
+        "https://rutatramite.com/elecciones/voto-nulo-ejemplos"
+      ],
+      "clicks": 22,
+      "impressions": 163,
+      "ctr": 0.13496932515337423,
+      "position": 3.9877300613496933
+    },
+    {
+      "keys": [
+        "https://rutatramite.com/elecciones/a-quien-beneficia-el-voto-en-blanco"
+      ],
+      "clicks": 21,
+      "impressions": 382,
+      "ctr": 0.0549738219895288,
+      "position": 7.523560209424084
+    },
+    {
+      "keys": [
+        "https://rutatramite.com/elecciones/sorteo-mesa-electoral-29n"
+      ],
+      "clicks": 21,
+      "impressions": 797,
+      "ctr": 0.026348808030112924,
+      "position": 7.429109159347553
+    },
+    {
+      "keys": [
+        "https://rutatramite.com/elecciones/candidaturas-29n-boe"
+      ],
+      "clicks": 19,
+      "impressions": 411,
+      "ctr": 0.046228710462287104,
+      "position": 5.995133819951338
+    },
+    {
+      "keys": [
+        "https://rutatramite.com/elecciones/objeto-en-el-sobre-de-votacion"
+      ],
+      "clicks": 14,
+      "impressions": 80,
+      "ctr": 0.175,
+      "position": 2.3375
+    },
+    {
+      "keys": [
+        "https://rutatramite.com/elecciones/quiere-algun-partido-quitar-las-pensiones"
+      ],
+      "clicks": 12,
+      "impressions": 116,
+      "ctr": 0.10344827586206896,
+      "position": 4.431034482758621
+    },
+    {
+      "keys": [
+        "https://rutatramite.com/elecciones/escribir-en-la-papeleta"
+      ],
+      "clicks": 9,
+      "impressions": 67,
+      "ctr": 0.13432835820895522,
+      "position": 2.656716417910448
+    },
+    {
+      "keys": [
+        "https://rutatramite.com/elecciones/mesa-electoral-cuidado-familiar-dependiente"
+      ],
+      "clicks": 9,
+      "impressions": 53,
+      "ctr": 0.16981132075471697,
+      "position": 3.207547169811321
+    },
+    {
+      "keys": [
+        "https://rutatramite.com/elecciones/resultados-y-escrutinio"
+      ],
+      "clicks": 9,
+      "impressions": 58,
+      "ctr": 0.15517241379310345,
+      "position": 3.9482758620689653
+    },
+    {
+      "keys": [
+        "https://rutatramite.com/elecciones/promesas/partido-democracia-21"
+      ],
+      "clicks": 8,
+      "impressions": 412,
+      "ctr": 0.019417475728155338,
+      "position": 8.742718446601941
+    },
+    {
+      "keys": [
+        "https://rutatramite.com/elecciones/promesas/que-propone-cada-partido-sanidad"
+      ],
+      "clicks": 8,
+      "impressions": 323,
+      "ctr": 0.02476780185758514,
+      "position": 4.198142414860682
+    },
+    {
+      "keys": [
+        "https://rutatramite.com/elecciones/cis-preelectoral-29n"
+      ],
+      "clicks": 7,
+      "impressions": 65,
+      "ctr": 0.1076923076923077,
+      "position": 4.123076923076923
+    },
+    {
+      "keys": [
+        "https://rutatramite.com/elecciones/como-se-hace-una-encuesta-electoral"
+      ],
+      "clicks": 7,
+      "impressions": 165,
+      "ctr": 0.04242424242424243,
+      "position": 5.903030303030303
+    },
+    {
+      "keys": [
+        "https://rutatramite.com/elecciones/salario-minimo-1800-euros"
+      ],
+      "clicks": 7,
+      "impressions": 261,
+      "ctr": 0.02681992337164751,
+      "position": 5.367816091954023
+    }
+  ],
+  "gsc_post_pages": [
+    {
+      "keys": [
+        "https://rutatramite.com/"
+      ],
+      "clicks": 53,
+      "impressions": 80,
+      "ctr": 0.6625,
+      "position": 1.3
+    },
+    {
+      "keys": [
+        "https://rutatramite.com/pasaporte"
+      ],
+      "clicks": 1,
+      "impressions": 30,
+      "ctr": 0.03333333333333333,
+      "position": 2.0666666666666664
+    },
+    {
+      "keys": [
+        "https://rutatramite.com/becas"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 80
+    },
+    {
+      "keys": [
+        "https://rutatramite.com/dni"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 8
+    },
+    {
+      "keys": [
+        "https://rutatramite.com/elecciones"
+      ],
+      "clicks": 0,
+      "impressions": 16,
+      "ctr": 0,
+      "position": 7.125
+    },
+    {
+      "keys": [
+        "https://rutatramite.com/elecciones/ficha-tecnica-encuesta"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 10
+    },
+    {
+      "keys": [
+        "https://rutatramite.com/elecciones/mapa-voto-util-29n"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 2
+    },
+    {
+      "keys": [
+        "https://rutatramite.com/elecciones/mesa-electoral-examen-estudiante"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 6
+    },
+    {
+      "keys": [
+        "https://rutatramite.com/elecciones/mesa-electoral-hijos-pequenos"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 8
+    },
+    {
+      "keys": [
+        "https://rutatramite.com/elecciones/programas-electorales-29n"
+      ],
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 4.5
+    },
+    {
+      "keys": [
+        "https://rutatramite.com/elecciones/promesas/que-propone-cada-partido-instituciones-y-gasto-publico"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1
+    },
+    {
+      "keys": [
+        "https://rutatramite.com/elecciones/que-pasa-si-no-voto"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 3
+    },
+    {
+      "keys": [
+        "https://rutatramite.com/elecciones/tarjeta-censal-cuando-llega"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 8
+    },
+    {
+      "keys": [
+        "https://rutatramite.com/empadronarse/comunidad-de-madrid"
+      ],
+      "clicks": 0,
+      "impressions": 32,
+      "ctr": 0,
+      "position": 3.125
+    },
+    {
+      "keys": [
+        "https://rutatramite.com/trabajo/fondo-garantia-pago-alimentos-300-euros"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 8
+    },
+    {
+      "keys": [
+        "https://rutatramite.com/trabajo/pension-viudedad-pareja-de-hecho-con-hijos"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 5
+    },
+    {
+      "keys": [
+        "https://rutatramite.com/trabajo/revalorizacion-pensiones-2026"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 3
+    },
+    {
+      "keys": [
+        "https://rutatramite.com/trabajo/vida-laboral"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 3
+    }
+  ],
+  "gsc_post_queries_top25": [
+    {
+      "keys": [
+        "rutatramite"
+      ],
+      "clicks": 15,
+      "impressions": 19,
+      "ctr": 0.7894736842105263,
+      "position": 1.368421052631579
+    },
+    {
+      "keys": [
+        "colegio notarial de cataluña"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 37
+    },
+    {
+      "keys": [
+        "resultados becas mec"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 80
+    },
+    {
+      "keys": [
+        "vida laboral sms"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 2
+    },
+    {
+      "keys": [
+        "vida laboral sms móvil"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 4
+    }
+  ],
+  "gsc_inspections": {
+    "https://rutatramite.com/elecciones/tarjeta-censal-cuando-llega": {
+      "verdict": "NEUTRAL",
+      "coverageState": "Rastreada: actualmente sin indexar",
+      "robotsTxtState": "ALLOWED",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-11-10T19:04:03Z",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://rutatramite.com/elecciones/tarjeta-censal-cuando-llega",
+      "userCanonical": "https://rutatramite.com/elecciones/tarjeta-censal-cuando-llega",
+      "crawledAs": "MOBILE"
+    },
+    "https://rutatramite.com/elecciones/que-pasa-si-no-voto": {
+      "verdict": "NEUTRAL",
+      "coverageState": "Rastreada: actualmente sin indexar",
+      "robotsTxtState": "ALLOWED",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-11-10T18:58:01Z",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://rutatramite.com/elecciones/que-pasa-si-no-voto",
+      "userCanonical": "https://rutatramite.com/elecciones/que-pasa-si-no-voto",
+      "crawledAs": "MOBILE"
+    },
+    "https://rutatramite.com/elecciones/programas-electorales-29n": {
+      "verdict": "NEUTRAL",
+      "coverageState": "Rastreada: actualmente sin indexar",
+      "robotsTxtState": "ALLOWED",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-11-10T18:58:01Z",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://rutatramite.com/elecciones/programas-electorales-29n",
+      "userCanonical": "https://rutatramite.com/elecciones/programas-electorales-29n",
+      "crawledAs": "MOBILE"
+    },
+    "https://rutatramite.com/elecciones/cuando-habra-gobierno-29n": {
+      "verdict": "NEUTRAL",
+      "coverageState": "Rastreada: actualmente sin indexar",
+      "robotsTxtState": "ALLOWED",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-11-14T19:52:30Z",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://rutatramite.com/elecciones/cuando-habra-gobierno-29n",
+      "userCanonical": "https://rutatramite.com/elecciones/cuando-habra-gobierno-29n",
+      "crawledAs": "MOBILE"
+    },
+    "https://rutatramite.com/elecciones/quiere-vox-quitar-las-pensiones": {
+      "verdict": "NEUTRAL",
+      "coverageState": "Rastreada: actualmente sin indexar",
+      "robotsTxtState": "ALLOWED",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-11-03T10:07:22Z",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://rutatramite.com/elecciones/quiere-vox-quitar-las-pensiones",
+      "userCanonical": "https://rutatramite.com/elecciones/quiere-vox-quitar-las-pensiones",
+      "referringUrls": [
+        "https://rutatramite.com/sitemaps/elecciones.xml"
+      ],
+      "crawledAs": "MOBILE"
+    },
+    "https://rutatramite.com/elecciones/mesa-electoral-vivo-fuera": {
+      "verdict": "NEUTRAL",
+      "coverageState": "Rastreada: actualmente sin indexar",
+      "robotsTxtState": "ALLOWED",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-10-25T04:21:50Z",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://rutatramite.com/elecciones/mesa-electoral-vivo-fuera",
+      "userCanonical": "https://rutatramite.com/elecciones/mesa-electoral-vivo-fuera",
+      "referringUrls": [
+        "https://rutatramite.com/sitemaps/elecciones.xml"
+      ],
+      "crawledAs": "MOBILE"
+    },
+    "https://rutatramite.com/elecciones/voluntario-mesa-electoral": {
+      "verdict": "NEUTRAL",
+      "coverageState": "Rastreada: actualmente sin indexar",
+      "robotsTxtState": "ALLOWED",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-10-25T07:20:37Z",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://rutatramite.com/elecciones/voluntario-mesa-electoral",
+      "userCanonical": "https://rutatramite.com/elecciones/voluntario-mesa-electoral",
+      "referringUrls": [
+        "https://rutatramite.com/"
+      ],
+      "crawledAs": "MOBILE"
+    },
+    "https://rutatramite.com/elecciones/mapa-voto-util-29n": {
+      "verdict": "NEUTRAL",
+      "coverageState": "Rastreada: actualmente sin indexar",
+      "robotsTxtState": "ALLOWED",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-10-25T20:58:41Z",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://rutatramite.com/elecciones/mapa-voto-util-29n",
+      "userCanonical": "https://rutatramite.com/elecciones/mapa-voto-util-29n",
+      "crawledAs": "MOBILE"
+    },
+    "https://rutatramite.com/elecciones/papeleta-rota-voto-nulo": {
+      "verdict": "NEUTRAL",
+      "coverageState": "Rastreada: actualmente sin indexar",
+      "robotsTxtState": "ALLOWED",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-10-19T21:18:54Z",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://rutatramite.com/elecciones/papeleta-rota-voto-nulo",
+      "userCanonical": "https://rutatramite.com/elecciones/papeleta-rota-voto-nulo",
+      "crawledAs": "MOBILE"
+    },
+    "https://rutatramite.com/elecciones/quiere-el-pp-quitar-las-pensiones": {
+      "verdict": "NEUTRAL",
+      "coverageState": "Rastreada: actualmente sin indexar",
+      "robotsTxtState": "ALLOWED",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-10-25T15:58:19Z",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://rutatramite.com/elecciones/quiere-el-pp-quitar-las-pensiones",
+      "userCanonical": "https://rutatramite.com/elecciones/quiere-el-pp-quitar-las-pensiones",
+      "crawledAs": "MOBILE"
+    },
+    "https://rutatramite.com/elecciones/notificacion-mesa-electoral-que-hacer": {
+      "verdict": "NEUTRAL",
+      "coverageState": "Rastreada: actualmente sin indexar",
+      "robotsTxtState": "ALLOWED",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-10-25T04:50:34Z",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://rutatramite.com/elecciones/notificacion-mesa-electoral-que-hacer",
+      "userCanonical": "https://rutatramite.com/elecciones/notificacion-mesa-electoral-que-hacer",
+      "referringUrls": [
+        "https://rutatramite.com/sitemaps/elecciones.xml"
+      ],
+      "crawledAs": "MOBILE"
+    },
+    "https://rutatramite.com/elecciones/voto-nulo-ejemplos": {
+      "verdict": "NEUTRAL",
+      "coverageState": "Rastreada: actualmente sin indexar",
+      "robotsTxtState": "ALLOWED",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-10-19T21:59:51Z",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://rutatramite.com/elecciones/voto-nulo-ejemplos",
+      "userCanonical": "https://rutatramite.com/elecciones/voto-nulo-ejemplos",
+      "crawledAs": "MOBILE"
+    },
+    "https://rutatramite.com/elecciones/a-quien-beneficia-el-voto-en-blanco": {
+      "verdict": "NEUTRAL",
+      "coverageState": "Rastreada: actualmente sin indexar",
+      "robotsTxtState": "ALLOWED",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-10-20T21:19:58Z",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://rutatramite.com/elecciones/a-quien-beneficia-el-voto-en-blanco",
+      "userCanonical": "https://rutatramite.com/elecciones/a-quien-beneficia-el-voto-en-blanco",
+      "crawledAs": "MOBILE"
+    },
+    "https://rutatramite.com/elecciones/sorteo-mesa-electoral-29n": {
+      "verdict": "NEUTRAL",
+      "coverageState": "Rastreada: actualmente sin indexar",
+      "robotsTxtState": "ALLOWED",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-10-19T20:55:32Z",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://rutatramite.com/elecciones/sorteo-mesa-electoral-29n",
+      "userCanonical": "https://rutatramite.com/elecciones/sorteo-mesa-electoral-29n",
+      "crawledAs": "MOBILE"
+    },
+    "https://rutatramite.com/elecciones/candidaturas-29n-boe": {
+      "verdict": "NEUTRAL",
+      "coverageState": "Rastreada: actualmente sin indexar",
+      "robotsTxtState": "ALLOWED",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-10-19T21:52:41Z",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://rutatramite.com/elecciones/candidaturas-29n-boe",
+      "userCanonical": "https://rutatramite.com/elecciones/candidaturas-29n-boe",
+      "crawledAs": "MOBILE"
+    },
+    "https://rutatramite.com/elecciones/objeto-en-el-sobre-de-votacion": {
+      "verdict": "NEUTRAL",
+      "coverageState": "Rastreada: actualmente sin indexar",
+      "robotsTxtState": "ALLOWED",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-10-19T23:48:55Z",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://rutatramite.com/elecciones/objeto-en-el-sobre-de-votacion",
+      "userCanonical": "https://rutatramite.com/elecciones/objeto-en-el-sobre-de-votacion",
+      "crawledAs": "MOBILE"
+    },
+    "https://rutatramite.com/elecciones/quiere-algun-partido-quitar-las-pensiones": {
+      "verdict": "NEUTRAL",
+      "coverageState": "Rastreada: actualmente sin indexar",
+      "robotsTxtState": "ALLOWED",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-10-25T05:23:48Z",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://rutatramite.com/elecciones/quiere-algun-partido-quitar-las-pensiones",
+      "userCanonical": "https://rutatramite.com/elecciones/quiere-algun-partido-quitar-las-pensiones",
+      "referringUrls": [
+        "https://rutatramite.com/sitemaps/elecciones.xml"
+      ],
+      "crawledAs": "MOBILE"
+    },
+    "https://rutatramite.com/elecciones/escribir-en-la-papeleta": {
+      "verdict": "NEUTRAL",
+      "coverageState": "Rastreada: actualmente sin indexar",
+      "robotsTxtState": "ALLOWED",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-10-19T22:14:07Z",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://rutatramite.com/elecciones/escribir-en-la-papeleta",
+      "userCanonical": "https://rutatramite.com/elecciones/escribir-en-la-papeleta",
+      "crawledAs": "MOBILE"
+    },
+    "https://rutatramite.com/elecciones/mesa-electoral-cuidado-familiar-dependiente": {
+      "verdict": "NEUTRAL",
+      "coverageState": "Rastreada: actualmente sin indexar",
+      "robotsTxtState": "ALLOWED",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-10-25T04:50:35Z",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://rutatramite.com/elecciones/mesa-electoral-cuidado-familiar-dependiente",
+      "userCanonical": "https://rutatramite.com/elecciones/mesa-electoral-cuidado-familiar-dependiente",
+      "referringUrls": [
+        "https://rutatramite.com/sitemaps/elecciones.xml"
+      ],
+      "crawledAs": "MOBILE"
+    },
+    "https://rutatramite.com/elecciones/resultados-y-escrutinio": {
+      "verdict": "NEUTRAL",
+      "coverageState": "Rastreada: actualmente sin indexar",
+      "robotsTxtState": "ALLOWED",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-10-25T22:13:41Z",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://rutatramite.com/elecciones/resultados-y-escrutinio",
+      "userCanonical": "https://rutatramite.com/elecciones/resultados-y-escrutinio",
+      "crawledAs": "MOBILE"
+    },
+    "https://rutatramite.com/": {
+      "verdict": "PASS",
+      "coverageState": "Enviada e indexada",
+      "robotsTxtState": "ALLOWED",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-11-14T15:05:07Z",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://rutatramite.com/",
+      "userCanonical": "https://rutatramite.com/",
+      "referringUrls": [
+        "http://rutatramite.com/"
+      ],
+      "crawledAs": "MOBILE"
+    },
+    "https://rutatramite.com/elecciones": {
+      "verdict": "NEUTRAL",
+      "coverageState": "Rastreada: actualmente sin indexar",
+      "robotsTxtState": "ALLOWED",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-11-10T18:56:01Z",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://rutatramite.com/elecciones",
+      "userCanonical": "https://rutatramite.com/elecciones",
+      "crawledAs": "MOBILE"
+    },
+    "https://rutatramite.com/empadronarse": {
+      "verdict": "NEUTRAL",
+      "coverageState": "Rastreada: actualmente sin indexar",
+      "robotsTxtState": "ALLOWED",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-10-20T04:49:50Z",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://rutatramite.com/empadronarse",
+      "userCanonical": "https://rutatramite.com/empadronarse",
+      "crawledAs": "MOBILE"
+    },
+    "https://rutatramite.com/dni": {
+      "verdict": "NEUTRAL",
+      "coverageState": "Rastreada: actualmente sin indexar",
+      "robotsTxtState": "ALLOWED",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-10-27T20:56:04Z",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://rutatramite.com/dni",
+      "userCanonical": "https://rutatramite.com/dni",
+      "referringUrls": [
+        "https://rutatramite.com/empadronarse/comunidad-valenciana/alicante/denia",
+        "http://rutatramite.com/"
+      ],
+      "crawledAs": "MOBILE"
+    },
+    "https://rutatramite.com/becas": {
+      "verdict": "NEUTRAL",
+      "coverageState": "Rastreada: actualmente sin indexar",
+      "robotsTxtState": "ALLOWED",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-10-20T06:04:50Z",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://rutatramite.com/becas",
+      "userCanonical": "https://rutatramite.com/becas",
+      "referringUrls": [
+        "https://rutatramite.com/",
+        "https://rutatramite.com/empadronarse/andalucia/almeria/vicar"
+      ],
+      "crawledAs": "MOBILE"
+    },
+    "https://rutatramite.com/extranjeria": {
+      "verdict": "NEUTRAL",
+      "coverageState": "Rastreada: actualmente sin indexar",
+      "robotsTxtState": "ALLOWED",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-11-03T20:19:57Z",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://rutatramite.com/extranjeria",
+      "userCanonical": "https://rutatramite.com/extranjeria",
+      "referringUrls": [
+        "https://rutatramite.com/empadronarse/andalucia/granada/salobrena"
+      ],
+      "crawledAs": "MOBILE"
+    },
+    "https://rutatramite.com/alquiler": {
+      "verdict": "NEUTRAL",
+      "coverageState": "Rastreada: actualmente sin indexar",
+      "robotsTxtState": "ALLOWED",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-10-20T04:49:51Z",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://rutatramite.com/alquiler",
+      "userCanonical": "https://rutatramite.com/alquiler",
+      "crawledAs": "MOBILE"
+    },
+    "https://rutatramite.com/pasaporte": {
+      "verdict": "PASS",
+      "coverageState": "Enviada e indexada",
+      "robotsTxtState": "ALLOWED",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-09-12T07:56:21Z",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://rutatramite.com/pasaporte",
+      "userCanonical": "https://rutatramite.com/pasaporte",
+      "crawledAs": "MOBILE"
+    }
+  },
+  "vps_snapshots": {
+    "2026-10-10": {
+      "generated_at": "2026-10-10T18:21:35.318197+00:00",
+      "urls": 267,
+      "status_200": 267,
+      "in_llms_txt": 108,
+      "faq_schema": 29,
+      "internal_targets_not_in_sitemap": 789,
+      "ttfb_median_ms": 23
+    },
+    "2026-10-11": {
+      "generated_at": "2026-10-11T05:45:37.274126+00:00",
+      "urls": 282,
+      "status_200": 282,
+      "in_llms_txt": 47,
+      "faq_schema": 37,
+      "internal_targets_not_in_sitemap": 789,
+      "ttfb_median_ms": 25.0
+    },
+    "2026-10-12": {
+      "generated_at": "2026-10-12T05:45:14.796955+00:00",
+      "urls": 282,
+      "status_200": 282,
+      "in_llms_txt": 117,
+      "faq_schema": 37,
+      "internal_targets_not_in_sitemap": 789,
+      "ttfb_median_ms": 23.0
+    },
+    "2026-10-13": {
+      "generated_at": "2026-10-13T05:45:32.777047+00:00",
+      "urls": 321,
+      "status_200": 321,
+      "in_llms_txt": 132,
+      "faq_schema": 76,
+      "internal_targets_not_in_sitemap": 790,
+      "ttfb_median_ms": 47
+    },
+    "2026-10-14": {
+      "generated_at": "2026-10-14T05:45:33.103629+00:00",
+      "urls": 341,
+      "status_200": 341,
+      "in_llms_txt": 135,
+      "faq_schema": 134,
+      "internal_targets_not_in_sitemap": 828,
+      "ttfb_median_ms": 45
+    },
+    "2026-10-15": {
+      "generated_at": "2026-10-15T05:45:32.756029+00:00",
+      "urls": 341,
+      "status_200": 341,
+      "in_llms_txt": 135,
+      "faq_schema": 134,
+      "internal_targets_not_in_sitemap": 828,
+      "ttfb_median_ms": 46
+    },
+    "2026-10-16": {
+      "generated_at": "2026-10-16T05:46:19.986303+00:00",
+      "urls": 341,
+      "status_200": 341,
+      "in_llms_txt": 135,
+      "faq_schema": 134,
+      "internal_targets_not_in_sitemap": 830,
+      "ttfb_median_ms": 44
+    },
+    "2026-10-17": {
+      "generated_at": "2026-10-17T05:45:33.471849+00:00",
+      "urls": 341,
+      "status_200": 341,
+      "in_llms_txt": 135,
+      "faq_schema": 134,
+      "internal_targets_not_in_sitemap": 830,
+      "ttfb_median_ms": 52
+    },
+    "2026-10-18": {
+      "generated_at": "2026-10-18T05:46:07.411022+00:00",
+      "urls": 341,
+      "status_200": 341,
+      "in_llms_txt": 341,
+      "faq_schema": 134,
+      "internal_targets_not_in_sitemap": 830,
+      "ttfb_median_ms": 52
+    },
+    "2026-10-19": {
+      "generated_at": "2026-10-19T05:45:35.802783+00:00",
+      "urls": 353,
+      "status_200": 353,
+      "in_llms_txt": 353,
+      "faq_schema": 147,
+      "internal_targets_not_in_sitemap": 830,
+      "ttfb_median_ms": 54
+    },
+    "2026-10-20": {
+      "generated_at": "2026-10-20T05:45:37.103769+00:00",
+      "urls": 388,
+      "status_200": 388,
+      "in_llms_txt": 388,
+      "faq_schema": 182,
+      "internal_targets_not_in_sitemap": 830,
+      "ttfb_median_ms": 54.0
+    },
+    "2026-10-21": {
+      "generated_at": "2026-10-21T05:45:59.743248+00:00",
+      "urls": 393,
+      "status_200": 393,
+      "in_llms_txt": 393,
+      "faq_schema": 187,
+      "internal_targets_not_in_sitemap": 830,
+      "ttfb_median_ms": 54
+    },
+    "2026-10-22": {
+      "generated_at": "2026-10-22T05:45:50.866673+00:00",
+      "urls": 396,
+      "status_200": 396,
+      "in_llms_txt": 396,
+      "faq_schema": 191,
+      "internal_targets_not_in_sitemap": 830,
+      "ttfb_median_ms": 53.0
+    },
+    "2026-10-23": {
+      "generated_at": "2026-10-23T05:45:59.887894+00:00",
+      "urls": 405,
+      "status_200": 405,
+      "in_llms_txt": 405,
+      "faq_schema": 199,
+      "internal_targets_not_in_sitemap": 830,
+      "ttfb_median_ms": 55
+    },
+    "2026-10-24": {
+      "generated_at": "2026-10-24T05:45:41.748814+00:00",
+      "urls": 418,
+      "status_200": 418,
+      "in_llms_txt": 418,
+      "faq_schema": 213,
+      "internal_targets_not_in_sitemap": 832,
+      "ttfb_median_ms": 54.0
+    },
+    "2026-10-25": {
+      "generated_at": "2026-10-25T05:45:33.895525+00:00",
+      "urls": 419,
+      "status_200": 419,
+      "in_llms_txt": 419,
+      "faq_schema": 214,
+      "internal_targets_not_in_sitemap": 832,
+      "ttfb_median_ms": 49
+    },
+    "2026-10-26": {
+      "generated_at": "2026-10-26T05:45:35.357598+00:00",
+      "urls": 427,
+      "status_200": 427,
+      "in_llms_txt": 427,
+      "faq_schema": 222,
+      "internal_targets_not_in_sitemap": 832,
+      "ttfb_median_ms": 49
+    },
+    "2026-10-27": {
+      "generated_at": "2026-10-27T05:45:35.005218+00:00",
+      "urls": 436,
+      "status_200": 436,
+      "in_llms_txt": 436,
+      "faq_schema": 231,
+      "internal_targets_not_in_sitemap": 832,
+      "ttfb_median_ms": 48.0
+    },
+    "2026-10-28": {
+      "generated_at": "2026-10-28T05:45:31.961794+00:00",
+      "urls": 453,
+      "status_200": 453,
+      "in_llms_txt": 453,
+      "faq_schema": 248,
+      "internal_targets_not_in_sitemap": 832,
+      "ttfb_median_ms": 47
+    },
+    "2026-10-29": {
+      "generated_at": "2026-10-29T05:45:25.187933+00:00",
+      "urls": 284,
+      "status_200": 284,
+      "in_llms_txt": 49,
+      "faq_schema": 37,
+      "internal_targets_not_in_sitemap": 790,
+      "ttfb_median_ms": 47.0
+    },
+    "2026-10-30": {
+      "generated_at": "2026-10-30T05:45:27.073098+00:00",
+      "urls": 284,
+      "status_200": 284,
+      "in_llms_txt": 49,
+      "faq_schema": 37,
+      "internal_targets_not_in_sitemap": 790,
+      "ttfb_median_ms": 51.0
+    },
+    "2026-10-31": {
+      "generated_at": "2026-10-31T05:45:26.311166+00:00",
+      "urls": 284,
+      "status_200": 284,
+      "in_llms_txt": 49,
+      "faq_schema": 37,
+      "internal_targets_not_in_sitemap": 790,
+      "ttfb_median_ms": 50.0
+    },
+    "2026-11-01": {
+      "generated_at": "2026-11-01T05:46:24.117902+00:00",
+      "urls": 480,
+      "status_200": 480,
+      "in_llms_txt": 480,
+      "faq_schema": 275,
+      "internal_targets_not_in_sitemap": 832,
+      "ttfb_median_ms": 51.0
+    },
+    "2026-11-02": {
+      "generated_at": "2026-11-02T05:45:51.242895+00:00",
+      "urls": 480,
+      "status_200": 480,
+      "in_llms_txt": 480,
+      "faq_schema": 275,
+      "internal_targets_not_in_sitemap": 832,
+      "ttfb_median_ms": 52.5
+    },
+    "2026-11-03": {
+      "generated_at": "2026-11-03T05:45:46.177480+00:00",
+      "urls": 480,
+      "status_200": 480,
+      "in_llms_txt": 480,
+      "faq_schema": 275,
+      "internal_targets_not_in_sitemap": 832,
+      "ttfb_median_ms": 52.0
+    },
+    "2026-11-04": {
+      "generated_at": "2026-11-04T05:45:43.725254+00:00",
+      "urls": 481,
+      "status_200": 481,
+      "in_llms_txt": 481,
+      "faq_schema": 276,
+      "internal_targets_not_in_sitemap": 832,
+      "ttfb_median_ms": 53
+    },
+    "2026-11-05": {
+      "generated_at": "2026-11-05T05:46:02.147669+00:00",
+      "urls": 481,
+      "status_200": 481,
+      "in_llms_txt": 481,
+      "faq_schema": 276,
+      "internal_targets_not_in_sitemap": 832,
+      "ttfb_median_ms": 53
+    },
+    "2026-11-06": {
+      "generated_at": "2026-11-06T05:45:33.615921+00:00",
+      "urls": 481,
+      "status_200": 481,
+      "in_llms_txt": 481,
+      "faq_schema": 276,
+      "internal_targets_not_in_sitemap": 832,
+      "ttfb_median_ms": 47
+    },
+    "2026-11-07": {
+      "generated_at": "2026-11-07T05:45:58.248745+00:00",
+      "urls": 481,
+      "status_200": 481,
+      "in_llms_txt": 481,
+      "faq_schema": 276,
+      "internal_targets_not_in_sitemap": 832,
+      "ttfb_median_ms": 51
+    },
+    "2026-11-08": {
+      "generated_at": "2026-11-08T05:45:51.505095+00:00",
+      "urls": 481,
+      "status_200": 481,
+      "in_llms_txt": 481,
+      "faq_schema": 276,
+      "internal_targets_not_in_sitemap": 832,
+      "ttfb_median_ms": 51
+    },
+    "2026-11-09": {
+      "generated_at": "2026-11-09T05:46:19.426132+00:00",
+      "urls": 481,
+      "status_200": 481,
+      "in_llms_txt": 481,
+      "faq_schema": 276,
+      "internal_targets_not_in_sitemap": 832,
+      "ttfb_median_ms": 49
+    },
+    "2026-11-10": {
+      "generated_at": "2026-11-10T05:46:06.405013+00:00",
+      "urls": 481,
+      "status_200": 481,
+      "in_llms_txt": 481,
+      "faq_schema": 276,
+      "internal_targets_not_in_sitemap": 832,
+      "ttfb_median_ms": 51
+    },
+    "2026-11-11": {
+      "generated_at": "2026-11-11T05:45:31.660465+00:00",
+      "urls": 110,
+      "status_200": 110,
+      "in_llms_txt": 110,
+      "faq_schema": 75,
+      "internal_targets_not_in_sitemap": 952,
+      "ttfb_median_ms": 55.0
+    },
+    "2026-11-12": {
+      "generated_at": "2026-11-12T05:45:37.647398+00:00",
+      "urls": 110,
+      "status_200": 110,
+      "in_llms_txt": 110,
+      "faq_schema": 75,
+      "internal_targets_not_in_sitemap": 952,
+      "ttfb_median_ms": 57.0
+    },
+    "2026-11-13": {
+      "generated_at": "2026-11-13T05:45:18.368107+00:00",
+      "urls": 110,
+      "status_200": 110,
+      "in_llms_txt": 110,
+      "faq_schema": 75,
+      "internal_targets_not_in_sitemap": 952,
+      "ttfb_median_ms": 50.0
+    },
+    "2026-11-14": {
+      "generated_at": "2026-11-14T05:45:26.912804+00:00",
+      "urls": 110,
+      "status_200": 110,
+      "in_llms_txt": 110,
+      "faq_schema": 75,
+      "internal_targets_not_in_sitemap": 952,
+      "ttfb_median_ms": 48.0
+    },
+    "2026-11-15": {
+      "generated_at": "2026-11-15T05:45:22.983912+00:00",
+      "urls": 110,
+      "status_200": 110,
+      "in_llms_txt": 110,
+      "faq_schema": 75,
+      "internal_targets_not_in_sitemap": 952,
+      "ttfb_median_ms": 55.5
+    }
+  },
+  "vps_extra": {
+    "ssh_error": {
+      "returncode": 1,
+      "stderr": "  File \"<stdin>\", line 12\n    out['timers'] = sh('systemctl list-timers --all --no-pager | grep -E 'rutatramite|slot2' || true')\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nSyntaxError: invalid syntax. Perhaps you forgot a comma?\n",
+      "stdout": ""
+    }
+  },
+  "post_deploy": {
+    "linux_build_dir": "/srv/tenants/slot2/builds/20261115T100348Z",
+    "build_id": "XIb-wB7joICOj7-c_qRWp",
+    "active_release": "/srv/tenants/slot2/releases/20261115T101241Z",
+    "previous_release": "/srv/tenants/slot2/releases/20261115T072345Z",
+    "sitemap_urls": 184,
+    "sitemap_fuertes_urls": 49,
+    "indexnow_status": {
+      "api.indexnow.org": 200,
+      "www.bing.com": 200,
+      "yandex.com": 200,
+      "search.seznam.cz": 200,
+      "searchadvisor.naver.com": 200
+    },
+    "gsc_submit_api_status": "204 OK (sitemap.xml=184 downloaded 2026-11-15T10:30:01.348Z, sitemap-fuertes.xml=49 downloaded 2026-11-15T10:29:59.611Z, warnings=0, errors=0)",
+    "gsc_ui_browser_status": "NEED_USER_LOGIN in Antigravity browser pane (https://search.google.com/search-console/about; accounts.google.com requires manual user sign-in)"
+  },
+  "vps_per_day_bots": {
+    "2026-10-10": {
+      "Otros bots": 123,
+      "Self-audit": 2500,
+      "Humano (probable)": 357,
+      "Bingbot": 20,
+      "Sin UA": 90,
+      "OAI-SearchBot": 5,
+      "ChatGPT-User": 2,
+      "Googlebot": 7,
+      "YandexBot": 5,
+      "Applebot": 1
+    },
+    "2026-10-11": {
+      "Otros bots": 147,
+      "Humano (probable)": 432,
+      "Sin UA": 122,
+      "Googlebot": 20,
+      "OAI-SearchBot": 20,
+      "GPTBot": 1,
+      "ChatGPT-User": 17,
+      "Bingbot": 24,
+      "PerplexityBot": 37,
+      "Self-audit": 1255,
+      "DuckDuckBot": 2,
+      "Applebot": 5
+    },
+    "2026-10-12": {
+      "OAI-SearchBot": 40,
+      "Otros bots": 1099,
+      "Sin UA": 67,
+      "Humano (probable)": 16389,
+      "GPTBot": 1,
+      "Bingbot": 28,
+      "Meta-ExternalAgent": 15,
+      "Applebot": 3,
+      "Googlebot": 16,
+      "ChatGPT-User": 19,
+      "Self-audit": 1255,
+      "PerplexityBot": 35,
+      "DuckDuckBot": 2
+    },
+    "2026-10-13": {
+      "OAI-SearchBot": 74,
+      "Otros bots": 716,
+      "Humano (probable)": 788,
+      "PerplexityBot": 84,
+      "Bingbot": 21,
+      "Sin UA": 4,
+      "GPTBot": 3,
+      "Googlebot": 1451,
+      "ChatGPT-User": 22,
+      "Self-audit": 729,
+      "ClaudeBot": 1,
+      "Google-Extended": 1,
+      "CCBot": 1,
+      "Google-InspectionTool": 17,
+      "DuckDuckBot": 1,
+      "Meta-ExternalAgent": 1
+    },
+    "2026-10-14": {
+      "Humano (probable)": 401,
+      "OAI-SearchBot": 50,
+      "Otros bots": 258,
+      "PerplexityBot": 89,
+      "Googlebot": 356,
+      "GPTBot": 1,
+      "Bingbot": 24,
+      "Applebot": 8,
+      "Meta-ExternalAgent": 35,
+      "Self-audit": 749,
+      "Sin UA": 3,
+      "ChatGPT-User": 75,
+      "Google-InspectionTool": 2,
+      "DuckDuckBot": 1
+    },
+    "2026-10-15": {
+      "OAI-SearchBot": 57,
+      "Otros bots": 258,
+      "Humano (probable)": 193,
+      "Bingbot": 31,
+      "Googlebot": 374,
+      "Sin UA": 3,
+      "GPTBot": 1,
+      "ChatGPT-User": 73,
+      "Meta-ExternalAgent": 3,
+      "Applebot": 5,
+      "Self-audit": 749,
+      "YandexBot": 67,
+      "PerplexityBot": 30,
+      "DuckDuckBot": 1
+    },
+    "2026-10-16": {
+      "ChatGPT-User": 43,
+      "OAI-SearchBot": 55,
+      "Otros bots": 233,
+      "Googlebot": 47,
+      "Humano (probable)": 306,
+      "Bingbot": 27,
+      "GPTBot": 1,
+      "DuckDuckBot": 4,
+      "Self-audit": 749,
+      "PerplexityBot": 35,
+      "YandexBot": 5,
+      "Sin UA": 2,
+      "Meta-ExternalAgent": 1,
+      "Applebot": 2
+    },
+    "2026-10-17": {
+      "OAI-SearchBot": 105,
+      "Humano (probable)": 1288,
+      "Otros bots": 205,
+      "Bingbot": 24,
+      "GPTBot": 2,
+      "ChatGPT-User": 114,
+      "Googlebot": 358,
+      "Applebot": 6,
+      "Self-audit": 749,
+      "YandexBot": 1,
+      "Meta-ExternalAgent": 7,
+      "PerplexityBot": 13,
+      "DuckDuckBot": 1,
+      "Amazonbot": 2
+    },
+    "2026-10-18": {
+      "OAI-SearchBot": 66,
+      "Otros bots": 2007,
+      "ChatGPT-User": 156,
+      "Humano (probable)": 1193,
+      "GPTBot": 1,
+      "Bingbot": 20,
+      "Googlebot": 714,
+      "Applebot": 3,
+      "Amazonbot": 3,
+      "Self-audit": 749,
+      "PerplexityBot": 39,
+      "Sin UA": 2,
+      "DuckDuckBot": 1
+    },
+    "2026-10-19": {
+      "Googlebot": 758,
+      "Otros bots": 69,
+      "Humano (probable)": 141,
+      "ChatGPT-User": 44,
+      "OAI-SearchBot": 4,
+      "ClaudeBot": 24,
+      "PerplexityBot": 31,
+      "Bingbot": 10,
+      "Applebot": 4,
+      "Amazonbot": 6
+    },
+    "2026-10-20": {
+      "Humano (probable)": 821,
+      "Applebot": 6,
+      "PerplexityBot": 16,
+      "Bingbot": 38,
+      "Otros bots": 265,
+      "Amazonbot": 60,
+      "OAI-SearchBot": 22,
+      "GPTBot": 1,
+      "ClaudeBot": 123,
+      "Googlebot": 1825,
+      "ChatGPT-User": 108,
+      "Meta-ExternalAgent": 4,
+      "DuckDuckBot": 2,
+      "Self-audit": 796,
+      "Sin UA": 1
+    },
+    "2026-10-21": {
+      "Humano (probable)": 979,
+      "Googlebot": 818,
+      "Bingbot": 30,
+      "ChatGPT-User": 162,
+      "Otros bots": 197,
+      "ClaudeBot": 27,
+      "Amazonbot": 14,
+      "OAI-SearchBot": 68,
+      "GPTBot": 1,
+      "Meta-ExternalAgent": 3,
+      "PerplexityBot": 81,
+      "DuckDuckBot": 9,
+      "Self-audit": 801,
+      "Sin UA": 3,
+      "YandexBot": 14,
+      "Applebot": 14
+    },
+    "2026-10-22": {
+      "Humano (probable)": 922,
+      "ChatGPT-User": 219,
+      "PerplexityBot": 84,
+      "Otros bots": 559,
+      "Applebot": 14,
+      "OAI-SearchBot": 129,
+      "Bingbot": 19,
+      "Googlebot": 3095,
+      "GPTBot": 1,
+      "ClaudeBot": 26,
+      "Self-audit": 804,
+      "Meta-ExternalAgent": 194,
+      "YandexBot": 1,
+      "DuckDuckBot": 8,
+      "Sin UA": 3,
+      "Amazonbot": 1
+    },
+    "2026-10-23": {
+      "Humano (probable)": 1130,
+      "ChatGPT-User": 249,
+      "OAI-SearchBot": 192,
+      "ClaudeBot": 46,
+      "Meta-ExternalAgent": 24,
+      "Otros bots": 1049,
+      "Bingbot": 15,
+      "GPTBot": 1,
+      "Googlebot": 4133,
+      "Amazonbot": 4,
+      "Self-audit": 813,
+      "PerplexityBot": 98,
+      "Bytespider": 4,
+      "Sin UA": 1,
+      "DuckDuckBot": 4
+    },
+    "2026-10-24": {
+      "Humano (probable)": 1756,
+      "OAI-SearchBot": 119,
+      "Otros bots": 531,
+      "ChatGPT-User": 148,
+      "Googlebot": 4635,
+      "Meta-ExternalAgent": 3,
+      "Bingbot": 29,
+      "GPTBot": 1,
+      "ClaudeBot": 26,
+      "PerplexityBot": 64,
+      "Bytespider": 10,
+      "Amazonbot": 35,
+      "Self-audit": 825,
+      "DuckDuckBot": 10,
+      "YandexBot": 1,
+      "Sin UA": 2,
+      "Applebot": 28
+    },
+    "2026-10-25": {
+      "Humano (probable)": 1937,
+      "Otros bots": 722,
+      "ChatGPT-User": 183,
+      "Bingbot": 40,
+      "OAI-SearchBot": 53,
+      "Applebot": 62,
+      "ClaudeBot": 32,
+      "GPTBot": 1,
+      "Googlebot": 2201,
+      "Amazonbot": 76,
+      "PerplexityBot": 71,
+      "Self-audit": 826,
+      "Sin UA": 3,
+      "DuckDuckBot": 3,
+      "Claude-User": 2,
+      "Meta-ExternalAgent": 5
+    },
+    "2026-10-26": {
+      "Humano (probable)": 880,
+      "Otros bots": 391,
+      "ChatGPT-User": 67,
+      "Amazonbot": 67,
+      "PerplexityBot": 44,
+      "Sin UA": 2,
+      "Bingbot": 16,
+      "Googlebot": 1742,
+      "YandexBot": 1,
+      "OAI-SearchBot": 159,
+      "DuckDuckBot": 1,
+      "Applebot": 1,
+      "Meta-ExternalAgent": 2,
+      "Bytespider": 2
+    },
+    "2026-10-27": {
+      "OAI-SearchBot": 259,
+      "Amazonbot": 397,
+      "Humano (probable)": 3448,
+      "Otros bots": 544,
+      "Googlebot": 2842,
+      "ChatGPT-User": 101,
+      "Bingbot": 41,
+      "PerplexityBot": 63,
+      "GPTBot": 1,
+      "Applebot": 26,
+      "Self-audit": 844,
+      "Sin UA": 1,
+      "DuckDuckBot": 8,
+      "Meta-ExternalAgent": 4,
+      "Bytespider": 38
+    },
+    "2026-10-28": {
+      "Humano (probable)": 1879,
+      "OAI-SearchBot": 137,
+      "Amazonbot": 176,
+      "Meta-ExternalAgent": 8,
+      "Otros bots": 313,
+      "Bingbot": 43,
+      "Applebot": 27,
+      "Bytespider": 67,
+      "ChatGPT-User": 118,
+      "GPTBot": 1,
+      "Googlebot": 46,
+      "PerplexityBot": 44,
+      "Self-audit": 861,
+      "Sin UA": 2,
+      "Claude-User": 2
+    },
+    "2026-10-29": {
+      "Amazonbot": 203,
+      "Otros bots": 345,
+      "Bingbot": 74,
+      "Humano (probable)": 1401,
+      "ChatGPT-User": 121,
+      "Googlebot": 46,
+      "OAI-SearchBot": 154,
+      "Bytespider": 86,
+      "GPTBot": 1,
+      "Self-audit": 692,
+      "PerplexityBot": 30,
+      "DuckDuckBot": 4,
+      "Meta-ExternalAgent": 4,
+      "Sin UA": 1,
+      "Applebot": 3
+    },
+    "2026-10-30": {
+      "Bytespider": 29,
+      "Amazonbot": 23,
+      "OAI-SearchBot": 251,
+      "Otros bots": 492,
+      "Humano (probable)": 319,
+      "ChatGPT-User": 101,
+      "Googlebot": 27,
+      "Bingbot": 52,
+      "Applebot": 16,
+      "GPTBot": 1,
+      "PerplexityBot": 33,
+      "Self-audit": 692,
+      "Meta-ExternalAgent": 6,
+      "DuckDuckBot": 2
+    },
+    "2026-10-31": {
+      "Applebot": 18,
+      "OAI-SearchBot": 205,
+      "Otros bots": 696,
+      "Humano (probable)": 2935,
+      "PerplexityBot": 92,
+      "Bingbot": 71,
+      "Amazonbot": 41,
+      "ChatGPT-User": 77,
+      "Meta-ExternalAgent": 9,
+      "GPTBot": 1,
+      "Googlebot": 158,
+      "Self-audit": 692,
+      "YandexBot": 66,
+      "Sin UA": 2,
+      "Bytespider": 1078,
+      "DuckDuckBot": 5
+    },
+    "2026-11-01": {
+      "OAI-SearchBot": 151,
+      "Otros bots": 1848,
+      "Amazonbot": 86,
+      "Humano (probable)": 767,
+      "Bingbot": 92,
+      "Bytespider": 754,
+      "GPTBot": 1,
+      "ChatGPT-User": 64,
+      "Applebot": 2,
+      "Meta-ExternalAgent": 3,
+      "PerplexityBot": 82,
+      "Self-audit": 888,
+      "Googlebot": 508,
+      "Google-InspectionTool": 10,
+      "DuckDuckBot": 6,
+      "YandexBot": 2,
+      "Sin UA": 1
+    },
+    "2026-11-02": {
+      "Otros bots": 1956,
+      "Amazonbot": 171,
+      "Humano (probable)": 2393,
+      "GPTBot": 94,
+      "ChatGPT-User": 117,
+      "Bytespider": 456,
+      "Bingbot": 118,
+      "OAI-SearchBot": 171,
+      "Googlebot": 481,
+      "Meta-ExternalAgent": 3,
+      "Sin UA": 16,
+      "Self-audit": 888,
+      "PerplexityBot": 70,
+      "YandexBot": 9,
+      "Applebot": 5,
+      "DuckDuckBot": 1,
+      "CCBot": 6,
+      "ClaudeBot": 64
+    },
+    "2026-11-03": {
+      "Humano (probable)": 2555,
+      "OAI-SearchBot": 103,
+      "Otros bots": 1437,
+      "ChatGPT-User": 124,
+      "Bingbot": 55,
+      "Amazonbot": 144,
+      "DuckDuckBot": 4,
+      "PerplexityBot": 60,
+      "Googlebot": 37,
+      "ClaudeBot": 15,
+      "YandexBot": 4,
+      "Sin UA": 2,
+      "Bytespider": 20,
+      "Applebot": 2,
+      "Meta-ExternalAgent": 3,
+      "GPTBot": 1,
+      "Claude-User": 1,
+      "Google-InspectionTool": 3
+    },
+    "2026-11-04": {
+      "Otros bots": 2396,
+      "Amazonbot": 242,
+      "Humano (probable)": 1711,
+      "PerplexityBot": 54,
+      "OAI-SearchBot": 141,
+      "Bytespider": 13,
+      "Googlebot": 21,
+      "ChatGPT-User": 103,
+      "Meta-ExternalAgent": 9,
+      "Bingbot": 59,
+      "GPTBot": 2,
+      "Self-audit": 889,
+      "Sin UA": 2,
+      "DuckDuckBot": 2
+    },
+    "2026-11-05": {
+      "Otros bots": 1366,
+      "Humano (probable)": 4096,
+      "OAI-SearchBot": 144,
+      "PerplexityBot": 44,
+      "ChatGPT-User": 106,
+      "Amazonbot": 318,
+      "Bingbot": 69,
+      "Sin UA": 2,
+      "Meta-ExternalAgent": 8,
+      "Bytespider": 9,
+      "GPTBot": 2,
+      "Self-audit": 889,
+      "Googlebot": 22,
+      "DuckDuckBot": 1
+    },
+    "2026-11-06": {
+      "Humano (probable)": 520,
+      "Otros bots": 993,
+      "OAI-SearchBot": 143,
+      "Amazonbot": 146,
+      "Bingbot": 51,
+      "Googlebot": 21,
+      "PerplexityBot": 54,
+      "Bytespider": 15,
+      "GPTBot": 2,
+      "ChatGPT-User": 66,
+      "Self-audit": 889,
+      "Applebot": 4,
+      "DuckDuckBot": 2,
+      "Meta-ExternalAgent": 4,
+      "Sin UA": 1
+    },
+    "2026-11-07": {
+      "Humano (probable)": 660,
+      "Otros bots": 1135,
+      "Amazonbot": 74,
+      "OAI-SearchBot": 179,
+      "Bytespider": 8,
+      "Bingbot": 66,
+      "ChatGPT-User": 49,
+      "PerplexityBot": 39,
+      "Meta-ExternalAgent": 5,
+      "GPTBot": 2,
+      "Googlebot": 30,
+      "Sin UA": 1,
+      "Self-audit": 889,
+      "DuckDuckBot": 2,
+      "Applebot": 2
+    },
+    "2026-11-08": {
+      "OAI-SearchBot": 214,
+      "Humano (probable)": 2015,
+      "Otros bots": 1602,
+      "Amazonbot": 92,
+      "ChatGPT-User": 91,
+      "Bingbot": 59,
+      "Googlebot": 118,
+      "PerplexityBot": 31,
+      "GPTBot": 2,
+      "Bytespider": 11,
+      "Self-audit": 889,
+      "Applebot": 8,
+      "YandexBot": 13,
+      "Meta-ExternalAgent": 6,
+      "Sin UA": 1,
+      "DuckDuckBot": 3
+    },
+    "2026-11-09": {
+      "Humano (probable)": 1433,
+      "OAI-SearchBot": 220,
+      "Otros bots": 920,
+      "Bytespider": 13,
+      "Bingbot": 47,
+      "Amazonbot": 143,
+      "ChatGPT-User": 120,
+      "PerplexityBot": 54,
+      "Meta-ExternalAgent": 12,
+      "Applebot": 10,
+      "Googlebot": 30,
+      "GPTBot": 2,
+      "Self-audit": 889,
+      "DuckDuckBot": 5,
+      "Sin UA": 2
+    },
+    "2026-11-10": {
+      "Otros bots": 1014,
+      "Bingbot": 57,
+      "OAI-SearchBot": 216,
+      "Humano (probable)": 2124,
+      "ChatGPT-User": 148,
+      "Amazonbot": 154,
+      "PerplexityBot": 45,
+      "Meta-ExternalAgent": 10,
+      "Bytespider": 16,
+      "Sin UA": 2,
+      "GPTBot": 2,
+      "Googlebot": 27,
+      "Self-audit": 889,
+      "YandexBot": 39,
+      "Applebot": 17,
+      "Google-InspectionTool": 5
+    },
+    "2026-11-11": {
+      "OAI-SearchBot": 249,
+      "Otros bots": 445,
+      "Humano (probable)": 1591,
+      "Amazonbot": 157,
+      "ChatGPT-User": 47,
+      "Bingbot": 70,
+      "Applebot": 11,
+      "PerplexityBot": 59,
+      "Googlebot": 34,
+      "GPTBot": 2,
+      "Bytespider": 8,
+      "Meta-ExternalAgent": 12,
+      "Self-audit": 519,
+      "DuckDuckBot": 2,
+      "Sin UA": 2,
+      "YandexBot": 3
+    },
+    "2026-11-12": {
+      "Otros bots": 1283,
+      "Humano (probable)": 2107,
+      "Bingbot": 89,
+      "OAI-SearchBot": 139,
+      "ChatGPT-User": 62,
+      "Amazonbot": 131,
+      "PerplexityBot": 59,
+      "Applebot": 25,
+      "Sin UA": 1,
+      "Meta-ExternalAgent": 46,
+      "Bytespider": 21,
+      "Googlebot": 35,
+      "DuckDuckBot": 21,
+      "GPTBot": 25,
+      "CCBot": 18,
+      "Perplexity-User": 21,
+      "Claude-SearchBot": 31,
+      "Claude-User": 27,
+      "ClaudeBot": 16,
+      "YandexBot": 2
+    },
+    "2026-11-13": {
+      "Humano (probable)": 1603,
+      "Otros bots": 1127,
+      "Amazonbot": 64,
+      "OAI-SearchBot": 341,
+      "ChatGPT-User": 42,
+      "PerplexityBot": 40,
+      "Meta-ExternalAgent": 6,
+      "Bingbot": 75,
+      "GPTBot": 2,
+      "Googlebot": 22,
+      "Self-audit": 519,
+      "DuckDuckBot": 6,
+      "YandexBot": 4,
+      "Bytespider": 12,
+      "Claude-User": 2
+    },
+    "2026-11-14": {
+      "OAI-SearchBot": 278,
+      "PerplexityBot": 35,
+      "Otros bots": 1981,
+      "Humano (probable)": 1875,
+      "Bingbot": 90,
+      "Googlebot": 31,
+      "GPTBot": 32,
+      "Amazonbot": 56,
+      "Bytespider": 8,
+      "Meta-ExternalAgent": 4,
+      "ChatGPT-User": 28,
+      "Applebot": 5,
+      "DuckDuckBot": 6,
+      "Self-audit": 519,
+      "YandexBot": 12,
+      "Google-InspectionTool": 4
+    },
+    "2026-11-15": {
+      "Humano (probable)": 328,
+      "Otros bots": 151,
+      "OAI-SearchBot": 57,
+      "PerplexityBot": 9,
+      "Applebot": 3,
+      "Bingbot": 16,
+      "ChatGPT-User": 3,
+      "Bytespider": 1,
+      "Amazonbot": 12,
+      "Meta-ExternalAgent": 1,
+      "DuckDuckBot": 1,
+      "GPTBot": 1,
+      "Self-audit": 519
+    }
+  }
+}

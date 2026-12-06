@@ -25,6 +25,7 @@ const cols = [
       { href: "/ayudas", label: "Ayudas y plazos" },
       { href: "/ayudas-por-gobierno", label: "Ayudas según cada gobierno" },
       { href: "/trabajo", label: "Trabajo, paro e IMV" },
+      { href: "/mayores/descuentos", label: "Descuentos jubilados y mayores" },
     ],
   },
   {

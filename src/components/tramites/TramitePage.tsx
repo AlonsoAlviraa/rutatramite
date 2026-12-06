@@ -3,6 +3,7 @@ import { GuideView } from "@/components/tramites/GuideView";
 import { pageMetadata } from "@/lib/seo/meta";
 import { LAST_VERIFIED } from "@/lib/tramites/facts";
 import { getGuideByPath } from "@/lib/tramites/catalog";
+import { isKeep, isMerged } from "@/lib/seo/consolidacion";
 import type { Metadata } from "next";
 
 export function tramiteMetadata(path: string): Metadata {
@@ -14,6 +15,7 @@ export function tramiteMetadata(path: string): Metadata {
     path: g.path,
     type: "article",
     modified: g.reviewedAt ?? LAST_VERIFIED,
+    index: isKeep(g.path) && !isMerged(g.path),
     keywords: [],
   });
 }

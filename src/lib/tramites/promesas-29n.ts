@@ -19023,24 +19023,26 @@ export const ELECCIONES_EXPLICADORES_GUIDES: Guide[] = [
 "sections": [
 {
 "id": "calculo",
-"title": "Cuánto ahorrarías",
+"title": "Cuánto ahorrarías según el precio de la vivienda",
 "paragraphs": [
+"La rebaja planteada pasa el tipo general aplicable a vivienda nueva del 10 % actual al 4 %. Con la fórmula precio × (10 % − 4 %), la diferencia equivale exactamente al 6 % de la base imponible antes de impuestos y gastos notariales:",
 "150.000 € → 9.000 €. 200.000 € → 12.000 €. 250.000 € → 15.000 €. 300.000 € → 18.000 €.",
-"Fórmula: precio × (10 % − 4 %). Solo vivienda nueva comprada al promotor; la de segunda mano paga ITP, que fija cada comunidad."
+"Solo afectaría a primera entrega de vivienda nueva comprada directamente al promotor en territorio donde rige el IVA; la vivienda de segunda mano tributa por el Impuesto sobre Transmisiones Patrimoniales (ITP), cuya tarifa y bonificaciones fija cada comunidad autónoma."
 ]
 },
 {
 "id": "hoy",
-"title": "Qué hay hoy",
+"title": "Qué impuesto pagas hoy y excepciones territoriales",
 "paragraphs": [
-"Hoy la vivienda nueva paga un 10 % de IVA (Ley 37/1992). El Real Decreto-ley 29/2026 ya aplica un 4 % a la vivienda protegida de forma permanente."
+"Hoy la compra de vivienda nueva en península y Baleares paga un 10 % de IVA conforme a la Ley 37/1992, salvo determinados supuestos de vivienda de protección oficial de régimen especial o promoción pública que ya tributan al tipo superreducido del 4 %.",
+"En Canarias no se aplica el IVA estatal sino el IGIC, y en Ceuta y Melilla rige el IPSI, por lo que una modificación de la Ley del IVA no rebajaría automáticamente el impuesto indirecto en esos tres territorios sin una reforma específica de sus tributos propios."
 ]
 },
 {
 "id": "quien",
-"title": "Quién lo propone",
+"title": "Estado de la propuesta y qué falta para aplicarse",
 "paragraphs": [
-"El PP lo incluyó en una moción aprobada por el Congreso el 18 de febrero de 2026 y en su plan de vivienda. Consulta qué proponen los demás partidos en la comparativa de vivienda."
+"Se trata de una proposición no de ley y moción defendida por el PP en el Congreso el 18 de febrero de 2026 dentro de sus propuestas de acceso a la primera vivienda. Al no tratarse de una ley en vigor todavía, las escrituras firmadas actualmente siguen liquidándose conforme a los tipos vigentes de la Ley 37/1992 o las bonificaciones autonómicas de ITP."
 ]
 }
 ]

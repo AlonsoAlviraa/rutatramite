@@ -1,5 +1,18 @@
 # RutaTrámite: estado vigente
 
+## Actualización `2026-11-23` — Cirugía SEO Opción A publicada en producción
+
+Ante la supresión algorítmica de indexación observada en Search Console (`13` páginas indexadas frente a `457` sin indexar al `2026-11-16`, `0` acciones manuales, y desindexación inmediata de `/pasaporte` al re-rastreo del `2026-11-21`), se ha ejecutado y publicado de extremo a extremo la **Opción A**:
+
+- **Build y release activos en `visionsetil-ovh`:** build Linux `U8xGyXw96jHxA-pXle_F6`, release `/srv/tenants/slot2/releases/20261123T175635Z` (previo conservado: `20261117T174013Z`; SHA256 `2659389103e4b71070ce25d2ad92f0c29f1a1e95f455e7548bab040d858d234a`; `https://visionsetil.com/` HTTP `200`). [Recibo de despliegue](deployed-U8xGyXw96jHxA-pXle_F6.json) · [Informe completo Opción A](CIRUGIA-OPCION-A-20261123.md) · [Auditoría pública](audit-production-after.json).
+- **Superficie indexable consolidada (`459 → 135`):** `sitemap.xml` (`135` URLs evergreen + `11` cívicas/redirect-target), `sitemap-fuertes.xml` (`45` pilares), `llms.txt` (`132` líneas con solo las `135` indexables) y todas las `324` rutas `keep_out` sirviendo `<meta name="robots" content="noindex, follow"/>` real (`indexable_pages == sitemap_urls == 135`, `1.277` HTML, `0` incidencias en Vitest `421` passed, `audit_build`, fragmentos, accesibilidad estática y `audit_discoverability` profundidad máxima `2`).
+- **AdSense y transparencia editorial:** pausado temporalmente AdSense auto-ads en `layout.tsx` (eliminado el aviso `data-nscript` comprobado en la prueba publicada de Search Console Web UI para `/pasaporte`: `Mensajes de la consola de JavaScript: No hay mensajes`) y reforzado `/quienes-somos` (`2026-11-23`) sin inventar autores ni titulaciones.
+- **Recepción por buscadores y límites:** IndexNow (`200`/`202` para `135` URLs) y Google Search Console API (`204`, descarga verificada a `2026-11-23T17:59:05Z` para `135` y `45` URLs con `0` errores). Al pulsar *Solicitar indexación* en Web UI apareció CAPTCHA (`BOT_CHECK_DETECTED`) y se detuvo la automatización conforme a las reglas; la reevaluación algorítmica tras el re-rastreo de `noindex` requiere observación en las próximas semanas (aún no hay recuperación medida de clics ni indexación).
+
+---
+
+## Histórico anterior (`2026-09-15`)
+
 Corrección del aviso de licencia de Google publicada y verificada el 15 de septiembre de 2026, sobre la ampliación de los cuatro puntos del día 14. El objetivo de 1.000 impresiones y 50 clics diarios no está acreditado.
 
 Google ha iniciado la validación de los dos conjuntos de datos y ha aceptado el sitemap actualizado: 258 URLs, cero errores o avisos. La inspección individual de las 258 URLs confirma 13 indexadas, 68 descubiertas sin indexar, seis rastreadas sin indexar y 171 todavía no reconocidas por la inspección. Las validaciones siguen pendientes. [Correos, actuaciones y límites](GOOGLE-AVISOS-20260915.md).

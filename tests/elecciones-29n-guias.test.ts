@@ -3,6 +3,7 @@ import { describe, expect, it } from "vitest";
 import { ELECCIONES_29N_GUIDES } from "@/lib/tramites/elecciones-29n-guias";
 import { ALL_GUIDES, getGuideByPath } from "@/lib/tramites/catalog";
 import { renderGuideHtml } from "@/lib/render/server";
+import { isCovered, isKeep } from "@/lib/seo/consolidacion";
 import { buildIndexableEntries } from "@/lib/seo/sitemapEntries";
 import { renderLlmsTxt } from "@/lib/seo/llms";
 
@@ -36,9 +37,13 @@ describe("guías prácticas del 29-N (2026-10-16)", () => {
     expect(renderGuideHtml("/elecciones/enviar-voto-por-correo")).toContain("25 de noviembre de 2026");
   });
 
-  it("lists every new guide in the sitemap and features election guides in llms.txt", () => {
+  it("lists kept election guides in the sitemap and excludes noindex keep_out guides", () => {
     const urls = buildIndexableEntries().map((e) => e.url);
-    for (const g of ELECCIONES_29N_GUIDES) expect(urls).toContain(`https://rutatramite.com${g.path}`);
+    for (const g of ELECCIONES_29N_GUIDES) {
+      expect(isCovered(g.path), g.path).toBe(true);
+      if (isKeep(g.path)) expect(urls, g.path).toContain(`https://rutatramite.com${g.path}`);
+      else expect(urls, g.path).not.toContain(`https://rutatramite.com${g.path}`);
+    }
     const llms = renderLlmsTxt();
     expect(llms).toContain("https://rutatramite.com/elecciones/voto-residentes-extranjero-cera");
     expect(llms.split("\n").length).toBeLessThanOrEqual(200);

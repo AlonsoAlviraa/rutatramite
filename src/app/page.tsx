@@ -4,7 +4,6 @@ import type { Metadata } from "next";
 import { Wizard } from "@/components/empadronamiento/Wizard";
 import { Disclaimer } from "@/components/empadronamiento/Disclaimer";
 import { PackCard } from "@/components/ui/PackCard";
-import { PARTY_PAGES } from "@/components/tramites/PackIndex";
 import { PageShell } from "@/components/ui/PageShell";
 import { DirectorySearch } from "@/components/ui/DirectorySearch";
 import { GeoLead } from "@/components/ui/GeoLead";
@@ -26,7 +25,7 @@ export const metadata: Metadata = pageMetadata({
 const PACKS = [
   { href: "/dni", title: "DNI y pasaporte", blurb: "Renovar el DNI cuesta 12 € y el pasaporte 30 €. Cita gratuita, documentos y urgencias." },
   { href: "/empadronarse", title: "Padrón", blurb: "Alta, volante, certificado y cambio de domicilio. El trámite es del ayuntamiento." },
-  { href: "/trabajo", title: "Trabajo y pensiones", blurb: "Vida laboral, SEPE, ingreso mínimo vital, revalorización de pensiones y huelga del 11-N." },
+  { href: "/trabajo", title: "Trabajo y pensiones", blurb: "Vida laboral, SEPE, ingreso mínimo vital, jubilación y revalorización de pensiones." },
   { href: "/alquiler", title: "Alquiler y vivienda", blurb: "Bono Alquiler Joven, ayudas por comunidad y Plan de Vivienda 2026-2030." },
   { href: "/extranjeria", title: "Extranjería", blurb: "Citas, TIE, NIE, arraigo y expedientes: el trámite y su canal oficial." },
   { href: "/becas", title: "Becas", blurb: "Becas MEC 2026-27: plazos, estado de la solicitud y cuándo se cobra." },
@@ -35,6 +34,7 @@ const PACKS = [
 ] as const;
 
 const MORE_TOPICS = [
+  { href: "/pasaporte", label: "Pasaporte" },
   { href: "/colegio", label: "Colegio" },
   { href: "/comedor", label: "Comedor" },
   { href: "/transporte", label: "Transporte" },
@@ -42,46 +42,41 @@ const MORE_TOPICS = [
   { href: "/bebe", label: "Bebé" },
   { href: "/modelos", label: "Modelos y cartas" },
   { href: "/descargas", label: "Formularios (EX-10…)" },
+  { href: "/mayores/descuentos", label: "Descuentos mayores (+60/+65)" },
 ] as const;
 
-const ELECCIONES_29N = [
-  { href: "/elecciones/como-votar-el-dia-29", title: "Cómo votar el 29-N", blurb: "Qué llevar, horario y pasos en el colegio electoral." },
-  { href: "/elecciones/tarjeta-censal-cuando-llega", title: "Tarjeta censal", blurb: "Cuándo llega y qué hacer si no te llega." },
-  { href: "/elecciones/programas-electorales-29n", title: "Programas electorales", blurb: "Cuándo se publican y dónde leerlos." },
-  { href: "/elecciones/mapa-voto-util-29n", title: "Mapa del voto útil", blurb: "Último escaño y peso del voto en cada provincia." },
-  { href: "/elecciones/agenda-mitines-29n", title: "Agenda de mítines", blurb: "Próximos actos confirmados de cada candidato." },
-  { href: "/elecciones/encuestas-29n", title: "Encuestas", blurb: "Media de encuestas publicadas, con su ficha técnica." },
-  { href: "/elecciones/excusa-mesa-electoral", title: "¿Te ha tocado mesa?", blurb: "Excusas, plazo de 7 días y modelo de escrito." },
-  { href: "/elecciones/suplente-mesa-electoral", title: "Suplente de mesa", blurb: "A qué hora ir, dieta y qué pasa si no vas." },
-  { href: "/elecciones/mesa-electoral-vivo-fuera", title: "Mesa y vives o trabajas fuera", blurb: "Otra ciudad, extranjero, Erasmus o turnos: qué acepta la Junta." },
-  { href: "/elecciones/mesa-electoral-hijos-pequenos", title: "Mesa con hijos o cuidados", blurb: "Menores de 12, lactancia, monoparental y familiares dependientes." },
+const ELECCIONES_CIVIC = [
+  { href: "/elecciones/voto-por-correo", title: "Voto por correo", blurb: "Solicitud, plazos de Correos y documentación necesaria." },
+  { href: "/elecciones/consultar-censo-electoral", title: "Consultar el censo electoral", blurb: "Cómo comprobar tu inscripción, colegio y mesa en el INE." },
+  { href: "/elecciones/tarjeta-censal-cuando-llega", title: "Tarjeta censal", blurb: "Cuándo llega y si hace falta llevarla para votar." },
+  { href: "/elecciones/excusa-mesa-electoral", title: "Excusas de mesa electoral", blurb: "Causas legales, plazo de 7 días y dónde presentarlas." },
+  { href: "/elecciones/miembro-de-mesa", title: "Miembro de mesa electoral", blurb: "Obligaciones, dieta, permiso laboral y suplencia." },
+  { href: "/elecciones/voto-residentes-extranjero-cera", title: "Votar desde el extranjero (CERA)", blurb: "Requisitos consulares, censo CERA y plazos de envío." },
 ] as const;
 
-// Páginas con más clics en Google (GSC API, 28 días a 2026-10-23), sin repetir las del bloque 29-N.
 const POPULARES = [
-  { href: "/elecciones/cuando-habra-gobierno-29n", label: "¿Cuándo habrá Gobierno tras el 29-N?" },
-  { href: "/elecciones/quiere-algun-partido-quitar-las-pensiones", label: "¿Quiere algún partido quitar las pensiones?" },
-  { href: "/dni", label: "Renovar el DNI: precio y cita" },
-  { href: "/elecciones/resultados-y-escrutinio", label: "Resultados y escrutinio" },
-  { href: "/elecciones/voto-nulo-ejemplos", label: "Voto nulo: ejemplos" },
-  { href: "/elecciones/que-pasa-si-no-voto", label: "¿Qué pasa si no voto?" },
+  { href: "/dni/cita-previa", label: "Pedir cita previa para el DNI y pasaporte" },
+  { href: "/dni/renovar-caducado", label: "Renovar el DNI caducado: requisitos y tasa" },
+  { href: "/dni/no-hay-citas", label: "No hay citas para el DNI: cómo actuar" },
+  { href: "/pasaporte/urgente", label: "Pasaporte urgente: requisitos y supuestos" },
+  { href: "/empadronarse/sin-contrato", label: "Empadronarse sin contrato de alquiler" },
+  { href: "/empadronarse/volante-vs-certificado", label: "Volante o certificado de empadronamiento" },
+  { href: "/empadronarse/volante-online", label: "Sacar el volante de empadronamiento online" },
+  { href: "/mayores/descuentos", label: "Descuentos para jubilados y mayores (buscador por CP)" },
+  { href: "/becas/mec/estado", label: "Consultar el estado de la beca MEC" },
+  { href: "/becas/mec/cuando-se-cobra", label: "Cuándo se cobra la beca MEC" },
+  { href: "/alquiler/bono-alquiler-joven", label: "Bono Alquiler Joven por comunidad" },
+  { href: "/alquiler/ayudas-por-comunidad", label: "Ayudas al alquiler por comunidad autónoma" },
+  { href: "/extranjeria/autorizacion-regreso", label: "Autorización de regreso (EX-13)" },
+  { href: "/extranjeria/cita-huellas-tie", label: "Cita previa de huellas para la TIE" },
+  { href: "/trabajo/vida-laboral", label: "Cómo descargar el informe de vida laboral" },
+  { href: "/trabajo/cita-previa-sepe", label: "Cita previa SEPE: pedir o anular cita" },
+  { href: "/trabajo/como-pedir-la-jubilacion", label: "Cómo pedir la jubilación paso a paso" },
   { href: "/trabajo/revalorizacion-pensiones-2026", label: "Revalorización de pensiones 2026" },
-  { href: "/descargas", label: "Formularios oficiales (EX-10 y más)" },
-  // 2026-10-31: resto del top-30 por clics (GSC, 28 días a 2026-10-27) que aún no se enlazaba desde la portada.
-  // Las páginas sobre un solo partido se enlazan desde la lista simétrica de fichas y desde /elecciones.
-  { href: "/elecciones/sorteo-mesa-electoral-29n", label: "¿Me ha tocado mesa? Sorteo y aviso" },
-  { href: "/elecciones/notificacion-mesa-electoral-que-hacer", label: "Notificación de mesa: qué hacer" },
-  { href: "/elecciones/voluntario-mesa-electoral", label: "¿Se puede pedir ser mesa electoral?" },
-  { href: "/elecciones/mesa-electoral-cuidado-familiar-dependiente", label: "Mesa y cuidas de un familiar dependiente" },
-  { href: "/elecciones/candidaturas-29n-boe", label: "Listas electorales del 29-N en el BOE" },
-  { href: "/elecciones/a-quien-beneficia-el-voto-en-blanco", label: "Voto en blanco, nulo y abstención" },
-  { href: "/elecciones/voto-util-29n", label: "Voto útil: qué es" },
-  { href: "/elecciones/papeleta-rota-voto-nulo", label: "Papeleta rota: ¿voto nulo?" },
-  { href: "/elecciones/escribir-en-la-papeleta", label: "Escribir en la papeleta" },
-  { href: "/elecciones/objeto-en-el-sobre-de-votacion", label: "Un objeto en el sobre de votación" },
-  { href: "/elecciones/cis-preelectoral-29n", label: "CIS preelectoral del 29-N" },
-  { href: "/elecciones/como-se-hace-una-encuesta-electoral", label: "Cómo se hace una encuesta electoral" },
-  { href: "/trabajo/huelga-general-11-noviembre", label: "Huelga general del 11 de noviembre" },
+  { href: "/modelo-baja-voluntaria", label: "Modelo de baja voluntaria laboral" },
+  { href: "/preaviso-fin-alquiler", label: "Modelo de preaviso de fin de alquiler" },
+  { href: "/elecciones/voto-por-correo", label: "Cómo pedir el voto por correo" },
+  { href: "/descargas", label: "Formularios oficiales en PDF (EX-10 y más)" },
 ] as const;
 
 const CASOS = [
@@ -117,45 +112,8 @@ export default function HomePage() {
           entries={guideSearchEntries()}
           hint="Escribe el trámite o tu municipio."
         />
-        <div className="home-shortcuts"><span>Acceso directo</span><a href="/dni/cita-previa">Pedir cita para el DNI</a><a href="/empadronarse">Empadronarse</a><a href="/elecciones/voto-por-correo">Voto por correo</a><a href="/becas">Consultar becas</a><a href="/extranjeria">Extranjería</a></div>
+        <div className="home-shortcuts"><span>Acceso directo</span><a href="/dni/cita-previa">Pedir cita para el DNI</a><a href="/empadronarse">Empadronarse</a><a href="/mayores/descuentos">Descuentos mayores</a><a href="/becas">Consultar becas</a><a href="/extranjeria">Extranjería</a></div>
       </section>
-
-      <section id="elecciones-29n" aria-labelledby="elecciones-29n-title" className="home-panel" data-home-29n="">
-        <div className="home-head">
-          <h2 id="elecciones-29n-title" className="font-display text-2xl text-mossDark">Elecciones del 29 de noviembre</h2>
-          <a className="home-more" href="/elecciones">Todo sobre el 29-N →</a>
-        </div>
-        <p className="home-sub">Voto por correo hasta el 19 de noviembre. Calendario y datos del BOE.</p>
-        <p className="mt-2 text-sm" data-home-29n-clave="">
-          <a className="underline" href="/elecciones/calendario-29-noviembre">Calendario oficial del 29-N</a>
-          {" · "}
-          <a className="underline" href="/elecciones/consultar-censo-electoral">Consultar el censo electoral y tu mesa</a>
-          {" · "}
-          <a className="underline" href="/elecciones/promesas">Qué propone cada partido</a>
-          {" · "}
-          <a className="underline" href="/elecciones/programas-electorales-29n">Programas publicados</a>
-        </p>
-        <div className="home-grid">
-          {ELECCIONES_29N.map((c) => (
-            <a key={c.href} href={c.href} className="home-card">
-              <span className="home-card-title">{c.title}</span>
-              <span className="home-card-text">{c.blurb}</span>
-            </a>
-          ))}
-        </div>
-        <p className="mt-4 text-sm" data-home-promesas="">
-          <strong>Qué propone cada partido:</strong> medidas y declaraciones fechadas, con su fuente y en el mismo formato para todos.{" "}
-          <a className="underline" href="/elecciones/promesas">Promesas del 29-N</a>
-          {" · "}
-          <a className="underline" href="/elecciones/promesas/que-propone-cada-partido-vivienda">Vivienda: qué propone cada partido</a>
-          {" · "}
-          <a className="underline" href="/elecciones/promesas/que-propone-cada-partido-sanidad">Sanidad: qué propone cada partido</a>
-          {". Ficha de cada partido: "}
-          {PARTY_PAGES.map((p, i) => (<span key={p.href}>{i ? " · " : ""}<a className="underline" href={p.href}>{p.label}</a></span>))}
-        </p>
-      </section>
-
-      <HoySeHabla className="home-section home-hoy" />
 
       <section id="tramites" aria-labelledby="tramites-title" className="home-section" data-pack-grid="">
         <h2 id="tramites-title" className="font-display text-2xl text-mossDark">Trámites por tema</h2>
@@ -170,11 +128,29 @@ export default function HomePage() {
         </nav>
       </section>
 
+      <HoySeHabla className="home-section home-hoy" />
+
       <section id="populares" aria-labelledby="populares-title" className="home-section" data-home-popular="">
         <h2 id="populares-title" className="font-display text-2xl text-mossDark">Las guías más consultadas</h2>
         <ul className="home-list home-list--cols">
           {POPULARES.map((l) => (<li key={l.href}><a href={l.href}>{l.label}</a></li>))}
         </ul>
+      </section>
+
+      <section id="elecciones-tramites" aria-labelledby="elecciones-tramites-title" className="home-panel mt-10">
+        <div className="home-head">
+          <h2 id="elecciones-tramites-title" className="font-display text-2xl text-mossDark">Trámites electorales</h2>
+          <a className="home-more" href="/elecciones">Guía electoral completa →</a>
+        </div>
+        <p className="home-sub">Censo electoral, tarjeta censal, voto por correo y mesas electorales según el BOE, el INE y Correos.</p>
+        <div className="home-grid">
+          {ELECCIONES_CIVIC.map((c) => (
+            <a key={c.href} href={c.href} className="home-card">
+              <span className="home-card-title">{c.title}</span>
+              <span className="home-card-text">{c.blurb}</span>
+            </a>
+          ))}
+        </div>
       </section>
 
       <section id="novedades" className="home-section" data-home-latest="">

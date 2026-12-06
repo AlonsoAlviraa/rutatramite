@@ -1,7 +1,7 @@
-// Bloque estático «Hoy se habla de» (temas del día). Server component: sin JS ni carga diferida, sin CLS.
+// Bloque estático destacado de utilidades y guías prácticas. Server component: sin JS ni carga diferida, sin CLS.
 const HOY_SE_HABLA = [
+  { href: "/mayores/descuentos", label: "Descuentos para jubilados y mayores 2026 (buscador por CP)" },
   { href: "/trabajo/salario-minimo-irpf-2026", label: "¿Paga IRPF el salario mínimo en 2026?" },
-  { href: "/elecciones/feijoo-cadena-ser-29n", label: "Feijóo en la Cadena SER: lo que dijo, por temas" },
 ] as const;
 
 export function HoySeHabla({ className = "mt-6" }: { className?: string }) {

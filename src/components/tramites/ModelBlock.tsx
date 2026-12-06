@@ -1,6 +1,6 @@
 "use client";
 
-import { useId, useState } from "react";
+import { useEffect, useId, useState } from "react";
 import type { GuideModelBlock } from "@/lib/tramites/types";
 import { sendMetric } from "@/lib/metrics/events";
 
@@ -8,7 +8,14 @@ export function ModelBlock({ model }: { model: GuideModelBlock }) {
   const captionId = useId();
   const [status, setStatus] = useState<"idle" | "copying" | "copied" | "error">("idle");
 
+  useEffect(() => {
+    if (status !== "copied") return;
+    const timer = setTimeout(() => setStatus("idle"), 2000);
+    return () => clearTimeout(timer);
+  }, [status]);
+
   async function copyModel() {
+    if (status === "copying") return;
     setStatus("copying");
     try {
       await navigator.clipboard.writeText(model.body);
@@ -26,11 +33,10 @@ export function ModelBlock({ model }: { model: GuideModelBlock }) {
         <button
           type="button"
           onClick={copyModel}
-          disabled={status === "copying"}
           aria-label={`Copiar modelo: ${model.title}`}
-          className="min-h-11 rounded border border-moss px-3 py-2 text-sm font-semibold text-mossDark hover:bg-mist disabled:opacity-60"
+          className="min-h-11 rounded border border-moss px-3 py-2 text-sm font-semibold text-mossDark hover:bg-mist"
         >
-          {status === "copying" ? "Copiando…" : "Copiar texto"}
+          {status === "copying" ? "Copiando…" : status === "copied" ? "Texto copiado" : "Copiar texto"}
         </button>
       </figcaption>
       <p role="status" aria-atomic="true" className="mt-2 min-h-6 text-sm text-ink/80">

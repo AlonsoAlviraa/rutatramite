@@ -528,10 +528,24 @@ CORE = [
     "/modelo-030-cambio-domicilio",
     "/descargas",
     "/recursos",
+    "/mayores/descuentos",
+    "/mayores/descuentos/cambios",
+    "/mayores/descuentos/tarjeta-dorada-renfe",
+    "/mayores/descuentos/bono-social-electrico-pensionistas",
+    "/mayores/descuentos/abono-mas-65-madrid",
+    "/mayores/descuentos/viajes-imserso-precios-requisitos",
+    "/mayores/descuentos/cine-senior-cultura-mayores",
 ]
 
 
 FRESH_LASTMOD = {
+    "/mayores/descuentos": "2026-11-15T19:00:00+01:00",
+    "/mayores/descuentos/cambios": "2026-11-15T19:00:00+01:00",
+    "/mayores/descuentos/tarjeta-dorada-renfe": "2026-11-15T19:00:00+01:00",
+    "/mayores/descuentos/bono-social-electrico-pensionistas": "2026-11-15T19:00:00+01:00",
+    "/mayores/descuentos/abono-mas-65-madrid": "2026-11-15T19:00:00+01:00",
+    "/mayores/descuentos/viajes-imserso-precios-requisitos": "2026-11-15T19:00:00+01:00",
+    "/mayores/descuentos/cine-senior-cultura-mayores": "2026-11-15T19:00:00+01:00",
     # 2026-11-10: tabla «Por comunidad» añadida al hub (datos de las 19 páginas de comunidad).
     "/elecciones/promesas": "2026-11-10T19:00:00+01:00",
     "/transporte/corte-ave-madrid-andalucia-reembolso": "2026-10-31T19:00:00+01:00",

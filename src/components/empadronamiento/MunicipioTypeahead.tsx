@@ -80,6 +80,10 @@ export function MunicipioTypeahead({ index, value, onChange }: Props) {
           }
         }}
         autoComplete="off"
+        autoCorrect="off"
+        autoCapitalize="none"
+        spellCheck={false}
+        enterKeyHint="search"
         placeholder="Madrid, Getafe, L'Hospitalet…"
       />
       {hits.length > 0 ? (

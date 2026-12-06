@@ -54,6 +54,7 @@ import { mejorarCtr20261026 } from "@/lib/tramites/mejoras-ctr-20261026";
 import { TERRITORIO_29N_GUIDES, ampliarTerritorio } from "@/lib/tramites/territorio-29n-20261025";
 import { SENADO_ISLAS_29N_GUIDES } from "@/lib/tramites/senado-islas-29n-20261103";
 import { TRANSPORTE_29N_GUIDES, enlazarTransporte } from "@/lib/tramites/transporte-votar-29n-20261025";
+import { MAYORES_DESCUENTOS_GUIDES, enlazarMayores } from "@/lib/mayores/guias";
 import { reforzarIndexacion20261114 } from "@/lib/tramites/refuerzo-indexacion-20261114";
 
 export const ALL_GUIDES: Guide[] = [
@@ -110,7 +111,8 @@ export const ALL_GUIDES: Guide[] = [
   ...COBROS_AVISOS_GUIDES,
   ...MODELO_GUIDES,
   ...CORTE_AVE_1031_GUIDES,
-].map(ampliarCartas).map(mejorar20261024).map(enlazarAutonomosVerifactu).map(ampliarTerritorio).map(enlazarTransporte).map(mejorarCtr20261026).map(enlazarSituacionesEspeciales).map(enlazarDonativosNomina).map(enlazarPendientes1027).map(enlazarEmpadronamiento1027).map(enlazarTarjetaMadrid1027).map(enlazarFormCiudades1027).map(enlazarFormCiudades2_1027).map(enlazarMesasCiudades1031).map(enlazarMesasCiudades1031b).map(mejorarCorteAve1031).map(reforzarIndexacion20261114);
+  ...MAYORES_DESCUENTOS_GUIDES,
+].map(ampliarCartas).map(mejorar20261024).map(enlazarAutonomosVerifactu).map(ampliarTerritorio).map(enlazarTransporte).map(mejorarCtr20261026).map(enlazarSituacionesEspeciales).map(enlazarDonativosNomina).map(enlazarPendientes1027).map(enlazarEmpadronamiento1027).map(enlazarTarjetaMadrid1027).map(enlazarFormCiudades1027).map(enlazarFormCiudades2_1027).map(enlazarMesasCiudades1031).map(enlazarMesasCiudades1031b).map(mejorarCorteAve1031).map(reforzarIndexacion20261114).map(enlazarMayores);
 
 export const TRAVEL_PATHS = VIAJE_GUIDES.map((g) => g.path);
 

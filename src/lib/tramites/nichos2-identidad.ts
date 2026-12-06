@@ -429,31 +429,32 @@ export const IDENTIDAD_NICHOS2_GUIDES: Guide[] = [
     "sections": [
       {
         "id": "plazos",
-        "title": "Qué fecha debes comprobar",
+        "title": "Qué fecha y número de lote debes comprobar en tu resguardo",
         "paragraphs": [
-          "El plazo del artículo 209 para solicitar la TIE no es un plazo de fabricación desde las huellas. Conserva la fecha o instrucción de consulta que te dé la oficina. Si no te indicaron cómo comprobar que está lista, contacta con esa dependencia antes de desplazarte."
+          "El plazo legal del artículo 209 del Reglamento de Extranjería se refiere al deber de solicitar la expedición de la tarjeta una vez concedida la autorización, no es un plazo uniforme garantizado de fabricación desde la toma de huellas. Cada provincia y comisaría gestiona las remesas de tarjetas físicas recibidas de la Fábrica Nacional de Moneda y Timbre con su propio ritmo.",
+          "Conserva el resguardo de solicitud de TIE entregado el día de las huellas: muchas dependencias anotan en él el número de lote, un código de consulta o una horquilla orientativa a partir de la cual comprobar el listado de tarjetas disponibles antes de pedir cita de recogida."
         ]
       },
       {
         "id": "recogida",
-        "title": "Cita e identificación al recogerla",
+        "title": "Cita previa, documentación e identificación al recoger la TIE",
         "paragraphs": [
-          "Sigue el sistema de entrega indicado por tu oficina. Si requiere cita, utiliza el procedimiento de recogida que señale, conservando la confirmación. No confundas esa reserva con una nueva cita de huellas.",
-          "El artículo 209 atribuye al titular las actuaciones para la entrega y exige acreditar que es el destinatario. Prepara tu identificación y el resguardo conforme a las instrucciones recibidas. No des por hecho que una autorización escrita permite que cualquier persona recoja la TIE por ti; consulta las condiciones aplicables si se trata de un menor o de otra situación específica."
+          "Sigue estrictamente el sistema de entrega que figura en tu comisaría: en la mayoría de provincias la recogida requiere pedir una cita específica («Recogida de TIE») en el portal oficial, distinta de la cita de «Toma de huellas».",
+          "El artículo 209 atribuye al titular las actuaciones para la entrega y exige acreditar que es el destinatario. Lleva el pasaporte original en vigor, el resguardo original de huellas y, si procede en casos de renovación o duplicado, la tarjeta anterior caducada o deteriorada. En el caso de menores de edad o incapacitados, consulta con la comisaría concreta qué presencia y representación legal exige el día de la entrega."
         ]
       },
       {
         "id": "resguardo",
-        "title": "Conserva las instrucciones del resguardo",
+        "title": "Validez práctica del resguardo mientras esperas",
         "paragraphs": [
-          "El resguardo documenta la gestión realizada. Su fecha no debe interpretarse como una caducidad universal de la autorización de residencia: comprueba qué acto o plazo describe. Si no puedes seguir una instrucción de recogida, consulta a la dependencia."
+          "El resguardo documenta que ya realizaste la toma de huellas ante la Policía dentro de tu procedimiento. Su fecha no debe interpretarse como una caducidad universal de la autorización de residencia: su vigencia administrativa depende de la situación subyacente de tu expediente o prórroga, por lo que conviene guardar copia de la resolución favorable junto al resguardo."
         ]
       },
       {
         "id": "viaje",
-        "title": "Si necesitas salir de España",
+        "title": "Si necesitas viajar fuera de España antes de recogerla",
         "paragraphs": [
-          "El resguardo de huellas no sustituye un documento de viaje. Comprueba si procede autorización de regreso: hay requisitos distintos para renovación, duplicado o primera autorización concedida. La guía enlazada explica esos supuestos; disponer de huellas tomadas no concede automáticamente autorización para regresar."
+          "El resguardo de huellas por sí solo no sirve como documento de viaje ni garantiza el reembarque desde otro país hacia España o el tránsito por otro Estado Schengen. Comprueba previamente si cumples los supuestos para solicitar una autorización de regreso (renovación o prórroga presentada en plazo, duplicado por robo/extravío de TIE en vigor o autorización inicial favorable excepcional) y verifica las reglas fronterizas de entrada."
         ]
       }
     ]

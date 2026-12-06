@@ -48,11 +48,21 @@ def main() -> int:
     live_sm = remote(f"sudo cat {active}/public/sitemap.xml")
     live = set(LOC.findall(live_sm)); cand = set(LOC.findall((ROOT / "public/sitemap.xml").read_text()))
     lost = sorted(live - cand)
-    print(f"sitemap live {len(live)} | candidate {len(cand)} | lost {len(lost)}")
+    required_hubs = {
+        "https://rutatramite.com/", "https://rutatramite.com/empadronarse", "https://rutatramite.com/dni",
+        "https://rutatramite.com/pasaporte", "https://rutatramite.com/extranjeria", "https://rutatramite.com/becas",
+        "https://rutatramite.com/alquiler", "https://rutatramite.com/trabajo", "https://rutatramite.com/elecciones",
+        "https://rutatramite.com/quienes-somos", "https://rutatramite.com/metodologia", "https://rutatramite.com/fuentes",
+    }
+    missing_hubs = sorted(required_hubs - cand)
+    print(f"sitemap live {len(live)} | candidate {len(cand)} | lost {len(lost)} | missing_hubs {len(missing_hubs)}")
     if lost:
         ok = False
         print("ABORT: candidate sitemap drops live URLs:"); [print("  lost:", u) for u in lost[:60]]
-    Path("/tmp/predeploy_check.json").write_text(json.dumps({"active": active, "missing": missing, "changed": changed, "new": added, "lost": lost}, indent=1))
+    if missing_hubs:
+        ok = False
+        print("ABORT: candidate sitemap omits essential hub/trust URLs:"); [print("  missing_hub:", u) for u in missing_hubs]
+    Path("/tmp/predeploy_check.json").write_text(json.dumps({"active": active, "missing": missing, "changed": changed, "new": added, "lost": lost, "missing_hubs": missing_hubs}, indent=1))
     print("PREDEPLOY", "OK" if ok else "ABORT")
     return 0 if ok else 1
 

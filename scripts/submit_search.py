@@ -112,16 +112,18 @@ def gsc_submit(access: str) -> None:
         f"{ORIGIN}/sitemap-core.xml",
         f"{ORIGIN}/sitemap-provincias.xml",
         f"{ORIGIN}/sitemap-municipios.xml",
+        f"{ORIGIN}/sitemap-index.xml",
     )
     for site in (GSC_SITE, "sc-domain:rutatramite.com"):
         enc = urllib.parse.quote(site, safe="")
-        sitemap = urllib.parse.quote(f"{ORIGIN}/sitemap.xml", safe="")
-        code, body = http_json(
-            f"https://www.googleapis.com/webmasters/v3/sites/{enc}/sitemaps/{sitemap}",
-            headers=auth,
-            method="PUT",
-        )
-        print(f"GSC sitemap {site} -> {code} {body[:300].replace(chr(10), ' ')}")
+        for sitemap_name in ("sitemap.xml", "sitemap-fuertes.xml"):
+            sitemap = urllib.parse.quote(f"{ORIGIN}/{sitemap_name}", safe="")
+            code, body = http_json(
+                f"https://www.googleapis.com/webmasters/v3/sites/{enc}/sitemaps/{sitemap}",
+                headers=auth,
+                method="PUT",
+            )
+            print(f"GSC sitemap {sitemap_name} @ {site} -> {code} {body[:300].replace(chr(10), ' ')}")
         for leftover in leftovers:
             sm = urllib.parse.quote(leftover, safe="")
             code, body = http_json(
