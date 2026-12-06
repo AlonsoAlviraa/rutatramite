@@ -97,7 +97,7 @@
     ]
   },
   "casa-de-familiar": {
-    "title": "Empadronarse en casa de un familiar: autorización y alternativas",
+    "title": "Empadronarse en casa de un familiar: autorización",
     "description": "Quién puede autorizar el padrón en casa de un familiar, qué hacer si falta la firma y cómo distinguir residencia, vivienda y consentimiento de menores.",
     "h1": "Empadronarse en casa de un familiar",
     "reviewedAt": "2026-09-16",
@@ -106,8 +106,7 @@
       "https://idapadron.ine.es/repositorio/legislacion/A290426.HTML",
       "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392",
       "/autorizacion-empadronamiento",
-      "/autorizacion-empadronar-menor",
-      "/declaracion-responsable-padron"
+      "/autorizacion-empadronar-menor"
     ],
     "requiredTerms": [
       "mayor de edad",
@@ -446,7 +445,7 @@
     "requiredLinks": [
       "https://www.boe.es/buscar/act.php?id=BOE-A-2020-4784",
       "https://www.boe.es/buscar/act.php?id=BOE-A-2025-6601",
-      "/extranjeria/arraigo-padron"
+      "/extranjeria"
     ],
     "reviewedAt": "2026-09-16",
     "headings": [

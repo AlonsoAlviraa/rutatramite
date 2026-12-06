@@ -1,0 +1,17 @@
+{
+  "deployed_at": "2026-11-23T17:56:35Z",
+  "build_id": "U8xGyXw96jHxA-pXle_F6",
+  "sha256": "2659389103e4b71070ce25d2ad92f0c29f1a1e95f455e7548bab040d858d234a",
+  "release": "/srv/tenants/slot2/releases/20261123T175635Z",
+  "previous": "/srv/tenants/slot2/releases/20261117T174013Z",
+  "linux_build_dir": "/srv/tenants/slot2/builds/20261123T174554Z",
+  "status": "active",
+  "html_pages": 1277,
+  "indexable_pages": 135,
+  "sitemap_urls": 135,
+  "sitemap_fuertes_urls": 45,
+  "pruned_from_sitemap": 109,
+  "keep_out_noindex_pages": 324,
+  "visionsetil_http_status": 200,
+  "production_audit": "docs/audit-production-after.json"
+}

@@ -7,6 +7,7 @@ import { PageShell } from "@/components/ui/PageShell";
 import { buildPilarModel } from "@/lib/pilar/content";
 import type { MunicipioIndexEntry } from "@/lib/types";
 import { allCcaaHubs } from "@/lib/geo/territories";
+import { isIndexableInternalHref, isKeep } from "@/lib/seo/consolidacion";
 
 /** Fichas del hub nacional. El href sale del índice y es relativo; no cambia su robots. */
 const CAPITAL_FICHA_INE = ["28079", "08019", "46250"] as const;
@@ -28,7 +29,7 @@ export function PilarArticle({
 }) {
   const model = buildPilarModel();
   const capitals = capitalFichas(index);
-  const ccaa = allCcaaHubs().map(c => [c.slug, c.name]);
+  const ccaa = allCcaaHubs().filter((c) => isKeep(`/empadronarse/${c.slug}`)).map(c => [c.slug, c.name]);
   const jsonld = [
     {
       "@context": "https://schema.org",
@@ -48,12 +49,6 @@ export function PilarArticle({
         name: f.q,
         acceptedAnswer: { "@type": "Answer", text: f.a },
       })),
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "GovernmentService",
-      name: "Alta en el Padrón municipal",
-      provider: { "@type": "GovernmentOrganization", name: "Ayuntamiento del municipio de residencia" },
     },
   ];
 
@@ -111,7 +106,7 @@ export function PilarArticle({
                   {t.rows.map((row, ri) => (
                     <tr key={ri}>
                       {row.map((cell, ci) => (
-                        <td key={ci}>{cell}</td>
+                        <td key={ci} data-label={t.headers[ci]}>{cell}</td>
                       ))}
                     </tr>
                   ))}
@@ -119,7 +114,7 @@ export function PilarArticle({
               </table>
             </div>
           ))}
-          {section.links && <ul className="space-y-3">{section.links.map(link => <li key={link.href}><a className="underline underline-offset-4" href={link.href}>{link.label}</a></li>)}</ul>}
+          {section.links && <ul className="space-y-3">{section.links.filter((link) => isIndexableInternalHref(link.href)).map(link => <li key={link.href}><a className="underline underline-offset-4" href={link.href}>{link.label}</a></li>)}</ul>}
           {section.lists?.map((list, li) => (
             <ul key={li} className="list-disc space-y-1 pl-5">
               {list.map((item) => (

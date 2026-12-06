@@ -28,7 +28,8 @@ export default function robots(): MetadataRoute.Robots {
   ];
   return {
     rules,
-    sitemap: `${SITE_ORIGIN}/sitemap.xml`,
+    // 2-nov-2026: sitemap-fuertes.xml es un subconjunto de sitemap.xml para seguir su indexación.
+    sitemap: [`${SITE_ORIGIN}/sitemap.xml`, `${SITE_ORIGIN}/sitemap-fuertes.xml`],
     host: SITE_ORIGIN.replace(/^https?:\/\//, ""),
   };
 }

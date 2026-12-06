@@ -1,4 +1,5 @@
 import { execFileSync } from "node:child_process";
+import { CONSOLIDACION_20261110, isCovered, isKeep, isMerged } from "@/lib/seo/consolidacion";
 import fs from "node:fs";
 import path from "node:path";
 import { createElement } from "react";
@@ -168,7 +169,8 @@ describe("SEO + GEO domain-ready contracts", () => {
   it("ficha SEO title/meta follow the playbook and stay 120–160 chars", () => {
     const madrid = loadMunicipio("28079");
     const seo = fichaSeo(madrid);
-    expect(seo.title).toBe("Empadronarse en Madrid (Madrid): documentos, cita y sede 2026");
+    expect(seo.title).toBe("Empadronarse en Madrid 2026: cita y documentos");
+    expect(seo.title.length).toBeLessThanOrEqual(60);
     expect(seo.canonical).toBe(`${SITE_ORIGIN}/empadronarse/comunidad-de-madrid/madrid/madrid`);
     expect(seo.description.length).toBeGreaterThanOrEqual(120);
     expect(seo.description.length).toBeLessThanOrEqual(160);
@@ -178,7 +180,7 @@ describe("SEO + GEO domain-ready contracts", () => {
     expect(clipped.length).toBeLessThanOrEqual(159);
   });
 
-  it("shipped ficha HTML has GEO lead, breadcrumbs, HowTo, FAQ, GovernmentService=Ayuntamiento", () => {
+  it("shipped ficha HTML has GEO lead, breadcrumbs, HowTo, FAQ and excludes GovernmentService", () => {
     const madrid = loadMunicipio("28079");
     const html = renderFichaHtml(madrid);
     expect(html).toContain('data-geo-lead');
@@ -186,7 +188,7 @@ describe("SEO + GEO domain-ready contracts", () => {
     expect(html).toContain("BreadcrumbList");
     expect(html).toContain("HowTo");
     expect(html).toContain("FAQPage");
-    expect(html).toContain("GovernmentService");
+    expect(html).not.toContain("GovernmentService");
     expect(html).toContain("Ayuntamiento de Madrid");
     expect(html).toContain("sede.madrid.es");
     expect(html).toMatch(new RegExp(`<time (?:dateTime|datetime)="${madrid.last_verified}">`));
@@ -194,26 +196,20 @@ describe("SEO + GEO domain-ready contracts", () => {
     expect(html).toContain('aria-label="Migas de pan"');
     const oleadaD = loadMunicipio("28004");
     const htmlD = renderFichaHtml(oleadaD);
-    expect(htmlD).toContain("GovernmentService");
+    expect(htmlD).not.toContain("GovernmentService");
     expect(htmlD).toContain("HowTo");
-    const gsD = jsonLdBlocks(htmlD).find((b) => b["@type"] === "GovernmentService");
-    expect(gsD, "Álamo GovernmentService").toBeTruthy();
-    expect(gsD?.url, "stub must not use RutaTrámite as GovernmentService.url").toBeUndefined();
     expect(htmlD).toContain("Pendiente de verificación local");
     expect(htmlD).not.toMatch(/data-geo-lead=""[^>]*>[^<]*verificada /);
     expect(html).not.toContain("CivicStructure"); // Madrid stores an office-directory instruction, not an address.
   });
 
-  it("pilar HTML includes HowTo + FAQPage + GovernmentService", () => {
+  it("pilar HTML includes HowTo + FAQPage and excludes GovernmentService", () => {
     const html = renderPilarHtml();
     expect(html).toContain("HowTo");
     expect(html).toContain("FAQPage");
-    expect(html).toContain("GovernmentService");
+    expect(html).not.toContain("GovernmentService");
     expect(html).toContain("BreadcrumbList");
     expect(html).toMatch(new RegExp(`<time (?:dateTime|datetime)="${buildPilarModel().editedAt}">`));
-    const gs = jsonLdBlocks(html).find((b) => b["@type"] === "GovernmentService");
-    expect(gs, "pilar GovernmentService").toBeTruthy();
-    expect(gs?.url, "pilar must not point GovernmentService.url at this host").toBeUndefined();
   });
 
   it("national padron hub links Madrid, Barcelona and Valencia with relative hrefs", () => {
@@ -245,9 +241,10 @@ describe("SEO + GEO domain-ready contracts", () => {
     expect(xml).not.toContain("rutatramite.es");
     expect(xml).toContain("<lastmod>");
     expect(xml).toContain("https://rutatramite.com/empadronarse");
-    expect(xml).toContain("https://rutatramite.com/empadronarse/comunidad-de-madrid/madrid/madrid");
-    expect(xml).toContain("https://rutatramite.com/modelo-baja-voluntaria");
-    expect(xml).toContain("https://rutatramite.com/preaviso-fin-alquiler");
+    for (const p of ["/empadronarse/comunidad-de-madrid/madrid/madrid", "/modelo-baja-voluntaria", "/preaviso-fin-alquiler"]) {
+      expect(isCovered(p), p).toBe(true);
+      expect(xml.includes(`https://rutatramite.com${p}</loc>`), p).toBe(isKeep(p));
+    }
     const idx = loadIndex();
     expect(idx.length).toBe(769);
     expect(idx.some((m) => m.oleada === "E")).toBe(false);
@@ -256,11 +253,12 @@ describe("SEO + GEO domain-ready contracts", () => {
     const alamo = loadMunicipio("28004");
     expect(isFichaIndexable(madrid)).toBe(true);
     expect(isFichaIndexable(alamo)).toBe(false);
-    expect(xml).toContain(`https://rutatramite.com${madrid.path}`);
+    expect(isCovered(madrid.path)).toBe(true);
+    expect(xml.includes(`https://rutatramite.com${madrid.path}</loc>`)).toBe(isKeep(madrid.path));
     expect(xml).not.toContain(`https://rutatramite.com${alamo.path}`);
     const locs = xml.match(/<loc>/g) ?? [];
-    expect(locs.length).toBeGreaterThan(200);
-    expect(locs.length).toBeLessThan(2000);
+    // 2026-11-10 plan fuerte: el sitemap solo lleva la lista KEEP.
+    expect(locs.length).toBe(CONSOLIDACION_20261110.sitemap_keep.length);
     for (const leftover of ["sitemap-core.xml", "sitemap-provincias.xml", "sitemap-municipios.xml"]) {
       expect(fs.existsSync(path.join(root, "public", leftover))).toBe(false);
     }

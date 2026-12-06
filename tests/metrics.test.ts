@@ -13,6 +13,11 @@ function request(body:unknown,headers:Record<string,string>={}) {return new Requ
 describe("aggregate metrics privacy and failure",()=>{
   it("accepts only enumerated events and known paths without extra data",()=>{
     expect(metricPayload({event:"page_view",path:"/"})).not.toBeNull();
+    expect(metricPayload({event:"page_view",path:"/empadronarse/sin-contrato"})).not.toBeNull();
+    expect(metricPayload({event:"page_view",path:"/contacto"})).not.toBeNull();
+    for(const ev of ["calculator_use","whatsapp_share","print_summary","alert_cta_click","partner_cta_click"]){
+      expect(metricPayload({event:ev,path:"/mayores/descuentos"})).not.toBeNull();
+    }
     for(const body of [{event:"page_view",path:"/?dni=123"},{event:"arbitrary",path:"/"},{event:"page_view",path:"/",query:"private"},{event:"page_view",path:"/someone@example.com"}]) expect(metricPayload(body)).toBeNull();
   });
   it("increments aggregate rows and expires days beyond the retention window",()=>{
@@ -31,7 +36,7 @@ describe("aggregate metrics privacy and failure",()=>{
   });
   it("excludes tests and bots and reports storage failure without writing",async()=>{
     vi.stubEnv("METRICS_DB_PATH","");
-    for(const headers of ([{"user-agent":"Googlebot"},{"x-rutatramite-test":"1"},{dnt:"1"}] as Record<string,string>[])) expect((await POST(request({event:"page_view",path:"/"},headers))).status).toBe(204);
+    for(const headers of ([{"user-agent":"Googlebot"},{"user-agent":"Mediapartners-Google"},{"user-agent":"AdsBot-Google (+http://www.google.com/adsbot.html)"},{"x-rutatramite-test":"1"},{dnt:"1"}] as Record<string,string>[])) expect((await POST(request({event:"page_view",path:"/"},headers))).status).toBe(204);
     expect((await POST(request({event:"page_view",path:"/"}))).status).toBe(503);
   });
   it("stores only the aggregate despite incidental transport headers",async()=>{

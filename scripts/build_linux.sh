@@ -21,5 +21,5 @@ sudo tar --no-same-owner -xzf "$ARCHIVE" -C "$BUILD"
 sudo chown -R slot2:slot2 "$BUILD"
 sudo chmod -R u=rwX,go= "$BUILD"
 printf 'LINUX_BUILD_DIR=%s\n' "$BUILD"
-sudo systemd-run --quiet --unit "slot2-build-$STAMP" --uid slot2 --property "WorkingDirectory=$BUILD" --property Slice=tenant-slot2.slice --property "StandardOutput=append:$BUILD/build-job.log" --property "StandardError=append:$BUILD/build-job.log" --setenv NODE_OPTIONS=--max-old-space-size=512 --setenv "NPM_CONFIG_CACHE=$BUILD/.npm-cache" --setenv NEXT_PUBLIC_SITE_URL=https://rutatramite.com /usr/bin/bash scripts/build_linux_job.sh
+sudo systemd-run --quiet --unit "slot2-build-$STAMP" --uid slot2 --property "WorkingDirectory=$BUILD" --property Slice=tenant-slot2.slice --property "StandardOutput=append:$BUILD/build-job.log" --property "StandardError=append:$BUILD/build-job.log" --setenv NODE_OPTIONS=--max-old-space-size=1024 --setenv "NPM_CONFIG_CACHE=$BUILD/.npm-cache" --setenv NEXT_PUBLIC_SITE_URL=https://rutatramite.com /usr/bin/bash scripts/build_linux_job.sh
 printf 'LINUX_BUILD_UNIT=slot2-build-%s.service\n' "$STAMP"

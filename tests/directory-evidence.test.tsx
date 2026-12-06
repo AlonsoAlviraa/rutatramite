@@ -49,7 +49,7 @@ describe("directory evidence and stable municipal routes", () => {
   it("does not emit a canonical for a province outside its community", async () => {
     expect(await provinceMetadata({params:Promise.resolve({ccaa:"andalucia",provincia:"madrid"})})).toEqual({});
     const metadata=await provinceMetadata({params:Promise.resolve({ccaa:"comunidad-de-madrid",provincia:"madrid"})});
-    expect(metadata.title).toBe("Padrón en la provincia de Madrid: directorio municipal");
+    expect(metadata.title).toEqual({ absolute: "Padrón en la provincia de Madrid: directorio municipal" });
     expect(metadata.description).not.toContain("10.000");
   });
 });

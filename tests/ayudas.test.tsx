@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest";
+import { CONSOLIDACION_20261110, isCovered, isKeep, isMerged } from "@/lib/seo/consolidacion";
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { AIDS, aidStatus } from "@/lib/ayudas";
@@ -28,7 +29,8 @@ describe("aid deadlines and discovery", () => {
     const sitemap = fs.readFileSync("public/sitemap.xml", "utf8");
     for (const aid of AIDS) {
       expect(getGuideByPath(aid.path), aid.path).toBeDefined();
-      expect(sitemap, aid.path).toContain(`https://rutatramite.com${aid.path}</loc>`);
+      expect(isCovered(aid.path), aid.path).toBe(true);
+      if (isKeep(aid.path)) expect(sitemap, aid.path).toContain(`https://rutatramite.com${aid.path}</loc>`);
       expect(aid.source.href).toMatch(/^https:\/\//);
     }
     const html = renderToStaticMarkup(createElement(AidCalendar, { category: "alquiler" }));

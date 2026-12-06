@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest";
+import { CONSOLIDACION_20261110, isCovered, isKeep, isMerged } from "@/lib/seo/consolidacion";
 import { buildSitemapEntries } from "@/lib/seo/sitemapEntries";
 import { SITEMAP_SECTIONS, sectionEntries, sectionOf, sitemapIndexXml } from "@/lib/seo/sitemapSections";
 import { isProvinciaIndexable, indexableProvincias } from "@/lib/seo/provinciaIndex";
@@ -28,7 +29,9 @@ describe("crawl discovery 2026-10-13", () => {
     expect(indexableProvincias().size).toBeGreaterThan(5);
     expect(isProvinciaIndexable("comunidad-de-madrid", "madrid")).toBe(true);
     const prov = all.filter((e) => /\/empadronarse\/[^/]+\/[^/]+$/.test(e.url.replace("https://rutatramite.com", "")));
-    expect(prov.length).toBe(indexableProvincias().size);
+    const keptProv = [...indexableProvincias()].filter((k) => isKeep(`/empadronarse/${k}`));
+    expect(prov.length).toBe(keptProv.length);
+    for (const k of indexableProvincias()) expect(isCovered(`/empadronarse/${k}`), k).toBe(true);
   });
   it("latest guides are sorted newest first", () => {
     const l = latestGuides(12);

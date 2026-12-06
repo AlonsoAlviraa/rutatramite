@@ -50,7 +50,7 @@ No presupongas un historial nacional completo en un certificado municipal. Pide 
 
 ### ¿El padrón me regulariza o me autoriza a trabajar?
 
-La inscripción acredita residencia municipal; no concede permiso de residencia o trabajo. Puede ser una prueba dentro de otro procedimiento, cuyo resultado depende de sus requisitos. Para arraigo, consulta la [guía correspondiente](/extranjeria/arraigo-padron) y conserva también las demás pruebas pertinentes.
+La inscripción acredita residencia municipal; no concede permiso de residencia o trabajo. Puede ser una prueba dentro de otro procedimiento, cuyo resultado depende de sus requisitos. Para arraigo, consulta los trámites en el [portal de extranjería](/extranjeria) y conserva también las demás pruebas pertinentes.
 
 ### ¿Un solicitante de asilo se puede identificar desde el primer día con cualquier resguardo?
 

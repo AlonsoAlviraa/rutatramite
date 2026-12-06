@@ -140,9 +140,12 @@ export function Wizard({ index }: { index?: ClientMunicipio[] }) {
         <p className="text-xs font-semibold uppercase tracking-wide text-moss">
           Paso {progressStep} de {visibleSteps}
         </p>
-        <div className="rt-progress mt-2" aria-hidden="true">
-          <span style={{ width: `${(progressStep / visibleSteps) * 100}%` }} />
-        </div>
+        <progress
+          className="rt-progress mt-2"
+          value={progressStep}
+          max={visibleSteps}
+          aria-label={`Paso ${progressStep} de ${visibleSteps}`}
+        />
       </div>
       <ol className="sr-only" data-wizard-questions="">
         {WIZARD_QUESTIONS.map((q, i) => (

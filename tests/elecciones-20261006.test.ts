@@ -5,7 +5,8 @@ import { NAV_LINKS } from "@/components/empadronamiento/SiteNav";
 import { PackIndex } from "@/components/tramites/PackIndex";
 import { getGuideByPath } from "@/lib/tramites/catalog";
 import { renderGuideHtml } from "@/lib/render/server";
-import { buildSitemapEntries } from "@/lib/seo/sitemapEntries";
+import { isCovered, isKeep } from "@/lib/seo/consolidacion";
+import { buildIndexableEntries } from "@/lib/seo/sitemapEntries";
 
 const PATHS = [
   "/elecciones/voto-por-correo",
@@ -59,11 +60,11 @@ describe("guías de actualidad 6 de octubre de 2026", () => {
     expect(coalition).toContain("Registro de Partidos Políticos");
     expect(coalition).toContain("artículo 44.2");
     expect(coalition).toContain("https://infoelectoral.interior.gob.es/es/proceso-electoral/preguntas-frecuentes/candidatos-y-candidaturas/");
-    expect(getGuideByPath("/elecciones/nuevo-partido-coalicion")?.faqs?.[1]?.a).toContain("no nombra a nadie");
+    expect(getGuideByPath("/elecciones/nuevo-partido-coalicion")?.faqs?.[1]?.a).toContain("Ada Colau");
 
     const strike = renderGuideHtml("/elecciones/huelga-general-sindicatos");
     expect(strike).toContain("24 horas");
-    expect(strike).toContain("no fija el día");
+    expect(strike).toContain("11 de noviembre");
     expect(strike).toContain("cinco días naturales");
     expect(strike).toContain("29 de noviembre de 2026");
     expect(strike).toContain("https://ugt.es/ugt-y-ccoo-acuerdan-la-convocatoria-de-una-huelga-general-este-otono");
@@ -80,9 +81,11 @@ describe("guías de actualidad 6 de octubre de 2026", () => {
   });
 
   it("lists the actualidad guides in the sitemap builder", () => {
-    const urls = buildSitemapEntries().map((entry) => entry.url);
+    const urls = buildIndexableEntries().map((entry) => entry.url);
     for (const path of PATHS) {
-      expect(urls).toContain(`https://rutatramite.com${path}`);
+      expect(isCovered(path), path).toBe(true);
+      if (isKeep(path)) expect(urls, path).toContain(`https://rutatramite.com${path}`);
+      else expect(urls, path).not.toContain(`https://rutatramite.com${path}`);
     }
     expect(urls).toContain("https://rutatramite.com/elecciones");
   });
@@ -91,9 +94,12 @@ describe("guías de actualidad 6 de octubre de 2026", () => {
     const html = renderToStaticMarkup(createElement(PackIndex, { pack: "elecciones" }));
     expect(html).toContain("Elecciones del 29 de noviembre de 2026");
     expect(html).toContain('href="/elecciones/voto-por-correo"');
-    expect(html).toContain('href="/elecciones/quien-puede-votar"');
-    expect(html).toContain('href="/elecciones/nuevo-partido-coalicion"');
-    expect(html).toContain('href="/elecciones/huelga-general-sindicatos"');
+    expect(html).toContain('href="/elecciones/consultar-censo-electoral"');
+    expect(html).toContain('href="/elecciones/excusa-mesa-electoral"');
+    expect(html).toContain('href="/elecciones/tarjeta-censal-cuando-llega"');
+    for (const ko of ["/elecciones/quien-puede-votar", "/elecciones/nuevo-partido-coalicion", "/elecciones/huelga-general-sindicatos"]) {
+      expect(html).not.toContain(`href="${ko}"`);
+    }
     expect(NAV_LINKS.some((link) => link.href === "/elecciones" && link.label === "Elecciones")).toBe(true);
   });
 });

@@ -7,6 +7,7 @@ import { ALL_GUIDES } from "@/lib/tramites/catalog";
 import { LAST_VERIFIED } from "@/lib/tramites/facts";
 import { PACK_INDEX_PATH } from "@/lib/tramites/types";
 import { ESCENARIO_SLUGS, SITE_ORIGIN } from "@/lib/types";
+import { CONSOLIDACION_20261110, isKeep, isMerged } from "@/lib/seo/consolidacion";
 
 export const EDITORIAL_LASTMOD = "2026-09-07";
 
@@ -27,9 +28,12 @@ const STATIC_HUBS = [
   "/alquiler",
   "/transporte",
   "/trabajo",
+  "/mayores/descuentos",
+  "/mayores/descuentos/cambios",
   "/recursos",
   "/recursos/padron-municipal",
   "/descargas",
+  "/quienes-somos",
   "/metodologia",
   "/fuentes",
   "/aviso-legal",
@@ -41,13 +45,14 @@ function loc(path: string): string {
   return path === "/" ? `${SITE_ORIGIN}/` : `${SITE_ORIGIN}${path}`;
 }
 
-export function buildSitemapEntries(): MetadataRoute.Sitemap {
+/** 2026-11-23 Opción A: solo las URL canónicas e indexables (sitemap_keep), sin 301 ni keep_out noindex. La usa llms.txt. */
+export function buildIndexableEntries(): MetadataRoute.Sitemap {
   const seen = new Set<string>();
   const entries: MetadataRoute.Sitemap = [];
 
   const push = (path: string, lastModified?: string) => {
     const url = loc(path);
-    if (seen.has(url)) return;
+    if (seen.has(url) || isMerged(path) || !isKeep(path)) return;
     seen.add(url);
     entries.push({
       url,
@@ -83,6 +88,12 @@ export function buildSitemapEntries(): MetadataRoute.Sitemap {
   }
 
   return entries;
+}
+
+/** 2026-11-10 plan fuerte: los sitemaps solo llevan las URL KEEP (misma lista que public/sitemap.xml). */
+export function buildSitemapEntries(): MetadataRoute.Sitemap {
+  const keep = new Set(CONSOLIDACION_20261110.sitemap_keep);
+  return buildIndexableEntries().filter((e) => keep.has(e.url === `${SITE_ORIGIN}/` ? "/" : e.url.slice(SITE_ORIGIN.length)));
 }
 
 export function sitemapXml(entries: MetadataRoute.Sitemap = buildSitemapEntries()): string {

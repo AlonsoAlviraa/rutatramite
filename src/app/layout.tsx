@@ -11,6 +11,8 @@ import { Metrics } from "@/components/ui/Metrics";
 /** Umami (sin cookies) servido en el mismo origen vía Caddy /stats. Inactivo si no se define NEXT_PUBLIC_UMAMI_WEBSITE_ID en el build. */
 const UMAMI_WEBSITE_ID = process.env.NEXT_PUBLIC_UMAMI_WEBSITE_ID;
 
+/** Google AdSense pausado temporalmente (2026-11-23) durante la consolidación de calidad e indexación; public/ads.txt se conserva. */
+
 const sans = Public_Sans({
   subsets: ["latin"],
   variable: "--font-source-sans",
@@ -70,9 +72,12 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="es" className={`${sans.variable} ${display.variable}`}>
+      <head>
+        <meta name="text-scale" content="scale" />
+      </head>
       <body className="min-h-screen font-sans antialiased">
         <JsonLd data={[organizationJsonLd(), websiteJsonLd()]} />
-        <a className="skip-link" href="#contenido" tabIndex={0}>
+        <a className="skip-link" href="#contenido">
           Saltar al contenido
         </a>
         <SiteHeader />

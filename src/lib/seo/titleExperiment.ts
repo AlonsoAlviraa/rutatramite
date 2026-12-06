@@ -25,8 +25,8 @@ export const NO_BRAND_SUFFIX_PATHS: ReadonlySet<string> = new Set([
 export const BRAND_SUFFIX = ` · ${PRODUCT_NAME}`;
 export const TITLE_MAX = 60;
 
-export function titleWithExperiment(title: string, path: string): Metadata["title"] {
-  if (NO_BRAND_SUFFIX_PATHS.has(path) && title.length + BRAND_SUFFIX.length > TITLE_MAX) {
+export function titleWithExperiment(title: string, _path: string): Metadata["title"] {
+  if (title.length + BRAND_SUFFIX.length > TITLE_MAX) {
     return { absolute: title };
   }
   return title;

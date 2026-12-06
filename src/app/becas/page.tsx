@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { PACK_DOCUMENT_HEADINGS, PackIndex } from "@/components/tramites/PackIndex";
 import { pageMetadata } from "@/lib/seo/meta";
-export const revalidate = 3600;
+export const dynamic = "force-static";
 
 export const metadata: Metadata = pageMetadata({
   title: PACK_DOCUMENT_HEADINGS.becas,

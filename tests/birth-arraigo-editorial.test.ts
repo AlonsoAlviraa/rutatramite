@@ -25,7 +25,7 @@ describe("officially checked birth benefits and residence evidence", () => {
     expect(html).not.toMatch(/el reloj empieza ahora|padrón de dos años se construye/);
     expect(guide.sources?.some(s => s.href.includes("inclusion.gob.es"))).toBe(true);
     expect(guide.sources?.some(s => s.href.includes("BOE-A-2024-24099"))).toBe(true);
-    expect(html).toContain("Revisión editorial");
+    expect(html).toContain("Revisado");
   });
 
   it("gives NIE channels without fabricated appointment scarcity or scam verdicts", () => {
@@ -45,7 +45,7 @@ describe("officially checked birth benefits and residence evidence", () => {
     expect(html).toContain("razones excepcionales");
     expect(html).toContain("pasos fronterizos españoles habilitados");
     expect(html).not.toContain("No hay un bot legal");
-    expect(html).toContain('href="/extranjeria/autorizacion-regreso-ex13"');
+    expect(html).not.toContain('href="/extranjeria/autorizacion-regreso-ex13"');
     expect(guide.cta.href).toContain("tramite_autorizacionregreso.php");
   });
 });

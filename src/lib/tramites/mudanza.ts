@@ -140,26 +140,26 @@ export const MUDANZA_GUIDES: Guide[] = [
     "sections": [
       {
         "id": "exencion",
-        "title": "Cuándo se aplica la exención",
+        "title": "Cuándo el cambio de domicilio en el DNI es gratis y cuándo no",
         "paragraphs": [
-          "Interior declara gratuito renovar un DNI en vigor por cambio de datos de filiación o domicilio. La posibilidad de renovarlo por caducidad durante sus últimos 180 días es una regla distinta. No debe convertirse en un cobro automático de 12 € por cualquier cambio de dirección en ese periodo.",
-          "Si el DNI ya está caducado, comprueba la tasa de renovación y otras posibles exenciones, como familia numerosa. La gratuidad del cambio de domicilio del DNI no se extiende al pasaporte."
+          "El Ministerio del Interior establece la exención total de tasa (0 € en lugar de 12 €) cuando un DNI que todavía está en vigor se renueva exclusivamente por cambio de domicilio o variación de datos de filiación. Esta gratuidad se mantiene incluso si al documento le faltan menos de 180 días para caducar, siempre que la fecha de validez no haya vencido todavía el día de la cita.",
+          "En cambio, si el DNI ya está caducado o si aprovechas para renovar además el pasaporte en vigor, sí corresponden las tasas ordinarias vigentes (12 € el DNI salvo exención de familia numerosa o menores en hogar con IMV; 30 € el pasaporte, cuya tasa no es gratuita por mudanza)."
         ]
       },
       {
         "id": "padron",
-        "title": "Cómo acreditar la nueva dirección",
+        "title": "Cómo acreditar la nueva dirección: volante, certificado o verificación telemática",
         "paragraphs": [
-          "Para un cambio de domicilio en España, Interior pide certificado o volante de empadronamiento expedido como máximo tres meses antes de la solicitud. Puede evitarse su aportación si autorizas al equipo a consultar los datos de residencia y la consulta devuelve la información necesaria.",
-          "Si no hay conexión o los datos no se comunican, tendrás que aportar el certificado o volante. Para un domicilio en el extranjero, consulta la documentación consular específica. Actualizar el DNI no te da de alta en el padrón."
+          "Para actualizar un domicilio dentro de España, Interior exige un certificado o volante de empadronamiento expedido como máximo tres meses antes de la solicitud en el nuevo ayuntamiento. Es obligatorio haberse empadronado primero en el municipio antes de acudir a comisaría.",
+          "Si autorizas en la propia mesa de expedición la consulta telemática de datos de residencia mediante el Sistema de Verificación de Datos de Residencia y la conexión con el INE devuelve el nuevo domicilio actualizado, puede evitarse la entrega en papel. Si no hay conexión o los datos no se comunican por estar recién empadronado, tendrás que aportar el certificado o volante en papel."
         ]
       },
       {
         "id": "cita",
-        "title": "Preparar la cita",
+        "title": "Checklist rápido para preparar la cita sin imprevistos",
         "paragraphs": [
-          "Reserva en citapreviadnie.es o consulta el 060. Lleva el DNI anterior y revisa fotografía y justificantes en la ficha de Interior. La reserva es gratuita; el 060 tiene coste de llamada.",
-          "La tasa ordinaria del DNI publicada es de 12 €, con las exenciones indicadas. Conserva la confirmación de cita y comunica a la unidad si también necesitas otro trámite."
+          "Reserva cita previa gratuita en citapreviadnie.es o llamando al teléfono 060 (con coste según tu tarifa telefónica) y prepara antes de salir:",
+          "1) DNI en vigor original que vas a sustituir. 2) Fotografía reciente en color, tamaño carné, fondo blanco y liso. 3) Volante o certificado de empadronamiento actualizado (< 3 meses) emitido por tu ayuntamiento. 4) Confirmación impresa o en móvil de la cita y, si el domicilio es en el extranjero, acreditación de residencia emitida por la oficina consular correspondiente."
         ]
       }
     ],
@@ -173,7 +173,7 @@ export const MUDANZA_GUIDES: Guide[] = [
     "pack": "mudanza",
     "path": "/hacienda/modelo-030",
     "h1": "Modelo 030: quién lo usa para cambiar de domicilio y en qué plazo",
-    "title": "Modelo 030: quién lo usa para cambiar de domicilio y en qué plazo",
+    "title": "Modelo 030: cambiar de domicilio en Hacienda y plazo",
     "description": "Cambio de domicilio fiscal ante AEAT: modelo 030 para personas fuera del censo empresarial, plazo de tres meses y excepción de Renta; cuándo corresponde el 036.",
     "lead": "Para cambiar el domicilio fiscal ante la AEAT, una persona física que no figure en el Censo de Empresarios, Profesionales y Retenedores utiliza el modelo 030. Si pertenece a ese censo, debe comunicar este cambio mediante el modelo 036. El padrón municipal no sustituye la comunicación fiscal que corresponda.",
     "reviewedAt": "2026-09-16",

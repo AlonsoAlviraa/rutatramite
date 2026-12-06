@@ -21,7 +21,7 @@ describe("search engine + GEO discovery files (shipped public/)", () => {
 
   it("robots allows Google/Bing/AI crawlers and points sitemap at SITE_ORIGIN", () => {
     const r = robots();
-    expect(r.sitemap).toBe(`${SITE_ORIGIN}/sitemap.xml`);
+    expect(r.sitemap).toEqual([`${SITE_ORIGIN}/sitemap.xml`, `${SITE_ORIGIN}/sitemap-fuertes.xml`]);
     expect(r.host).toBe(SITE_ORIGIN.replace(/^https?:\/\//, ""));
     const rules = r.rules as { userAgent: string; allow?: string; disallow?: string[] }[];
     for (const agent of ["Googlebot", "Bingbot", "GPTBot", "OAI-SearchBot", "PerplexityBot", "ClaudeBot", "UnknownBot"]) {

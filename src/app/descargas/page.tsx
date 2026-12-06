@@ -1,7 +1,7 @@
 import { Breadcrumbs } from "@/components/empadronamiento/Breadcrumbs";
 import { JsonLd } from "@/components/empadronamiento/JsonLd";
 import { PageShell } from "@/components/ui/PageShell";
-import { breadcrumbJsonLd } from "@/lib/seo/jsonld";
+import { isIndexableInternalHref } from "@/lib/seo/consolidacion";
 import { pageMetadata } from "@/lib/seo/meta";
 import { descargasByVertical, loadDescargasManifest } from "@/lib/descargas";
 import type { Metadata } from "next";
@@ -29,34 +29,28 @@ export default function DescargasPage() {
   return (
     <PageShell as="article" className="space-y-5">
       <JsonLd
-        data={[
-          breadcrumbJsonLd([
-            { name: "Inicio", path: "/" },
-            { name: "Descargas", path: "/descargas" },
-          ]),
-          {
-            "@context": "https://schema.org",
-            "@type": "ItemList",
-            name: "Formularios y guías oficiales descargables",
-            numberOfItems: manifest.files.length,
-            itemListElement: manifest.files.map((f, i) => ({
-              "@type": "ListItem",
-              position: i + 1,
-              item: {
-                "@type": "DigitalDocument",
-                name: f.title,
-                url: `https://rutatramite.com/${f.file}`,
-                encodingFormat: "application/pdf",
-                isBasedOn: f.source_url,
-                description: f.purpose,
-                isAccessibleForFree: true,
-              },
-            })),
-          },
-        ]}
+        data={{
+          "@context": "https://schema.org",
+          "@type": "ItemList",
+          name: "Formularios y guías oficiales descargables",
+          numberOfItems: manifest.files.length,
+          itemListElement: manifest.files.map((f, i) => ({
+            "@type": "ListItem",
+            position: i + 1,
+            item: {
+              "@type": "DigitalDocument",
+              name: f.title,
+              url: `https://rutatramite.com/${f.file}`,
+              encodingFormat: "application/pdf",
+              isBasedOn: f.source_url,
+              description: f.purpose,
+              isAccessibleForFree: true,
+            },
+          })),
+        }}
       />
       <Breadcrumbs items={[{ name: "Inicio", path: "/" }, { name: "Descargas", path: "/descargas" }]} />
-      <h1 className="font-display text-4xl text-mossDark">Formularios oficiales para descargar</h1>
+      <h1 className="font-display text-4xl text-mossDark">Formularios oficiales para descargar en PDF: EX-10, EX-15, padrón y 030</h1>
       <p className="text-lg">
         Una selección de {manifest.files.length} formularios y documentos de apoyo oficiales,
         hospedados tal como los publica cada Administración. Cada ficha indica la fuente exacta,
@@ -84,7 +78,7 @@ export default function DescargasPage() {
                     {item.source_name}
                   </a>
                 </p>
-                {item.related_guides.length > 0 && <p className="text-sm">Guías de uso: {item.related_guides.map((href, index) => <span key={href}>{index > 0 ? " · " : ""}<a className="underline" href={href}>{href.split("/").pop()?.replaceAll("-", " ")}</a></span>)}</p>}
+                {item.related_guides.filter(isIndexableInternalHref).length > 0 && <p className="text-sm">Guías de uso: {item.related_guides.filter(isIndexableInternalHref).map((href, index) => <span key={href}>{index > 0 ? " · " : ""}<a className="underline" href={href}>{href.split("/").pop()?.replaceAll("-", " ")}</a></span>)}</p>}
               </li>
             ))}
           </ul>

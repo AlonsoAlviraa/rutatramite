@@ -63,6 +63,29 @@ export default function MetodologiaPage() {
         puedes <a className="underline" href="/contacto">avisarnos</a> indicando la página y
         la fuente oficial, sin enviar documentos personales.
       </p>
+      <h2 className="pt-4 text-2xl font-semibold">Jerarquía de fuentes y control de datos en herramientas</h2>
+      <p>
+        Cuando elaboramos comparativas, calendarios o herramientas interactivas (como el buscador de
+        descuentos y ventajas para mayores de 60 y 65 años), aplicamos tres reglas fijas de control:
+      </p>
+      <ul className="list-disc space-y-2 pl-5">
+        <li>
+          <strong>Prioridad a norma oficial y sede del operador:</strong> las cuantías, edades mínimas,
+          topes de ingresos (IPREM) y fechas de caducidad se extraen directamente del BOE, boletines
+          autonómicos, ministerios, consorcios de transporte u ordenanzas municipales publicadas.
+        </li>
+        <li>
+          <strong>Separación explícita de elementos no verificados:</strong> si una ayuda local o un
+          descuento comercial carece de tabla pública estable o varía por ayuntamiento sin referencia
+          comprobada, se excluye del resultado principal o se lista aparte en el registro de pendientes
+          de verificación.
+        </li>
+        <li>
+          <strong>Limpieza y consolidación continua:</strong> mantenemos fuera del mapa principal de
+          búsqueda las series autonómicas repetitivas o fichas incompletas para evitar contenido
+          redundante y priorizar las guías con utilidad directa verificada.
+        </li>
+      </ul>
     </PageShell>
   );
 }

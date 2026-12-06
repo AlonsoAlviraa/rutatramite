@@ -1,0 +1,3185 @@
+{
+  "generated_at": "2026-11-19T18:57:48.886735+00:00",
+  "updated_with_retries_at": "2026-11-19T19:01:57.605100+00:00",
+  "note": "Non-secret forensic evidence from GSC API + live HTTP verification + local build/deploy receipts (VPS SSH blocked by publickey requirement in ops/ci/ssh_transport.py)",
+  "gsc_sitemaps": {
+    "sc-domain:rutatramite.com": {
+      "status": 200,
+      "data": {
+        "sitemap": [
+          {
+            "path": "https://rutatramite.com/sitemap-fuertes.xml",
+            "lastSubmitted": "2026-11-17T17:41:30.101Z",
+            "isPending": false,
+            "isSitemapsIndex": false,
+            "type": "sitemap",
+            "lastDownloaded": "2026-11-17T17:41:31.548Z",
+            "warnings": "0",
+            "errors": "0",
+            "contents": [
+              {
+                "type": "web",
+                "submitted": "49",
+                "indexed": "0"
+              }
+            ]
+          },
+          {
+            "path": "https://rutatramite.com/sitemap.xml",
+            "lastSubmitted": "2026-11-17T17:41:29.733Z",
+            "isPending": false,
+            "isSitemapsIndex": false,
+            "type": "sitemap",
+            "lastDownloaded": "2026-11-17T17:41:31.127Z",
+            "warnings": "0",
+            "errors": "0",
+            "contents": [
+              {
+                "type": "web",
+                "submitted": "191",
+                "indexed": "0"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "https://rutatramite.com/": {
+      "status": 200,
+      "data": {
+        "sitemap": [
+          {
+            "path": "https://rutatramite.com/sitemap-fuertes.xml",
+            "lastSubmitted": "2026-11-17T17:41:30.101Z",
+            "isPending": false,
+            "isSitemapsIndex": false,
+            "type": "sitemap",
+            "lastDownloaded": "2026-11-17T17:41:31.548Z",
+            "warnings": "0",
+            "errors": "0",
+            "contents": [
+              {
+                "type": "web",
+                "submitted": "49",
+                "indexed": "0"
+              }
+            ]
+          },
+          {
+            "path": "https://rutatramite.com/sitemap.xml",
+            "lastSubmitted": "2026-11-17T17:41:29.733Z",
+            "isPending": false,
+            "isSitemapsIndex": false,
+            "type": "sitemap",
+            "lastDownloaded": "2026-11-17T17:41:31.127Z",
+            "warnings": "0",
+            "errors": "0",
+            "contents": [
+              {
+                "type": "web",
+                "submitted": "191",
+                "indexed": "0"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "gsc_daily_final_oct12_nov17": [
+    {
+      "keys": [
+        "2026-10-12"
+      ],
+      "clicks": 0,
+      "impressions": 71,
+      "ctr": 0,
+      "position": 30.985915492957748
+    },
+    {
+      "keys": [
+        "2026-10-13"
+      ],
+      "clicks": 0,
+      "impressions": 102,
+      "ctr": 0,
+      "position": 26.441176470588236
+    },
+    {
+      "keys": [
+        "2026-10-14"
+      ],
+      "clicks": 0,
+      "impressions": 166,
+      "ctr": 0,
+      "position": 27.259036144578314
+    },
+    {
+      "keys": [
+        "2026-10-15"
+      ],
+      "clicks": 2,
+      "impressions": 192,
+      "ctr": 0.010416666666666666,
+      "position": 21.296875
+    },
+    {
+      "keys": [
+        "2026-10-16"
+      ],
+      "clicks": 7,
+      "impressions": 170,
+      "ctr": 0.041176470588235294,
+      "position": 22.011764705882353
+    },
+    {
+      "keys": [
+        "2026-10-17"
+      ],
+      "clicks": 19,
+      "impressions": 194,
+      "ctr": 0.0979381443298969,
+      "position": 17.835051546391753
+    },
+    {
+      "keys": [
+        "2026-10-18"
+      ],
+      "clicks": 13,
+      "impressions": 205,
+      "ctr": 0.06341463414634146,
+      "position": 15.414634146341463
+    },
+    {
+      "keys": [
+        "2026-10-19"
+      ],
+      "clicks": 18,
+      "impressions": 384,
+      "ctr": 0.046875,
+      "position": 13.114583333333334
+    },
+    {
+      "keys": [
+        "2026-10-20"
+      ],
+      "clicks": 64,
+      "impressions": 1002,
+      "ctr": 0.06387225548902195,
+      "position": 8.107784431137723
+    },
+    {
+      "keys": [
+        "2026-10-21"
+      ],
+      "clicks": 106,
+      "impressions": 1667,
+      "ctr": 0.0635872825434913,
+      "position": 8.464307138572286
+    },
+    {
+      "keys": [
+        "2026-10-22"
+      ],
+      "clicks": 129,
+      "impressions": 1940,
+      "ctr": 0.06649484536082474,
+      "position": 7.892268041237114
+    },
+    {
+      "keys": [
+        "2026-10-23"
+      ],
+      "clicks": 121,
+      "impressions": 1629,
+      "ctr": 0.07427869858809086,
+      "position": 8.41988950276243
+    },
+    {
+      "keys": [
+        "2026-10-24"
+      ],
+      "clicks": 122,
+      "impressions": 1614,
+      "ctr": 0.07558859975216853,
+      "position": 7.705700123915737
+    },
+    {
+      "keys": [
+        "2026-10-25"
+      ],
+      "clicks": 146,
+      "impressions": 1825,
+      "ctr": 0.08,
+      "position": 7.6197260273972605
+    },
+    {
+      "keys": [
+        "2026-10-26"
+      ],
+      "clicks": 235,
+      "impressions": 2524,
+      "ctr": 0.09310618066561015,
+      "position": 6.955229793977813
+    },
+    {
+      "keys": [
+        "2026-10-27"
+      ],
+      "clicks": 219,
+      "impressions": 2378,
+      "ctr": 0.092094196804037,
+      "position": 6.565180824222035
+    },
+    {
+      "keys": [
+        "2026-10-28"
+      ],
+      "clicks": 0,
+      "impressions": 22,
+      "ctr": 0,
+      "position": 10.136363636363637
+    },
+    {
+      "keys": [
+        "2026-10-29"
+      ],
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 5.7
+    },
+    {
+      "keys": [
+        "2026-10-30"
+      ],
+      "clicks": 0,
+      "impressions": 0,
+      "ctr": 0,
+      "position": 0
+    },
+    {
+      "keys": [
+        "2026-10-31"
+      ],
+      "clicks": 0,
+      "impressions": 0,
+      "ctr": 0,
+      "position": 0
+    },
+    {
+      "keys": [
+        "2026-11-01"
+      ],
+      "clicks": 0,
+      "impressions": 0,
+      "ctr": 0,
+      "position": 0
+    },
+    {
+      "keys": [
+        "2026-11-02"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 2
+    },
+    {
+      "keys": [
+        "2026-11-03"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1
+    },
+    {
+      "keys": [
+        "2026-11-04"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 4
+    },
+    {
+      "keys": [
+        "2026-11-05"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 2
+    },
+    {
+      "keys": [
+        "2026-11-06"
+      ],
+      "clicks": 0,
+      "impressions": 0,
+      "ctr": 0,
+      "position": 0
+    },
+    {
+      "keys": [
+        "2026-11-07"
+      ],
+      "clicks": 0,
+      "impressions": 0,
+      "ctr": 0,
+      "position": 0
+    },
+    {
+      "keys": [
+        "2026-11-08"
+      ],
+      "clicks": 0,
+      "impressions": 0,
+      "ctr": 0,
+      "position": 0
+    },
+    {
+      "keys": [
+        "2026-11-09"
+      ],
+      "clicks": 0,
+      "impressions": 0,
+      "ctr": 0,
+      "position": 0
+    },
+    {
+      "keys": [
+        "2026-11-10"
+      ],
+      "clicks": 1,
+      "impressions": 1,
+      "ctr": 1,
+      "position": 1
+    },
+    {
+      "keys": [
+        "2026-11-11"
+      ],
+      "clicks": 0,
+      "impressions": 0,
+      "ctr": 0,
+      "position": 0
+    },
+    {
+      "keys": [
+        "2026-11-12"
+      ],
+      "clicks": 31,
+      "impressions": 47,
+      "ctr": 0.6595744680851063,
+      "position": 1.2340425531914894
+    },
+    {
+      "keys": [
+        "2026-11-13"
+      ],
+      "clicks": 13,
+      "impressions": 16,
+      "ctr": 0.8125,
+      "position": 1.375
+    },
+    {
+      "keys": [
+        "2026-11-14"
+      ],
+      "clicks": 10,
+      "impressions": 15,
+      "ctr": 0.6666666666666666,
+      "position": 1.4
+    },
+    {
+      "keys": [
+        "2026-11-15"
+      ],
+      "clicks": 6,
+      "impressions": 11,
+      "ctr": 0.5454545454545454,
+      "position": 1.3636363636363638
+    },
+    {
+      "keys": [
+        "2026-11-16"
+      ],
+      "clicks": 4,
+      "impressions": 10,
+      "ctr": 0.4,
+      "position": 1.3
+    },
+    {
+      "keys": [
+        "2026-11-17"
+      ],
+      "clicks": 3,
+      "impressions": 6,
+      "ctr": 0.5,
+      "position": 7.166666666666667
+    }
+  ],
+  "gsc_daily_all_oct25_nov19": [
+    {
+      "keys": [
+        "2026-10-25"
+      ],
+      "clicks": 146,
+      "impressions": 1825,
+      "ctr": 0.08,
+      "position": 7.6197260273972605
+    },
+    {
+      "keys": [
+        "2026-10-26"
+      ],
+      "clicks": 235,
+      "impressions": 2524,
+      "ctr": 0.09310618066561015,
+      "position": 6.955229793977813
+    },
+    {
+      "keys": [
+        "2026-10-27"
+      ],
+      "clicks": 219,
+      "impressions": 2378,
+      "ctr": 0.092094196804037,
+      "position": 6.565180824222035
+    },
+    {
+      "keys": [
+        "2026-10-28"
+      ],
+      "clicks": 0,
+      "impressions": 22,
+      "ctr": 0,
+      "position": 10.136363636363637
+    },
+    {
+      "keys": [
+        "2026-10-29"
+      ],
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 5.7
+    },
+    {
+      "keys": [
+        "2026-10-30"
+      ],
+      "clicks": 0,
+      "impressions": 0,
+      "ctr": 0,
+      "position": 0
+    },
+    {
+      "keys": [
+        "2026-10-31"
+      ],
+      "clicks": 0,
+      "impressions": 0,
+      "ctr": 0,
+      "position": 0
+    },
+    {
+      "keys": [
+        "2026-11-01"
+      ],
+      "clicks": 0,
+      "impressions": 0,
+      "ctr": 0,
+      "position": 0
+    },
+    {
+      "keys": [
+        "2026-11-02"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 2
+    },
+    {
+      "keys": [
+        "2026-11-03"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1
+    },
+    {
+      "keys": [
+        "2026-11-04"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 4
+    },
+    {
+      "keys": [
+        "2026-11-05"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 2
+    },
+    {
+      "keys": [
+        "2026-11-06"
+      ],
+      "clicks": 0,
+      "impressions": 0,
+      "ctr": 0,
+      "position": 0
+    },
+    {
+      "keys": [
+        "2026-11-07"
+      ],
+      "clicks": 0,
+      "impressions": 0,
+      "ctr": 0,
+      "position": 0
+    },
+    {
+      "keys": [
+        "2026-11-08"
+      ],
+      "clicks": 0,
+      "impressions": 0,
+      "ctr": 0,
+      "position": 0
+    },
+    {
+      "keys": [
+        "2026-11-09"
+      ],
+      "clicks": 0,
+      "impressions": 0,
+      "ctr": 0,
+      "position": 0
+    },
+    {
+      "keys": [
+        "2026-11-10"
+      ],
+      "clicks": 1,
+      "impressions": 1,
+      "ctr": 1,
+      "position": 1
+    },
+    {
+      "keys": [
+        "2026-11-11"
+      ],
+      "clicks": 0,
+      "impressions": 0,
+      "ctr": 0,
+      "position": 0
+    },
+    {
+      "keys": [
+        "2026-11-12"
+      ],
+      "clicks": 31,
+      "impressions": 47,
+      "ctr": 0.6595744680851063,
+      "position": 1.2340425531914894
+    },
+    {
+      "keys": [
+        "2026-11-13"
+      ],
+      "clicks": 13,
+      "impressions": 16,
+      "ctr": 0.8125,
+      "position": 1.375
+    },
+    {
+      "keys": [
+        "2026-11-14"
+      ],
+      "clicks": 10,
+      "impressions": 15,
+      "ctr": 0.6666666666666666,
+      "position": 1.4
+    },
+    {
+      "keys": [
+        "2026-11-15"
+      ],
+      "clicks": 6,
+      "impressions": 11,
+      "ctr": 0.5454545454545454,
+      "position": 1.3636363636363638
+    },
+    {
+      "keys": [
+        "2026-11-16"
+      ],
+      "clicks": 4,
+      "impressions": 10,
+      "ctr": 0.4,
+      "position": 1.3
+    },
+    {
+      "keys": [
+        "2026-11-17"
+      ],
+      "clicks": 3,
+      "impressions": 6,
+      "ctr": 0.5,
+      "position": 7.166666666666667
+    },
+    {
+      "keys": [
+        "2026-11-18"
+      ],
+      "clicks": 1,
+      "impressions": 4,
+      "ctr": 0.25,
+      "position": 2
+    },
+    {
+      "keys": [
+        "2026-11-19"
+      ],
+      "clicks": 1,
+      "impressions": 2,
+      "ctr": 0.5,
+      "position": 2
+    }
+  ],
+  "gsc_search_types_nov01_nov19_all": {
+    "web": [
+      {
+        "keys": [
+          "2026-11-01"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      {
+        "keys": [
+          "2026-11-02"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 2
+      },
+      {
+        "keys": [
+          "2026-11-03"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "keys": [
+          "2026-11-04"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 4
+      },
+      {
+        "keys": [
+          "2026-11-05"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 2
+      },
+      {
+        "keys": [
+          "2026-11-06"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      {
+        "keys": [
+          "2026-11-07"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      {
+        "keys": [
+          "2026-11-08"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      {
+        "keys": [
+          "2026-11-09"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      {
+        "keys": [
+          "2026-11-10"
+        ],
+        "clicks": 1,
+        "impressions": 1,
+        "ctr": 1,
+        "position": 1
+      },
+      {
+        "keys": [
+          "2026-11-11"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      {
+        "keys": [
+          "2026-11-12"
+        ],
+        "clicks": 31,
+        "impressions": 47,
+        "ctr": 0.6595744680851063,
+        "position": 1.2340425531914894
+      },
+      {
+        "keys": [
+          "2026-11-13"
+        ],
+        "clicks": 13,
+        "impressions": 16,
+        "ctr": 0.8125,
+        "position": 1.375
+      },
+      {
+        "keys": [
+          "2026-11-14"
+        ],
+        "clicks": 10,
+        "impressions": 15,
+        "ctr": 0.6666666666666666,
+        "position": 1.4
+      },
+      {
+        "keys": [
+          "2026-11-15"
+        ],
+        "clicks": 6,
+        "impressions": 11,
+        "ctr": 0.5454545454545454,
+        "position": 1.3636363636363638
+      },
+      {
+        "keys": [
+          "2026-11-16"
+        ],
+        "clicks": 4,
+        "impressions": 10,
+        "ctr": 0.4,
+        "position": 1.3
+      },
+      {
+        "keys": [
+          "2026-11-17"
+        ],
+        "clicks": 3,
+        "impressions": 6,
+        "ctr": 0.5,
+        "position": 7.166666666666667
+      },
+      {
+        "keys": [
+          "2026-11-18"
+        ],
+        "clicks": 1,
+        "impressions": 4,
+        "ctr": 0.25,
+        "position": 2
+      },
+      {
+        "keys": [
+          "2026-11-19"
+        ],
+        "clicks": 1,
+        "impressions": 2,
+        "ctr": 0.5,
+        "position": 2
+      }
+    ],
+    "image": [
+      {
+        "keys": [
+          "2026-11-01"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      {
+        "keys": [
+          "2026-11-02"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      {
+        "keys": [
+          "2026-11-03"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      {
+        "keys": [
+          "2026-11-04"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      {
+        "keys": [
+          "2026-11-05"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      {
+        "keys": [
+          "2026-11-06"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      {
+        "keys": [
+          "2026-11-07"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      {
+        "keys": [
+          "2026-11-08"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      {
+        "keys": [
+          "2026-11-09"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      {
+        "keys": [
+          "2026-11-10"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      {
+        "keys": [
+          "2026-11-11"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      {
+        "keys": [
+          "2026-11-12"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "keys": [
+          "2026-11-13"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      {
+        "keys": [
+          "2026-11-14"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      {
+        "keys": [
+          "2026-11-15"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      {
+        "keys": [
+          "2026-11-16"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      {
+        "keys": [
+          "2026-11-17"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      {
+        "keys": [
+          "2026-11-18"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      {
+        "keys": [
+          "2026-11-19"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      }
+    ],
+    "video": [
+      {
+        "keys": [
+          "2026-11-01"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      {
+        "keys": [
+          "2026-11-02"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      {
+        "keys": [
+          "2026-11-03"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      {
+        "keys": [
+          "2026-11-04"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      {
+        "keys": [
+          "2026-11-05"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      {
+        "keys": [
+          "2026-11-06"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      {
+        "keys": [
+          "2026-11-07"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      {
+        "keys": [
+          "2026-11-08"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      {
+        "keys": [
+          "2026-11-09"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      {
+        "keys": [
+          "2026-11-10"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      {
+        "keys": [
+          "2026-11-11"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      {
+        "keys": [
+          "2026-11-12"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      {
+        "keys": [
+          "2026-11-13"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      {
+        "keys": [
+          "2026-11-14"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      {
+        "keys": [
+          "2026-11-15"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      {
+        "keys": [
+          "2026-11-16"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      {
+        "keys": [
+          "2026-11-17"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      {
+        "keys": [
+          "2026-11-18"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      {
+        "keys": [
+          "2026-11-19"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      }
+    ],
+    "news": [
+      {
+        "keys": [
+          "2026-11-01"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      {
+        "keys": [
+          "2026-11-02"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      {
+        "keys": [
+          "2026-11-03"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      {
+        "keys": [
+          "2026-11-04"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      {
+        "keys": [
+          "2026-11-05"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      {
+        "keys": [
+          "2026-11-06"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      {
+        "keys": [
+          "2026-11-07"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      {
+        "keys": [
+          "2026-11-08"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      {
+        "keys": [
+          "2026-11-09"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      {
+        "keys": [
+          "2026-11-10"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      {
+        "keys": [
+          "2026-11-11"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      {
+        "keys": [
+          "2026-11-12"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      {
+        "keys": [
+          "2026-11-13"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      {
+        "keys": [
+          "2026-11-14"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      {
+        "keys": [
+          "2026-11-15"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      {
+        "keys": [
+          "2026-11-16"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      {
+        "keys": [
+          "2026-11-17"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      {
+        "keys": [
+          "2026-11-18"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      {
+        "keys": [
+          "2026-11-19"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      }
+    ],
+    "discover": [
+      {
+        "keys": [
+          "2026-11-01"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0
+      },
+      {
+        "keys": [
+          "2026-11-02"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0
+      },
+      {
+        "keys": [
+          "2026-11-03"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0
+      },
+      {
+        "keys": [
+          "2026-11-04"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0
+      },
+      {
+        "keys": [
+          "2026-11-05"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0
+      },
+      {
+        "keys": [
+          "2026-11-06"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0
+      },
+      {
+        "keys": [
+          "2026-11-07"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0
+      },
+      {
+        "keys": [
+          "2026-11-08"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0
+      },
+      {
+        "keys": [
+          "2026-11-09"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0
+      },
+      {
+        "keys": [
+          "2026-11-10"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0
+      },
+      {
+        "keys": [
+          "2026-11-11"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0
+      },
+      {
+        "keys": [
+          "2026-11-12"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0
+      },
+      {
+        "keys": [
+          "2026-11-13"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0
+      },
+      {
+        "keys": [
+          "2026-11-14"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0
+      },
+      {
+        "keys": [
+          "2026-11-15"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0
+      },
+      {
+        "keys": [
+          "2026-11-16"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0
+      },
+      {
+        "keys": [
+          "2026-11-17"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0
+      },
+      {
+        "keys": [
+          "2026-11-18"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0
+      },
+      {
+        "keys": [
+          "2026-11-19"
+        ],
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0
+      }
+    ]
+  },
+  "gsc_recent_date_page_nov10_nov19_all": [
+    {
+      "keys": [
+        "2026-11-12",
+        "https://rutatramite.com/"
+      ],
+      "clicks": 30,
+      "impressions": 47,
+      "ctr": 0.6382978723404256,
+      "position": 1.2340425531914894
+    },
+    {
+      "keys": [
+        "2026-11-13",
+        "https://rutatramite.com/"
+      ],
+      "clicks": 13,
+      "impressions": 16,
+      "ctr": 0.8125,
+      "position": 1.375
+    },
+    {
+      "keys": [
+        "2026-11-14",
+        "https://rutatramite.com/"
+      ],
+      "clicks": 10,
+      "impressions": 15,
+      "ctr": 0.6666666666666666,
+      "position": 1.4
+    },
+    {
+      "keys": [
+        "2026-11-15",
+        "https://rutatramite.com/"
+      ],
+      "clicks": 6,
+      "impressions": 11,
+      "ctr": 0.5454545454545454,
+      "position": 1.3636363636363638
+    },
+    {
+      "keys": [
+        "2026-11-16",
+        "https://rutatramite.com/"
+      ],
+      "clicks": 4,
+      "impressions": 10,
+      "ctr": 0.4,
+      "position": 1.3
+    },
+    {
+      "keys": [
+        "2026-11-17",
+        "https://rutatramite.com/"
+      ],
+      "clicks": 3,
+      "impressions": 6,
+      "ctr": 0.5,
+      "position": 7.166666666666667
+    },
+    {
+      "keys": [
+        "2026-11-10",
+        "https://rutatramite.com/"
+      ],
+      "clicks": 1,
+      "impressions": 1,
+      "ctr": 1,
+      "position": 1
+    },
+    {
+      "keys": [
+        "2026-11-12",
+        "https://rutatramite.com/pasaporte"
+      ],
+      "clicks": 1,
+      "impressions": 19,
+      "ctr": 0.05263157894736842,
+      "position": 2.1578947368421053
+    },
+    {
+      "keys": [
+        "2026-11-18",
+        "https://rutatramite.com/"
+      ],
+      "clicks": 1,
+      "impressions": 4,
+      "ctr": 0.25,
+      "position": 2
+    },
+    {
+      "keys": [
+        "2026-11-19",
+        "https://rutatramite.com/"
+      ],
+      "clicks": 1,
+      "impressions": 2,
+      "ctr": 0.5,
+      "position": 2
+    },
+    {
+      "keys": [
+        "2026-11-10",
+        "https://rutatramite.com/empadronarse/comunidad-de-madrid"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1
+    },
+    {
+      "keys": [
+        "2026-11-10",
+        "https://rutatramite.com/pasaporte"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1
+    },
+    {
+      "keys": [
+        "2026-11-12",
+        "https://rutatramite.com/empadronarse/comunidad-de-madrid"
+      ],
+      "clicks": 0,
+      "impressions": 21,
+      "ctr": 0,
+      "position": 3.238095238095238
+    },
+    {
+      "keys": [
+        "2026-11-13",
+        "https://rutatramite.com/empadronarse/comunidad-de-madrid"
+      ],
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 3.1666666666666665
+    },
+    {
+      "keys": [
+        "2026-11-13",
+        "https://rutatramite.com/pasaporte"
+      ],
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 2
+    },
+    {
+      "keys": [
+        "2026-11-14",
+        "https://rutatramite.com/empadronarse/comunidad-de-madrid"
+      ],
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 3
+    },
+    {
+      "keys": [
+        "2026-11-14",
+        "https://rutatramite.com/pasaporte"
+      ],
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 2
+    },
+    {
+      "keys": [
+        "2026-11-15",
+        "https://rutatramite.com/empadronarse/comunidad-de-madrid"
+      ],
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 3
+    },
+    {
+      "keys": [
+        "2026-11-15",
+        "https://rutatramite.com/pasaporte"
+      ],
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 2
+    },
+    {
+      "keys": [
+        "2026-11-16",
+        "https://rutatramite.com/empadronarse/comunidad-de-madrid"
+      ],
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 2.833333333333333
+    },
+    {
+      "keys": [
+        "2026-11-16",
+        "https://rutatramite.com/pasaporte"
+      ],
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 2.166666666666667
+    },
+    {
+      "keys": [
+        "2026-11-17",
+        "https://rutatramite.com/empadronarse/comunidad-de-madrid"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 3
+    },
+    {
+      "keys": [
+        "2026-11-17",
+        "https://rutatramite.com/pasaporte"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 2
+    },
+    {
+      "keys": [
+        "2026-11-18",
+        "https://rutatramite.com/empadronarse/comunidad-de-madrid"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 3.5
+    },
+    {
+      "keys": [
+        "2026-11-18",
+        "https://rutatramite.com/pasaporte"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 2
+    }
+  ],
+  "gsc_recent_date_query_nov10_nov19_all": [
+    {
+      "keys": [
+        "2026-11-12",
+        "rutatramite"
+      ],
+      "clicks": 6,
+      "impressions": 9,
+      "ctr": 0.6666666666666666,
+      "position": 1.3333333333333333
+    },
+    {
+      "keys": [
+        "2026-11-13",
+        "rutatramite"
+      ],
+      "clicks": 5,
+      "impressions": 5,
+      "ctr": 1,
+      "position": 1.2
+    },
+    {
+      "keys": [
+        "2026-11-14",
+        "rutatramite"
+      ],
+      "clicks": 4,
+      "impressions": 5,
+      "ctr": 0.8,
+      "position": 1.6
+    },
+    {
+      "keys": [
+        "2026-11-14",
+        "rutatramite.com"
+      ],
+      "clicks": 4,
+      "impressions": 5,
+      "ctr": 0.8,
+      "position": 1
+    },
+    {
+      "keys": [
+        "2026-11-15",
+        "rutatramite.com"
+      ],
+      "clicks": 4,
+      "impressions": 4,
+      "ctr": 1,
+      "position": 1
+    },
+    {
+      "keys": [
+        "2026-11-16",
+        "rutatramite.com"
+      ],
+      "clicks": 2,
+      "impressions": 6,
+      "ctr": 0.3333333333333333,
+      "position": 1
+    },
+    {
+      "keys": [
+        "2026-11-15",
+        "rutatramite"
+      ],
+      "clicks": 1,
+      "impressions": 2,
+      "ctr": 0.5,
+      "position": 1.5
+    },
+    {
+      "keys": [
+        "2026-11-16",
+        "rutatramite"
+      ],
+      "clicks": 1,
+      "impressions": 2,
+      "ctr": 0.5,
+      "position": 2.5
+    },
+    {
+      "keys": [
+        "2026-11-17",
+        "rutatramite"
+      ],
+      "clicks": 1,
+      "impressions": 1,
+      "ctr": 1,
+      "position": 1
+    },
+    {
+      "keys": [
+        "2026-11-17",
+        "rutatramite.com"
+      ],
+      "clicks": 1,
+      "impressions": 1,
+      "ctr": 1,
+      "position": 1
+    },
+    {
+      "keys": [
+        "2026-11-18",
+        "rutatramite.com"
+      ],
+      "clicks": 1,
+      "impressions": 2,
+      "ctr": 0.5,
+      "position": 1
+    },
+    {
+      "keys": [
+        "2026-11-19",
+        "rutatramite"
+      ],
+      "clicks": 1,
+      "impressions": 1,
+      "ctr": 1,
+      "position": 2
+    },
+    {
+      "keys": [
+        "2026-11-17",
+        "solicitud pasaporte"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 36
+    },
+    {
+      "keys": [
+        "2026-11-18",
+        "rutatramite"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 3
+    },
+    {
+      "keys": [
+        "2026-11-19",
+        "ruta tramite"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 2
+    }
+  ],
+  "gsc_post_fix_pages_nov15_nov19_all": [
+    {
+      "keys": [
+        "https://rutatramite.com/"
+      ],
+      "clicks": 15,
+      "impressions": 33,
+      "ctr": 0.45454545454545453,
+      "position": 2.515151515151515
+    },
+    {
+      "keys": [
+        "https://rutatramite.com/empadronarse/comunidad-de-madrid"
+      ],
+      "clicks": 0,
+      "impressions": 14,
+      "ctr": 0,
+      "position": 3
+    },
+    {
+      "keys": [
+        "https://rutatramite.com/pasaporte"
+      ],
+      "clicks": 0,
+      "impressions": 14,
+      "ctr": 0,
+      "position": 2.071428571428571
+    }
+  ],
+  "gsc_post_fix_queries_nov15_nov19_all": [
+    {
+      "keys": [
+        "rutatramite.com"
+      ],
+      "clicks": 8,
+      "impressions": 13,
+      "ctr": 0.6153846153846154,
+      "position": 1
+    },
+    {
+      "keys": [
+        "rutatramite"
+      ],
+      "clicks": 4,
+      "impressions": 8,
+      "ctr": 0.5,
+      "position": 2.125
+    },
+    {
+      "keys": [
+        "ruta tramite"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 2
+    },
+    {
+      "keys": [
+        "solicitud pasaporte"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 36
+    }
+  ],
+  "gsc_post_oct28_pages_all": [
+    {
+      "keys": [
+        "https://rutatramite.com/"
+      ],
+      "clicks": 69,
+      "impressions": 114,
+      "ctr": 0.6052631578947368,
+      "position": 1.6491228070175439
+    },
+    {
+      "keys": [
+        "https://rutatramite.com/pasaporte"
+      ],
+      "clicks": 1,
+      "impressions": 45,
+      "ctr": 0.022222222222222223,
+      "position": 2.0666666666666664
+    },
+    {
+      "keys": [
+        "https://rutatramite.com/becas"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 80
+    },
+    {
+      "keys": [
+        "https://rutatramite.com/dni"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 8
+    },
+    {
+      "keys": [
+        "https://rutatramite.com/elecciones"
+      ],
+      "clicks": 0,
+      "impressions": 16,
+      "ctr": 0,
+      "position": 7.125
+    },
+    {
+      "keys": [
+        "https://rutatramite.com/elecciones/ficha-tecnica-encuesta"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 10
+    },
+    {
+      "keys": [
+        "https://rutatramite.com/elecciones/mapa-voto-util-29n"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 2
+    },
+    {
+      "keys": [
+        "https://rutatramite.com/elecciones/mesa-electoral-examen-estudiante"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 6
+    },
+    {
+      "keys": [
+        "https://rutatramite.com/elecciones/mesa-electoral-hijos-pequenos"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 8
+    },
+    {
+      "keys": [
+        "https://rutatramite.com/elecciones/programas-electorales-29n"
+      ],
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 4.5
+    },
+    {
+      "keys": [
+        "https://rutatramite.com/elecciones/promesas/que-propone-cada-partido-instituciones-y-gasto-publico"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1
+    },
+    {
+      "keys": [
+        "https://rutatramite.com/elecciones/que-pasa-si-no-voto"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 3
+    },
+    {
+      "keys": [
+        "https://rutatramite.com/elecciones/tarjeta-censal-cuando-llega"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 8
+    },
+    {
+      "keys": [
+        "https://rutatramite.com/empadronarse/comunidad-de-madrid"
+      ],
+      "clicks": 0,
+      "impressions": 47,
+      "ctr": 0,
+      "position": 3.0851063829787235
+    },
+    {
+      "keys": [
+        "https://rutatramite.com/trabajo/fondo-garantia-pago-alimentos-300-euros"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 8
+    },
+    {
+      "keys": [
+        "https://rutatramite.com/trabajo/pension-viudedad-pareja-de-hecho-con-hijos"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 5
+    },
+    {
+      "keys": [
+        "https://rutatramite.com/trabajo/revalorizacion-pensiones-2026"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 3
+    },
+    {
+      "keys": [
+        "https://rutatramite.com/trabajo/vida-laboral"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 3
+    }
+  ],
+  "gsc_inspections_49_urls": {
+    "https://rutatramite.com/": {
+      "verdict": "PASS",
+      "coverageState": "Enviada e indexada",
+      "robotsTxtState": "ALLOWED",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-11-18T13:17:32Z",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://rutatramite.com/",
+      "userCanonical": "https://rutatramite.com/",
+      "referringUrls": [
+        "http://rutatramite.com/"
+      ],
+      "crawledAs": "MOBILE",
+      "richVerdict": null
+    },
+    "https://rutatramite.com/pasaporte": {
+      "verdict": "PASS",
+      "coverageState": "Enviada e indexada",
+      "robotsTxtState": "ALLOWED",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-09-12T07:56:21Z",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://rutatramite.com/pasaporte",
+      "userCanonical": "https://rutatramite.com/pasaporte",
+      "referringUrls": null,
+      "crawledAs": "MOBILE",
+      "richVerdict": "PASS"
+    },
+    "https://rutatramite.com/elecciones": {
+      "verdict": "NEUTRAL",
+      "coverageState": "Rastreada: actualmente sin indexar",
+      "robotsTxtState": "ALLOWED",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-11-15T10:39:44Z",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://rutatramite.com/elecciones",
+      "userCanonical": "https://rutatramite.com/elecciones",
+      "referringUrls": null,
+      "crawledAs": "MOBILE",
+      "richVerdict": null
+    },
+    "https://rutatramite.com/elecciones/tarjeta-censal-cuando-llega": {
+      "verdict": "NEUTRAL",
+      "coverageState": "Rastreada: actualmente sin indexar",
+      "robotsTxtState": "ALLOWED",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-11-16T18:39:59Z",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://rutatramite.com/elecciones/tarjeta-censal-cuando-llega",
+      "userCanonical": "https://rutatramite.com/elecciones/tarjeta-censal-cuando-llega",
+      "referringUrls": null,
+      "crawledAs": "MOBILE",
+      "richVerdict": null
+    },
+    "https://rutatramite.com/elecciones/que-pasa-si-no-voto": {
+      "verdict": "NEUTRAL",
+      "coverageState": "Rastreada: actualmente sin indexar",
+      "robotsTxtState": "ALLOWED",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-11-16T18:42:01Z",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://rutatramite.com/elecciones/que-pasa-si-no-voto",
+      "userCanonical": "https://rutatramite.com/elecciones/que-pasa-si-no-voto",
+      "referringUrls": null,
+      "crawledAs": "MOBILE",
+      "richVerdict": null
+    },
+    "https://rutatramite.com/elecciones/programas-electorales-29n": {
+      "verdict": "NEUTRAL",
+      "coverageState": "Rastreada: actualmente sin indexar",
+      "robotsTxtState": "ALLOWED",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-11-16T18:44:03Z",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://rutatramite.com/elecciones/programas-electorales-29n",
+      "userCanonical": "https://rutatramite.com/elecciones/programas-electorales-29n",
+      "referringUrls": null,
+      "crawledAs": "MOBILE",
+      "richVerdict": null
+    },
+    "https://rutatramite.com/elecciones/cuando-habra-gobierno-29n": {
+      "verdict": "NEUTRAL",
+      "coverageState": "Rastreada: actualmente sin indexar",
+      "robotsTxtState": "ALLOWED",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-11-18T22:31:15Z",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://rutatramite.com/elecciones/cuando-habra-gobierno-29n",
+      "userCanonical": "https://rutatramite.com/elecciones/cuando-habra-gobierno-29n",
+      "referringUrls": null,
+      "crawledAs": "MOBILE",
+      "richVerdict": null
+    },
+    "https://rutatramite.com/elecciones/quiere-vox-quitar-las-pensiones": {
+      "verdict": "NEUTRAL",
+      "coverageState": "Rastreada: actualmente sin indexar",
+      "robotsTxtState": "ALLOWED",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-11-17T08:07:27Z",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://rutatramite.com/elecciones/quiere-vox-quitar-las-pensiones",
+      "userCanonical": "https://rutatramite.com/elecciones/quiere-vox-quitar-las-pensiones",
+      "referringUrls": [
+        "https://rutatramite.com/sitemaps/elecciones.xml"
+      ],
+      "crawledAs": "MOBILE",
+      "richVerdict": null
+    },
+    "https://rutatramite.com/elecciones/mesa-electoral-vivo-fuera": {
+      "verdict": "NEUTRAL",
+      "coverageState": "Rastreada: actualmente sin indexar",
+      "robotsTxtState": "ALLOWED",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-10-25T04:21:50Z",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://rutatramite.com/elecciones/mesa-electoral-vivo-fuera",
+      "userCanonical": "https://rutatramite.com/elecciones/mesa-electoral-vivo-fuera",
+      "referringUrls": [
+        "https://rutatramite.com/sitemaps/elecciones.xml"
+      ],
+      "crawledAs": "MOBILE",
+      "richVerdict": null
+    },
+    "https://rutatramite.com/elecciones/voluntario-mesa-electoral": {
+      "verdict": "NEUTRAL",
+      "coverageState": "Rastreada: actualmente sin indexar",
+      "robotsTxtState": "ALLOWED",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-10-25T07:20:37Z",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://rutatramite.com/elecciones/voluntario-mesa-electoral",
+      "userCanonical": "https://rutatramite.com/elecciones/voluntario-mesa-electoral",
+      "referringUrls": [
+        "https://rutatramite.com/"
+      ],
+      "crawledAs": "MOBILE",
+      "richVerdict": null
+    },
+    "https://rutatramite.com/elecciones/mapa-voto-util-29n": {
+      "verdict": "NEUTRAL",
+      "coverageState": "Rastreada: actualmente sin indexar",
+      "robotsTxtState": "ALLOWED",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-10-25T20:58:41Z",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://rutatramite.com/elecciones/mapa-voto-util-29n",
+      "userCanonical": "https://rutatramite.com/elecciones/mapa-voto-util-29n",
+      "referringUrls": null,
+      "crawledAs": "MOBILE",
+      "richVerdict": null
+    },
+    "https://rutatramite.com/elecciones/papeleta-rota-voto-nulo": {
+      "verdict": "NEUTRAL",
+      "coverageState": "Rastreada: actualmente sin indexar",
+      "robotsTxtState": "ALLOWED",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-10-19T21:18:54Z",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://rutatramite.com/elecciones/papeleta-rota-voto-nulo",
+      "userCanonical": "https://rutatramite.com/elecciones/papeleta-rota-voto-nulo",
+      "referringUrls": null,
+      "crawledAs": "MOBILE",
+      "richVerdict": null
+    },
+    "https://rutatramite.com/elecciones/quiere-el-pp-quitar-las-pensiones": {
+      "verdict": "NEUTRAL",
+      "coverageState": "Rastreada: actualmente sin indexar",
+      "robotsTxtState": "ALLOWED",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-10-25T15:58:19Z",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://rutatramite.com/elecciones/quiere-el-pp-quitar-las-pensiones",
+      "userCanonical": "https://rutatramite.com/elecciones/quiere-el-pp-quitar-las-pensiones",
+      "referringUrls": null,
+      "crawledAs": "MOBILE",
+      "richVerdict": null
+    },
+    "https://rutatramite.com/elecciones/notificacion-mesa-electoral-que-hacer": {
+      "verdict": "NEUTRAL",
+      "coverageState": "Rastreada: actualmente sin indexar",
+      "robotsTxtState": "ALLOWED",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-10-25T04:50:34Z",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://rutatramite.com/elecciones/notificacion-mesa-electoral-que-hacer",
+      "userCanonical": "https://rutatramite.com/elecciones/notificacion-mesa-electoral-que-hacer",
+      "referringUrls": [
+        "https://rutatramite.com/sitemaps/elecciones.xml"
+      ],
+      "crawledAs": "MOBILE",
+      "richVerdict": null
+    },
+    "https://rutatramite.com/elecciones/voto-nulo-ejemplos": {
+      "verdict": "NEUTRAL",
+      "coverageState": "Rastreada: actualmente sin indexar",
+      "robotsTxtState": "ALLOWED",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-10-19T21:59:51Z",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://rutatramite.com/elecciones/voto-nulo-ejemplos",
+      "userCanonical": "https://rutatramite.com/elecciones/voto-nulo-ejemplos",
+      "referringUrls": null,
+      "crawledAs": "MOBILE",
+      "richVerdict": null
+    },
+    "https://rutatramite.com/elecciones/a-quien-beneficia-el-voto-en-blanco": {
+      "verdict": "NEUTRAL",
+      "coverageState": "Rastreada: actualmente sin indexar",
+      "robotsTxtState": "ALLOWED",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-10-20T21:19:58Z",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://rutatramite.com/elecciones/a-quien-beneficia-el-voto-en-blanco",
+      "userCanonical": "https://rutatramite.com/elecciones/a-quien-beneficia-el-voto-en-blanco",
+      "referringUrls": null,
+      "crawledAs": "MOBILE",
+      "richVerdict": null
+    },
+    "https://rutatramite.com/elecciones/sorteo-mesa-electoral-29n": {
+      "verdict": "NEUTRAL",
+      "coverageState": "Rastreada: actualmente sin indexar",
+      "robotsTxtState": "ALLOWED",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-10-19T20:55:32Z",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://rutatramite.com/elecciones/sorteo-mesa-electoral-29n",
+      "userCanonical": "https://rutatramite.com/elecciones/sorteo-mesa-electoral-29n",
+      "referringUrls": null,
+      "crawledAs": "MOBILE",
+      "richVerdict": null
+    },
+    "https://rutatramite.com/elecciones/candidaturas-29n-boe": {
+      "verdict": "NEUTRAL",
+      "coverageState": "Rastreada: actualmente sin indexar",
+      "robotsTxtState": "ALLOWED",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-10-19T21:52:41Z",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://rutatramite.com/elecciones/candidaturas-29n-boe",
+      "userCanonical": "https://rutatramite.com/elecciones/candidaturas-29n-boe",
+      "referringUrls": null,
+      "crawledAs": "MOBILE",
+      "richVerdict": null
+    },
+    "https://rutatramite.com/elecciones/objeto-en-el-sobre-de-votacion": {
+      "verdict": "NEUTRAL",
+      "coverageState": "Rastreada: actualmente sin indexar",
+      "robotsTxtState": "ALLOWED",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-10-19T23:48:55Z",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://rutatramite.com/elecciones/objeto-en-el-sobre-de-votacion",
+      "userCanonical": "https://rutatramite.com/elecciones/objeto-en-el-sobre-de-votacion",
+      "referringUrls": null,
+      "crawledAs": "MOBILE",
+      "richVerdict": null
+    },
+    "https://rutatramite.com/elecciones/quiere-algun-partido-quitar-las-pensiones": {
+      "verdict": "NEUTRAL",
+      "coverageState": "Rastreada: actualmente sin indexar",
+      "robotsTxtState": "ALLOWED",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-10-25T05:23:48Z",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://rutatramite.com/elecciones/quiere-algun-partido-quitar-las-pensiones",
+      "userCanonical": "https://rutatramite.com/elecciones/quiere-algun-partido-quitar-las-pensiones",
+      "referringUrls": [
+        "https://rutatramite.com/sitemaps/elecciones.xml"
+      ],
+      "crawledAs": "MOBILE",
+      "richVerdict": null
+    },
+    "https://rutatramite.com/elecciones/escribir-en-la-papeleta": {
+      "verdict": "NEUTRAL",
+      "coverageState": "Rastreada: actualmente sin indexar",
+      "robotsTxtState": "ALLOWED",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-10-19T22:14:07Z",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://rutatramite.com/elecciones/escribir-en-la-papeleta",
+      "userCanonical": "https://rutatramite.com/elecciones/escribir-en-la-papeleta",
+      "referringUrls": null,
+      "crawledAs": "MOBILE",
+      "richVerdict": null
+    },
+    "https://rutatramite.com/elecciones/mesa-electoral-cuidado-familiar-dependiente": {
+      "verdict": "NEUTRAL",
+      "coverageState": "Rastreada: actualmente sin indexar",
+      "robotsTxtState": "ALLOWED",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-10-25T04:50:35Z",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://rutatramite.com/elecciones/mesa-electoral-cuidado-familiar-dependiente",
+      "userCanonical": "https://rutatramite.com/elecciones/mesa-electoral-cuidado-familiar-dependiente",
+      "referringUrls": [
+        "https://rutatramite.com/sitemaps/elecciones.xml"
+      ],
+      "crawledAs": "MOBILE",
+      "richVerdict": null
+    },
+    "https://rutatramite.com/elecciones/resultados-y-escrutinio": {
+      "verdict": "NEUTRAL",
+      "coverageState": "Rastreada: actualmente sin indexar",
+      "robotsTxtState": "ALLOWED",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-10-25T22:13:41Z",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://rutatramite.com/elecciones/resultados-y-escrutinio",
+      "userCanonical": "https://rutatramite.com/elecciones/resultados-y-escrutinio",
+      "referringUrls": null,
+      "crawledAs": "MOBILE",
+      "richVerdict": null
+    },
+    "https://rutatramite.com/empadronarse": {
+      "verdict": "NEUTRAL",
+      "coverageState": "Rastreada: actualmente sin indexar",
+      "robotsTxtState": "ALLOWED",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-11-17T19:11:08Z",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://rutatramite.com/empadronarse",
+      "userCanonical": "https://rutatramite.com/empadronarse",
+      "referringUrls": null,
+      "crawledAs": "MOBILE",
+      "richVerdict": null
+    },
+    "https://rutatramite.com/empadronarse/comunidad-de-madrid": {
+      "verdict": "PASS",
+      "coverageState": "Enviada e indexada",
+      "robotsTxtState": "ALLOWED",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-09-12T07:52:20Z",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://rutatramite.com/empadronarse/comunidad-de-madrid",
+      "userCanonical": "https://rutatramite.com/empadronarse/comunidad-de-madrid",
+      "referringUrls": null,
+      "crawledAs": "MOBILE",
+      "richVerdict": "PASS"
+    },
+    "https://rutatramite.com/empadronarse/comunidad-de-madrid/madrid/madrid": {
+      "verdict": "NEUTRAL",
+      "coverageState": "Google no reconoce esta URL",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "lastCrawlTime": null,
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "googleCanonical": null,
+      "userCanonical": null,
+      "referringUrls": null,
+      "crawledAs": null,
+      "richVerdict": null
+    },
+    "https://rutatramite.com/dni": {
+      "verdict": "NEUTRAL",
+      "coverageState": "Rastreada: actualmente sin indexar",
+      "robotsTxtState": "ALLOWED",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-11-17T19:07:07Z",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://rutatramite.com/dni",
+      "userCanonical": "https://rutatramite.com/dni",
+      "referringUrls": [
+        "https://rutatramite.com/empadronarse/comunidad-valenciana/alicante/denia",
+        "http://rutatramite.com/"
+      ],
+      "crawledAs": "MOBILE",
+      "richVerdict": null
+    },
+    "https://rutatramite.com/becas": {
+      "verdict": "NEUTRAL",
+      "coverageState": "Rastreada: actualmente sin indexar",
+      "robotsTxtState": "ALLOWED",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-11-17T19:13:08Z",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://rutatramite.com/becas",
+      "userCanonical": "https://rutatramite.com/becas",
+      "referringUrls": [
+        "https://rutatramite.com/",
+        "https://rutatramite.com/empadronarse/andalucia/almeria/vicar"
+      ],
+      "crawledAs": "MOBILE",
+      "richVerdict": null
+    },
+    "https://rutatramite.com/becas/mec": {
+      "verdict": "NEUTRAL",
+      "coverageState": "Google no reconoce esta URL",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "lastCrawlTime": null,
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "googleCanonical": null,
+      "userCanonical": null,
+      "referringUrls": null,
+      "crawledAs": null,
+      "richVerdict": null
+    },
+    "https://rutatramite.com/extranjeria": {
+      "verdict": "NEUTRAL",
+      "coverageState": "Rastreada: actualmente sin indexar",
+      "robotsTxtState": "ALLOWED",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-11-03T20:19:57Z",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://rutatramite.com/extranjeria",
+      "userCanonical": "https://rutatramite.com/extranjeria",
+      "referringUrls": [
+        "https://rutatramite.com/empadronarse/andalucia/granada/salobrena"
+      ],
+      "crawledAs": "MOBILE",
+      "richVerdict": null
+    },
+    "https://rutatramite.com/alquiler": {
+      "verdict": "NEUTRAL",
+      "coverageState": "Rastreada: actualmente sin indexar",
+      "robotsTxtState": "ALLOWED",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-11-17T19:13:08Z",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://rutatramite.com/alquiler",
+      "userCanonical": "https://rutatramite.com/alquiler",
+      "referringUrls": null,
+      "crawledAs": "MOBILE",
+      "richVerdict": null
+    },
+    "https://rutatramite.com/trabajo": {
+      "verdict": "NEUTRAL",
+      "coverageState": "Rastreada: actualmente sin indexar",
+      "robotsTxtState": "ALLOWED",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-11-17T19:13:09Z",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://rutatramite.com/trabajo",
+      "userCanonical": "https://rutatramite.com/trabajo",
+      "referringUrls": null,
+      "crawledAs": "MOBILE",
+      "richVerdict": null
+    },
+    "https://rutatramite.com/trabajo/vida-laboral": {
+      "verdict": "NEUTRAL",
+      "coverageState": "Rastreada: actualmente sin indexar",
+      "robotsTxtState": "ALLOWED",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-11-04T00:33:26Z",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://rutatramite.com/trabajo/vida-laboral",
+      "userCanonical": "https://rutatramite.com/trabajo/vida-laboral",
+      "referringUrls": null,
+      "crawledAs": "MOBILE",
+      "richVerdict": null
+    },
+    "https://rutatramite.com/trabajo/revalorizacion-pensiones-2026": {
+      "verdict": "NEUTRAL",
+      "coverageState": "Rastreada: actualmente sin indexar",
+      "robotsTxtState": "ALLOWED",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-11-15T23:03:34Z",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://rutatramite.com/trabajo/revalorizacion-pensiones-2026",
+      "userCanonical": "https://rutatramite.com/trabajo/revalorizacion-pensiones-2026",
+      "referringUrls": [
+        "https://rutatramite.com/sitemaps/trabajo.xml"
+      ],
+      "crawledAs": "MOBILE",
+      "richVerdict": null
+    },
+    "https://rutatramite.com/ayudas": {
+      "verdict": "NEUTRAL",
+      "coverageState": "Google no reconoce esta URL",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "lastCrawlTime": null,
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "googleCanonical": null,
+      "userCanonical": null,
+      "referringUrls": null,
+      "crawledAs": null,
+      "richVerdict": null
+    },
+    "https://rutatramite.com/quienes-somos": {
+      "verdict": "NEUTRAL",
+      "coverageState": "Rastreada: actualmente sin indexar",
+      "robotsTxtState": "ALLOWED",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-11-18T19:03:39Z",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://rutatramite.com/quienes-somos",
+      "userCanonical": "https://rutatramite.com/quienes-somos",
+      "referringUrls": [
+        "https://rutatramite.com/trabajo/pension-viudedad-pareja-de-hecho-con-hijos"
+      ],
+      "crawledAs": "MOBILE",
+      "richVerdict": null
+    },
+    "https://rutatramite.com/metodologia": {
+      "verdict": "NEUTRAL",
+      "coverageState": "Google no reconoce esta URL",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "lastCrawlTime": null,
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "googleCanonical": null,
+      "userCanonical": null,
+      "referringUrls": null,
+      "crawledAs": null,
+      "richVerdict": null
+    },
+    "https://rutatramite.com/fuentes": {
+      "verdict": "NEUTRAL",
+      "coverageState": "Rastreada: actualmente sin indexar",
+      "robotsTxtState": "ALLOWED",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-10-25T03:06:50Z",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://rutatramite.com/fuentes",
+      "userCanonical": "https://rutatramite.com/fuentes",
+      "referringUrls": [
+        "https://rutatramite.com/",
+        "https://rutatramite.com/empadronarse/andalucia/granada/salobrena",
+        "https://rutatramite.com/empadronarse/comunidad-valenciana/alicante/denia"
+      ],
+      "crawledAs": "MOBILE",
+      "richVerdict": null
+    },
+    "https://rutatramite.com/mayores/descuentos": {
+      "verdict": "NEUTRAL",
+      "coverageState": "Rastreada: actualmente sin indexar",
+      "robotsTxtState": "ALLOWED",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-11-16T18:29:59Z",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://rutatramite.com/mayores/descuentos",
+      "userCanonical": "https://rutatramite.com/mayores/descuentos",
+      "referringUrls": null,
+      "crawledAs": "MOBILE",
+      "richVerdict": null
+    },
+    "https://rutatramite.com/mayores/descuentos/tarjeta-dorada-renfe": {
+      "verdict": "NEUTRAL",
+      "coverageState": "Rastreada: actualmente sin indexar",
+      "robotsTxtState": "ALLOWED",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-11-16T18:32:02Z",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://rutatramite.com/mayores/descuentos/tarjeta-dorada-renfe",
+      "userCanonical": "https://rutatramite.com/mayores/descuentos/tarjeta-dorada-renfe",
+      "referringUrls": null,
+      "crawledAs": "MOBILE",
+      "richVerdict": null
+    },
+    "https://rutatramite.com/mayores/descuentos/bono-social-electrico-pensionistas": {
+      "verdict": "NEUTRAL",
+      "coverageState": "Rastreada: actualmente sin indexar",
+      "robotsTxtState": "ALLOWED",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-11-16T18:32:01Z",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://rutatramite.com/mayores/descuentos/bono-social-electrico-pensionistas",
+      "userCanonical": "https://rutatramite.com/mayores/descuentos/bono-social-electrico-pensionistas",
+      "referringUrls": null,
+      "crawledAs": "MOBILE",
+      "richVerdict": null
+    },
+    "https://rutatramite.com/mayores/descuentos/abono-mas-65-madrid": {
+      "verdict": "NEUTRAL",
+      "coverageState": "Rastreada: actualmente sin indexar",
+      "robotsTxtState": "ALLOWED",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-11-16T18:33:58Z",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://rutatramite.com/mayores/descuentos/abono-mas-65-madrid",
+      "userCanonical": "https://rutatramite.com/mayores/descuentos/abono-mas-65-madrid",
+      "referringUrls": null,
+      "crawledAs": "MOBILE",
+      "richVerdict": null
+    },
+    "https://rutatramite.com/mayores/descuentos/viajes-imserso-precios-requisitos": {
+      "verdict": "NEUTRAL",
+      "coverageState": "Google no reconoce esta URL",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "lastCrawlTime": null,
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "googleCanonical": null,
+      "userCanonical": null,
+      "referringUrls": null,
+      "crawledAs": null,
+      "richVerdict": null
+    },
+    "https://rutatramite.com/mayores/descuentos/cine-senior-cultura-mayores": {
+      "verdict": "NEUTRAL",
+      "coverageState": "Rastreada: actualmente sin indexar",
+      "robotsTxtState": "ALLOWED",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-11-16T18:35:59Z",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://rutatramite.com/mayores/descuentos/cine-senior-cultura-mayores",
+      "userCanonical": "https://rutatramite.com/mayores/descuentos/cine-senior-cultura-mayores",
+      "referringUrls": null,
+      "crawledAs": "MOBILE",
+      "richVerdict": null
+    },
+    "https://rutatramite.com/mayores/descuentos/cambios": {
+      "verdict": "NEUTRAL",
+      "coverageState": "Rastreada: actualmente sin indexar",
+      "robotsTxtState": "ALLOWED",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-11-16T18:32:01Z",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://rutatramite.com/mayores/descuentos/cambios",
+      "userCanonical": "https://rutatramite.com/mayores/descuentos/cambios",
+      "referringUrls": null,
+      "crawledAs": "MOBILE",
+      "richVerdict": null
+    },
+    "https://rutatramite.com/recursos": {
+      "verdict": "NEUTRAL",
+      "coverageState": "Rastreada: actualmente sin indexar",
+      "robotsTxtState": "ALLOWED",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-10-29T00:21:08Z",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://rutatramite.com/recursos",
+      "userCanonical": "https://rutatramite.com/recursos",
+      "referringUrls": null,
+      "crawledAs": "MOBILE",
+      "richVerdict": null
+    },
+    "https://rutatramite.com/recursos/padron-municipal": {
+      "verdict": "NEUTRAL",
+      "coverageState": "Rastreada: actualmente sin indexar",
+      "robotsTxtState": "ALLOWED",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-10-29T05:40:08Z",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://rutatramite.com/recursos/padron-municipal",
+      "userCanonical": "https://rutatramite.com/recursos/padron-municipal",
+      "referringUrls": null,
+      "crawledAs": "MOBILE",
+      "richVerdict": null
+    },
+    "https://rutatramite.com/alquiler/ayudas-por-comunidad": {
+      "verdict": "NEUTRAL",
+      "coverageState": "Google no reconoce esta URL",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "lastCrawlTime": null,
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "googleCanonical": null,
+      "userCanonical": null,
+      "referringUrls": null,
+      "crawledAs": null,
+      "richVerdict": null
+    },
+    "https://rutatramite.com/trabajo/como-pedir-la-jubilacion": {
+      "verdict": "NEUTRAL",
+      "coverageState": "Rastreada: actualmente sin indexar",
+      "robotsTxtState": "ALLOWED",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-11-17T19:11:08Z",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://rutatramite.com/trabajo/como-pedir-la-jubilacion",
+      "userCanonical": "https://rutatramite.com/trabajo/como-pedir-la-jubilacion",
+      "referringUrls": [
+        "https://rutatramite.com/sitemaps/trabajo.xml"
+      ],
+      "crawledAs": "MOBILE",
+      "richVerdict": null
+    }
+  },
+  "live_http": {
+    "/sitemap.xml": {
+      "status": 200,
+      "bytes": 20656,
+      "loc_count": 191,
+      "has_mayores": true,
+      "has_pasaporte": true,
+      "has_elecciones_hub": true
+    },
+    "/sitemap-fuertes.xml": {
+      "status": 200,
+      "bytes": 5208,
+      "loc_count": 49,
+      "has_mayores": false,
+      "has_pasaporte": true,
+      "has_elecciones_hub": true
+    },
+    "/robots.txt": {
+      "status": 200,
+      "bytes": 1459
+    },
+    "/llms.txt": {
+      "status": 200,
+      "bytes": 58483,
+      "lines": 144,
+      "has_mayores": true
+    },
+    "/": {
+      "status": 200,
+      "bytes": 151667
+    },
+    "/pasaporte": {
+      "status": 200,
+      "bytes": 53930
+    },
+    "/elecciones": {
+      "status": 200,
+      "bytes": 328412
+    },
+    "/mayores/descuentos": {
+      "status": 200,
+      "bytes": 77970
+    }
+  },
+  "live_headers": {
+    "/": {
+      "status": 200,
+      "ms": 148.3,
+      "bytes": 152800,
+      "cache_control": "public, max-age=60, s-maxage=300, stale-while-revalidate=600, stale-if-error=86400",
+      "content_encoding": null,
+      "x_robots_tag": null,
+      "has_noindex_meta": false
+    },
+    "/pasaporte": {
+      "status": 200,
+      "ms": 127.5,
+      "bytes": 54391,
+      "cache_control": "public, max-age=60, s-maxage=300, stale-while-revalidate=600, stale-if-error=86400",
+      "content_encoding": null,
+      "x_robots_tag": null,
+      "has_noindex_meta": false
+    },
+    "/elecciones": {
+      "status": 200,
+      "ms": 139.8,
+      "bytes": 331578,
+      "cache_control": "public, max-age=60, s-maxage=300, stale-while-revalidate=600, stale-if-error=86400",
+      "content_encoding": null,
+      "x_robots_tag": null,
+      "has_noindex_meta": false
+    },
+    "/elecciones/tarjeta-censal-cuando-llega": {
+      "status": 200,
+      "ms": 253.0,
+      "bytes": 105811,
+      "cache_control": "public, max-age=60, s-maxage=300, stale-while-revalidate=600, stale-if-error=86400",
+      "content_encoding": null,
+      "x_robots_tag": null,
+      "has_noindex_meta": false
+    },
+    "/empadronarse": {
+      "status": 200,
+      "ms": 250.9,
+      "bytes": 138997,
+      "cache_control": "public, max-age=60, s-maxage=300, stale-while-revalidate=600, stale-if-error=86400",
+      "content_encoding": null,
+      "x_robots_tag": null,
+      "has_noindex_meta": false
+    },
+    "/mayores/descuentos": {
+      "status": 200,
+      "ms": 156.7,
+      "bytes": 78602,
+      "cache_control": "s-maxage=3600, stale-while-revalidate=31532400",
+      "content_encoding": null,
+      "x_robots_tag": null,
+      "has_noindex_meta": false
+    },
+    "/dni": {
+      "status": 200,
+      "ms": 269.0,
+      "bytes": 119638,
+      "cache_control": "public, max-age=60, s-maxage=300, stale-while-revalidate=600, stale-if-error=86400",
+      "content_encoding": null,
+      "x_robots_tag": null,
+      "has_noindex_meta": false
+    },
+    "/becas": {
+      "status": 200,
+      "ms": 517.9,
+      "bytes": 106023,
+      "cache_control": "s-maxage=3600, stale-while-revalidate=31532400",
+      "content_encoding": null,
+      "x_robots_tag": null,
+      "has_noindex_meta": false
+    },
+    "/sitemap.xml": {
+      "status": 200,
+      "ms": 162.9,
+      "bytes": 20656,
+      "cache_control": "public, max-age=0",
+      "content_encoding": null,
+      "x_robots_tag": null,
+      "has_noindex_meta": false
+    }
+  },
+  "growth_evaluation": {
+    "target_per_day": {
+      "impressions": 1000,
+      "clicks": 50
+    },
+    "consecutive_days_required": 7,
+    "daily": [
+      {
+        "date": "2026-11-11",
+        "reported": true,
+        "impressions": 0,
+        "clicks": 0,
+        "meets_target": false
+      },
+      {
+        "date": "2026-11-12",
+        "reported": true,
+        "impressions": 47,
+        "clicks": 31,
+        "meets_target": false
+      },
+      {
+        "date": "2026-11-13",
+        "reported": true,
+        "impressions": 16,
+        "clicks": 13,
+        "meets_target": false
+      },
+      {
+        "date": "2026-11-14",
+        "reported": true,
+        "impressions": 15,
+        "clicks": 10,
+        "meets_target": false
+      },
+      {
+        "date": "2026-11-15",
+        "reported": true,
+        "impressions": 11,
+        "clicks": 6,
+        "meets_target": false
+      },
+      {
+        "date": "2026-11-16",
+        "reported": true,
+        "impressions": 10,
+        "clicks": 4,
+        "meets_target": false
+      },
+      {
+        "date": "2026-11-17",
+        "reported": true,
+        "impressions": 6,
+        "clicks": 3,
+        "meets_target": false
+      }
+    ],
+    "days_meeting_target": 0,
+    "goal_evidenced": false,
+    "missing_days": [],
+    "measurement_age_days": 2
+  },
+  "latest_final_date": "2026-11-17",
+  "vps_ssh_status": {
+    "status": "blocked",
+    "reason": "BadAuthenticationType: Bad authentication type; allowed types: ['publickey']",
+    "note": "Legacy helper ../VISIONSETIL/tmp/vps.py was removed; current ops/ci/ssh_transport.py uses password auth with look_for_keys=False while VPS requires publickey authentication. Caddy logs, vault snapshots post-2026-11-15 and events-latest.json could not be fetched without modifying credential infrastructure."
+  },
+  "live_compression": {
+    "/": {
+      "status": 200,
+      "content_encoding": "zstd",
+      "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
+      "cache_control": "public, max-age=60, s-maxage=300, stale-while-revalidate=600, stale-if-error=86400",
+      "wire_bytes": 29092
+    },
+    "/elecciones": {
+      "status": 200,
+      "content_encoding": "zstd",
+      "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
+      "cache_control": "public, max-age=60, s-maxage=300, stale-while-revalidate=600, stale-if-error=86400",
+      "wire_bytes": 47794
+    },
+    "/mayores/descuentos": {
+      "status": 200,
+      "content_encoding": "zstd",
+      "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
+      "cache_control": "s-maxage=3600, stale-while-revalidate=31532400",
+      "wire_bytes": 14457
+    }
+  },
+  "legacy_sitemaps_and_keep_out_sample": {
+    "/sitemap-index.xml": {
+      "status": 200,
+      "locs": 11,
+      "meta_robots": null
+    },
+    "/sitemaps/elecciones.xml": {
+      "status": 200,
+      "locs": 81,
+      "meta_robots": null
+    },
+    "/sitemap-core.xml": {
+      "status": 404
+    },
+    "/elecciones/promesas/partido-pp": {
+      "status": 200,
+      "locs": null,
+      "meta_robots": "index, follow"
+    },
+    "/empadronarse/andalucia/sevilla/sevilla": {
+      "status": 200,
+      "locs": null,
+      "meta_robots": "index, follow"
+    }
+  },
+  "local_build_and_consolidation": {
+    "build_id": "Zqv_Lu00VTnIBT9kYSos8",
+    "html_pages": 1277,
+    "indexable_pages": 459,
+    "sitemap_urls": 191,
+    "issue_counts": {},
+    "consolidacion_counts": {
+      "redirects": 29,
+      "sitemap_keep": 191,
+      "keep_out": 268
+    }
+  },
+  "gsc_sitemaps_before_cleanup": {
+    "sc-domain:rutatramite.com": {
+      "status": 200,
+      "data": {
+        "sitemap": [
+          {
+            "path": "https://rutatramite.com/sitemap-fuertes.xml",
+            "lastSubmitted": "2026-11-17T17:41:30.101Z",
+            "isPending": false,
+            "isSitemapsIndex": false,
+            "type": "sitemap",
+            "lastDownloaded": "2026-11-17T17:41:31.548Z",
+            "warnings": "0",
+            "errors": "0",
+            "contents": [
+              {
+                "type": "web",
+                "submitted": "49",
+                "indexed": "0"
+              }
+            ]
+          },
+          {
+            "path": "https://rutatramite.com/sitemap.xml",
+            "lastSubmitted": "2026-11-17T17:41:29.733Z",
+            "isPending": false,
+            "isSitemapsIndex": false,
+            "type": "sitemap",
+            "lastDownloaded": "2026-11-17T17:41:31.127Z",
+            "warnings": "0",
+            "errors": "0",
+            "contents": [
+              {
+                "type": "web",
+                "submitted": "191",
+                "indexed": "0"
+              }
+            ]
+          },
+          {
+            "path": "https://rutatramite.com/sitemap-index.xml",
+            "lastSubmitted": "2026-11-01T23:45:36.291Z",
+            "isPending": false,
+            "isSitemapsIndex": true,
+            "lastDownloaded": "2026-11-01T23:45:38.529Z",
+            "warnings": "0",
+            "errors": "0"
+          }
+        ]
+      }
+    },
+    "https://rutatramite.com/": {
+      "status": 200,
+      "data": {
+        "sitemap": [
+          {
+            "path": "https://rutatramite.com/sitemap-fuertes.xml",
+            "lastSubmitted": "2026-11-17T17:41:30.101Z",
+            "isPending": false,
+            "isSitemapsIndex": false,
+            "type": "sitemap",
+            "lastDownloaded": "2026-11-17T17:41:31.548Z",
+            "warnings": "0",
+            "errors": "0",
+            "contents": [
+              {
+                "type": "web",
+                "submitted": "49",
+                "indexed": "0"
+              }
+            ]
+          },
+          {
+            "path": "https://rutatramite.com/sitemap.xml",
+            "lastSubmitted": "2026-11-17T17:41:29.733Z",
+            "isPending": false,
+            "isSitemapsIndex": false,
+            "type": "sitemap",
+            "lastDownloaded": "2026-11-17T17:41:31.127Z",
+            "warnings": "0",
+            "errors": "0",
+            "contents": [
+              {
+                "type": "web",
+                "submitted": "191",
+                "indexed": "0"
+              }
+            ]
+          },
+          {
+            "path": "https://rutatramite.com/sitemap-index.xml",
+            "lastSubmitted": "2026-11-01T23:45:36.291Z",
+            "isPending": false,
+            "isSitemapsIndex": true,
+            "lastDownloaded": "2026-11-01T23:45:38.529Z",
+            "warnings": "0",
+            "errors": "0"
+          }
+        ]
+      }
+    }
+  },
+  "gsc_sitemap_cleanup_20261119": {
+    "executed_at": "2026-11-19T19:15:12.224798+00:00",
+    "deleted_sitemap": "https://rutatramite.com/sitemap-index.xml",
+    "delete_responses": {
+      "https://rutatramite.com/": {
+        "status": 204,
+        "body": ""
+      },
+      "sc-domain:rutatramite.com": {
+        "status": 204,
+        "body": ""
+      }
+    }
+  }
+}

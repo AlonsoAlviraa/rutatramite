@@ -1,3 +1,7 @@
+import { loadIndex } from "@/lib/data/load";
+import { allCcaaHubs, loadTerritories } from "@/lib/geo/territories";
+import { buildIndexableEntries } from "@/lib/seo/sitemapEntries";
+import { isKeep } from "@/lib/seo/consolidacion";
 import { ALL_GUIDES } from "@/lib/tramites/catalog";
 import { PACK_INDEX_PATH, type GuidePack } from "@/lib/tramites/types";
 import { ESCENARIO_LABELS, ESCENARIO_SLUGS, PRODUCT_NAME, SITE_ORIGIN } from "@/lib/types";
@@ -45,21 +49,90 @@ function mdLink(label: string, path: string): string {
 const LLMS_LISTED = new Set<string>([
   "/", "/empadronarse", "/dni", "/pasaporte", "/extranjeria", "/mudanza", "/colegio", "/comedor", "/fp", "/bebe",
   "/becas", "/ayudas", "/alquiler", "/transporte", "/elecciones", "/ayudas-por-gobierno", "/modelos", "/descargas", "/recursos",
+  "/mayores/descuentos",
+  "/empadronarse/comunidad-de-madrid/madrid/madrid",
+  "/bebe/calendario-vacunal-por-comunidad", "/colegio/escuela-infantil-publica", "/bebe/apoyo-lactancia",
+  "/empadronarse/me-quieren-cobrar", "/empadronarse/cobro-en-el-contrato",
+  "/extranjeria/aviso-citacion-expediente", "/extranjeria/certificado-quien-cobra",
+  "/becas/cobro-al-presentar", "/dni/paginas-clon-cita",
+  "/quienes-somos", "/metodologia", "/fuentes", "/contacto", "/privacidad", "/aviso-legal",
 ]);
-/** Guías con demanda en buscadores primero (vault RutaTrámite, 2026-10-10). */
-const LLMS_PRIORITY = ["/dni/cita-previa", "/extranjeria/autorizacion-regreso", "/inventario-fianza-alquiler", "/elecciones/voto-residentes-extranjero-cera", "/elecciones/pedir-voto-por-correo-por-internet", "/elecciones/enviar-voto-por-correo", "/elecciones/voto-temporalmente-fuera-erta", "/elecciones/que-llevar-a-votar", "/elecciones/miembro-de-mesa", "/elecciones/consultar-censo-electoral", "/elecciones/preguntas-frecuentes-29n"];
-const LLMS_PER_PACK = 7;
+/** Guías evergreen prioritarias para buscadores y asistentes. */
+const LLMS_PRIORITY = ["/dni", "/dni/cita-previa", "/pasaporte", "/empadronarse", "/mayores/descuentos", "/becas/mec", "/alquiler/bono-alquiler-joven", "/extranjeria/autorizacion-regreso", "/trabajo/vida-laboral", "/elecciones/voto-por-correo", "/elecciones/tarjeta-censal-cuando-llega", "/elecciones/consultar-censo-electoral", "/elecciones/excusa-mesa-electoral", "/elecciones/voto-residentes-extranjero-cera"];
 
-function renderGuideSection(): string {
+const SITE_PAGES: Record<string, string> = {
+  "/trabajo": "Trabajo, paro y prestaciones",
+  "/mayores/descuentos": "Descuentos para jubilados y mayores en España (buscador por CP)",
+  "/mayores/descuentos/cambios": "Cambios, prórrogas y lista en revisión de ventajas para mayores",
+  "/elecciones/promesas": "Promesas electorales del 29-N: índice por partido y tema",
+  "/recursos/padron-municipal": "Datos del padrón municipal",
+  "/quienes-somos": "Quiénes somos",
+  "/metodologia": "Metodología",
+  "/fuentes": "Fuentes oficiales",
+  "/aviso-legal": "Aviso legal",
+  "/privacidad": "Privacidad",
+  "/contacto": "Contacto",
+};
+
+function inlineLink(label: string, url: string): string {
+  return `[${label.replace(/[[\]]/g, "")}](${url})`;
+}
+
+/**
+ * Índice completo: cada URL canónica e indexable del sitemap aparece en llms.txt.
+ * Las rutas que ya están en el directorio o en «Padrón según la situación» no se repiten.
+ * Una línea por sección para respetar el límite de ~200 líneas.
+ */
+function renderFullIndex(): string {
+  const already = new Set<string>([...LLMS_LISTED, ...ESCENARIO_SLUGS.map((slug) => `/empadronarse/${slug}`)]);
+  const guideByPath = new Map(ALL_GUIDES.map((g) => [g.path, g]));
+  const t = loadTerritories();
+  const geoLabel = new Map<string, string>();
+  for (const c of allCcaaHubs()) {
+    geoLabel.set(`/empadronarse/${c.slug}`, c.name);
+    for (const code of c.province_codes) {
+      const p = t.provinces[code];
+      if (p) geoLabel.set(`/empadronarse/${c.slug}/${p.slug}`, `${p.name} (${c.name})`);
+    }
+  }
+  const muniLabel = new Map<string, string>();
+  for (const row of loadIndex()) {
+    muniLabel.set(`/empadronarse/${row.ccaa_slug}/${row.province_slug}/${row.slug}`, `${row.name} (${row.province_name})`);
+  }
+  const byPack = new Map<GuidePack, { path: string; link: string }[]>();
   const rank = (p: string) => (LLMS_PRIORITY.includes(p) ? LLMS_PRIORITY.indexOf(p) : LLMS_PRIORITY.length);
-  const blocks = PACK_ORDER.filter((pack) => pack !== "promesas-29n").map((pack) => {
-    const guides = ALL_GUIDES.filter((g) => g.pack === pack && !LLMS_LISTED.has(g.path))
-      .sort((a, b) => rank(a.path) - rank(b.path))
-      .slice(0, pack === "elecciones" ? 12 : LLMS_PER_PACK);
-    if (!guides.length) return "";
-    return `### ${PACK_HEADING[pack]}\n${guides.map((g) => mdLink(g.h1, g.path)).join("\n")}`;
-  }).filter(Boolean);
-  return `## Guías destacadas por trámite\n\n${blocks.join("\n")}`;
+  const geo: string[] = [];
+  const munis: string[] = [];
+  const site: string[] = [];
+  for (const entry of buildIndexableEntries()) {
+    const url = entry.url;
+    const path = url === `${SITE_ORIGIN}/` ? "/" : url.slice(SITE_ORIGIN.length);
+    if (already.has(path)) continue;
+    const guide = guideByPath.get(path);
+    if (guide) {
+      const list = byPack.get(guide.pack) ?? [];
+      list.push({ path, link: inlineLink(guide.h1, url) });
+      byPack.set(guide.pack, list);
+    } else if (muniLabel.has(path)) {
+      munis.push(inlineLink(muniLabel.get(path)!, url));
+    } else if (geoLabel.has(path)) {
+      geo.push(inlineLink(geoLabel.get(path)!, url));
+    } else {
+      site.push(inlineLink(SITE_PAGES[path] ?? path, url));
+    }
+  }
+  const blocks: string[] = [];
+  for (const pack of PACK_ORDER) {
+    const list = byPack.get(pack);
+    if (list?.length) {
+      const sorted = [...list].sort((a, b) => rank(a.path) - rank(b.path));
+      blocks.push(`### ${PACK_HEADING[pack]}\n${sorted.map((x) => x.link).join(" · ")}`);
+    }
+  }
+  if (geo.length) blocks.push(`### Padrón por comunidad y provincia\n${geo.join(" · ")}`);
+  if (munis.length) blocks.push(`### Fichas municipales de padrón\n${munis.join(" · ")}`);
+  if (site.length) blocks.push(`### Otros índices y páginas del sitio\n${site.join(" · ")}`);
+  return `## Índice completo por sección\n\nTodas las URL canónicas e indexables del sitemap, agrupadas por trámite. Las del directorio y las situaciones de padrón figuran en sus apartados.\n\n${blocks.join("\n\n")}`;
 }
 
 /** Short llms.txt (llmstxt.org): H1, blockquote, H2 sections, keep under ~200 lines. */
@@ -90,13 +163,14 @@ ${mdLink("Becas", "/becas")}: convocatorias, requisitos y seguimiento.
 ${mdLink("Ayudas y plazos", "/ayudas")}: convocatorias seleccionadas con fase, territorio, revisión y fuente oficial.
 ${mdLink("Ayudas al alquiler", "/alquiler")}: Bono Joven, procedimientos regionales y Plan Estatal de Vivienda.
 ${mdLink("Transporte", "/transporte")}: abonos y tarjetas de transporte joven.
-${mdLink("Elecciones 29 de noviembre de 2026", "/elecciones")}: voto por correo, calendario, censo, coaliciones y la huelga anunciada. Promesas por partido, tema, comunidad y perfil: ${SITE_ORIGIN}/elecciones/promesas
+${mdLink("Elecciones y censo electoral", "/elecciones")}: voto por correo, censo electoral, tarjeta censal y mesas electorales. Índice de propuestas: ${SITE_ORIGIN}/elecciones/promesas
 ${mdLink("Ayudas del Estado según cada gobierno desde 1996", "/ayudas-por-gobierno")}: estudiantes, familias, jóvenes, jubilados, autónomos, parados y dependencia; creaciones y recortes con su norma del BOE, sin valoraciones.
 ${mdLink("Modelos y cartas", "/modelos")}: escritos para adaptar a cada caso.
+${mdLink("Mayores +65 y jubilados", "/mayores/descuentos")}: buscador por CP con 43 descuentos verificados ([JSON](${SITE_ORIGIN}/datos/descuentos-mayores.json), [CSV](${SITE_ORIGIN}/datos/descuentos-mayores.csv)).
 ${mdLink("Descargas", "/descargas")}: formularios oficiales en PDF, con fuente y fecha de verificación.
 ${mdLink("Datos y recursos", "/recursos")}: selección documentada y descargas JSON y CSV.
 
-${renderGuideSection()}
+${renderFullIndex()}
 
 ## Padrón según la situación
 
@@ -133,6 +207,7 @@ ${mdLink("Páginas clon de la cita del DNI", "/dni/paginas-clon-cita")}
 
 ## Criterios editoriales
 
+${mdLink("Quiénes somos", "/quienes-somos")}: proyecto informativo independiente, método editorial y correcciones.
 ${mdLink("Cómo verificamos", "/metodologia")}: fuentes, fechas y límites de la revisión.
 ${mdLink("Fuentes", "/fuentes")}: referencias del directorio y fuentes de cada guía.
 ${mdLink("Contacto", "/contacto")}: comunicar errores sin enviar documentos personales.
@@ -144,7 +219,8 @@ ${mdLink("Aviso legal", "/aviso-legal")}: alcance informativo del sitio.
 /** Deeper companion for AI crawlers that follow llms-full.txt. */
 export function renderLlmsFullTxt(): string {
   const packs = PACK_ORDER.map((pack) => {
-    const guides = ALL_GUIDES.filter((g) => g.pack === pack);
+    const guides = ALL_GUIDES.filter((g) => g.pack === pack && isKeep(g.path));
+    if (!guides.length && !isKeep(PACK_INDEX_PATH[pack])) return null;
     const lines = [
       `## ${PACK_HEADING[pack]}`,
       "",
@@ -152,7 +228,7 @@ export function renderLlmsFullTxt(): string {
       ...guides.map((g) => mdLink(g.h1, g.path)),
     ];
     return lines.join("\n");
-  });
+  }).filter((block): block is string => Boolean(block));
 
   return `# ${PRODUCT_NAME} — índice completo
 
@@ -199,6 +275,7 @@ Las demás fichas siguen \`/empadronarse/{ccaa}/{provincia}/{municipio}\`. Solo 
 
 ## Editorial
 
+${mdLink("Quiénes somos", "/quienes-somos")}
 ${mdLink("Metodología", "/metodologia")}
 ${mdLink("Fuentes", "/fuentes")}
 ${mdLink("Contacto", "/contacto")}

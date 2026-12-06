@@ -25,17 +25,18 @@ from pathlib import Path
 
 GSC_TOKEN = Path(os.environ.get("GSC_TOKEN_PATH", str(Path.home() / ".grok" / "secrets" / "gsc" / "token.json")))
 GSC_CLIENT = Path(os.environ.get("GSC_CLIENT_PATH", str(Path.home() / ".grok" / "secrets" / "gsc" / "client_secrets.json")))
-SCOPES = "https://www.googleapis.com/auth/webmasters.readonly"
+SCOPES_READONLY = "https://www.googleapis.com/auth/webmasters.readonly"
+SCOPES_WRITE = "https://www.googleapis.com/auth/webmasters"
 
 
-def build_auth_url(redirect_uri: str, state: str) -> str:
+def build_auth_url(redirect_uri: str, state: str, scope: str = SCOPES_READONLY) -> str:
     secrets = json.loads(GSC_CLIENT.read_text(encoding="utf-8"))
     installed = secrets.get("installed") or secrets.get("web")
     params = {
         "client_id": installed["client_id"],
         "redirect_uri": redirect_uri,
         "response_type": "code",
-        "scope": SCOPES,
+        "scope": scope,
         "access_type": "offline",
         "prompt": "consent",
         "state": state,
@@ -70,20 +71,23 @@ def free_port() -> int:
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--url", action="store_true", help="only print the consent URL; do not run the loopback server")
+    ap.add_argument("--write", action="store_true", help="request full webmasters write scope (for sitemap submission)")
     ap.add_argument("--timeout", type=int, default=600, help="seconds to wait for the browser callback")
     args = ap.parse_args()
+    scope = SCOPES_WRITE if args.write else SCOPES_READONLY
 
     state = f"rt-{random.randbytes(12).hex()}"
     if args.url:
         redirect_uri = "http://localhost"
-        print(build_auth_url(redirect_uri, state))
+        print(build_auth_url(redirect_uri, state, scope=scope))
         print("With --url no server runs: complete the flow only if your tooling can capture the code.")
         return 0
 
     port = free_port()
     redirect_uri = f"http://127.0.0.1:{port}/"
-    url = build_auth_url(redirect_uri, state)
-    print("Abre esta URL en tu navegador y autoriza el acceso de solo lectura a Search Console:\n")
+    url = build_auth_url(redirect_uri, state, scope=scope)
+    mode_label = "lectura y escritura" if args.write else "solo lectura"
+    print(f"Abre esta URL en tu navegador y autoriza el acceso de {mode_label} a Search Console:\n")
     print(url + "\n")
 
     result: dict = {}
@@ -133,7 +137,7 @@ def main() -> int:
     token = {
         "access_token": fresh["access_token"],
         "refresh_token": fresh["refresh_token"],
-        "scope": fresh.get("scope", SCOPES),
+        "scope": fresh.get("scope", scope),
         "token_type": fresh.get("token_type", "Bearer"),
         "expires_in": fresh.get("expires_in", 3600),
         "obtained_at": datetime.now(timezone.utc).isoformat(),

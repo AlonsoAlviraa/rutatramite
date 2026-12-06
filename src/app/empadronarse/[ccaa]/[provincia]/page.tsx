@@ -3,6 +3,7 @@ import { loadIndex } from "@/lib/data/load";
 import { ccaaBySlug, loadTerritories } from "@/lib/geo/territories";
 import { buildProvinciaHub, HUB_REVIEWED_AT } from "@/lib/hub/buildHub";
 import { pageMetadata } from "@/lib/seo/meta";
+import { isKeep } from "@/lib/seo/consolidacion";
 import { isProvinciaIndexable } from "@/lib/seo/provinciaIndex";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
@@ -38,8 +39,8 @@ export async function generateMetadata({
     description: model.description,
     path: `/empadronarse/${c.slug}/${p.slug}`,
     type: "article",
-    modified: HUB_REVIEWED_AT,
-    index: isProvinciaIndexable(c.slug, p.slug),
+    modified: model.reviewedAt,
+    index: isProvinciaIndexable(c.slug, p.slug) && isKeep(`/empadronarse/${c.slug}/${p.slug}`),
   });
 }
 

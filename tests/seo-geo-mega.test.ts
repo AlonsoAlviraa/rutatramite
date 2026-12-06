@@ -1,4 +1,5 @@
 import fs from "node:fs";
+import { CONSOLIDACION_20261110, isCovered, isKeep } from "@/lib/seo/consolidacion";
 import path from "node:path";
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
@@ -70,11 +71,13 @@ describe("SEO+GEO mega contracts", () => {
     expect(entries[1]?.url).toBe(`${SITE_ORIGIN}/empadronarse`);
     const urls = entries.map((e) => e.url);
     expect(urls).toContain(`${SITE_ORIGIN}/dni`);
-    expect(urls).toContain(`${SITE_ORIGIN}/empadronarse/comunidad-de-madrid`);
     expect(urls).not.toContain(`${SITE_ORIGIN}/buscar`);
     for (const guide of ALL_GUIDES) {
-      expect(urls, guide.path).toContain(`${SITE_ORIGIN}${guide.path}`);
+      expect(isCovered(guide.path), guide.path).toBe(true);
+      if (isKeep(guide.path)) expect(urls, guide.path).toContain(`${SITE_ORIGIN}${guide.path}`);
+      else expect(urls, guide.path).not.toContain(`${SITE_ORIGIN}${guide.path}`);
     }
+    expect(urls.length).toBe(CONSOLIDACION_20261110.sitemap_keep.length);
     expect(entries.some((e) => e.lastModified)).toBe(true);
   });
 
@@ -97,12 +100,15 @@ describe("SEO+GEO mega contracts", () => {
       hubPath.split("/").filter(Boolean).length === 1;
     const unique = (paths: string[]) => [...new Set(paths.filter(isHub))].sort();
     const coreHubs = unique(core);
-    expect(unique(xmlPaths)).toEqual(coreHubs);
-    expect(unique(entryPaths)).toEqual(coreHubs);
+    const keptHubs = coreHubs.filter(isKeep);
+    expect(unique(xmlPaths)).toEqual(keptHubs);
+    expect(unique(entryPaths)).toEqual(keptHubs);
     for (const hub of ["/elecciones", "/ayudas", "/alquiler", "/transporte", "/recursos", "/recursos/padron-municipal"]) {
       expect(coreHubs, hub).toContain(hub);
     }
     for (const hubPath of core) {
+      expect(isCovered(hubPath), hubPath).toBe(true);
+      if (!isKeep(hubPath)) continue;
       expect(xmlPaths, hubPath).toContain(hubPath);
       expect(entryPaths, hubPath).toContain(hubPath);
     }
@@ -119,7 +125,8 @@ describe("SEO+GEO mega contracts", () => {
     expect(short.split("\n").length).toBeLessThan(200);
     expect(full).toContain("llms.txt");
     for (const guide of ALL_GUIDES) {
-      expect(full, guide.path).toContain(`${SITE_ORIGIN}${guide.path}`);
+      if (isKeep(guide.path)) expect(full, guide.path).toContain(`${SITE_ORIGIN}${guide.path})`);
+      else expect(full, guide.path).not.toContain(`${SITE_ORIGIN}${guide.path})`);
     }
     const publicShort = fs.readFileSync(path.join(process.cwd(), "public/llms.txt"), "utf8");
     expect(publicShort).toBe(short);

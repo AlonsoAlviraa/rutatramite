@@ -40,6 +40,10 @@ xml = ET.parse(ROOT / 'public/sitemap.xml')
 sitemap_urls = [n.text for n in xml.iter() if n.tag.endswith('}loc')]
 sitemap = {urlsplit(url).path or '/' for url in sitemap_urls}
 issues = []
+# 2026-11-10 plan fuerte: lista explícita de KEEP-OUT (indexables fuera del sitemap) y MERGE (301).
+_consol = ROOT / 'src/lib/seo/consolidacion-20261110.json'
+CONSOL = json.loads(_consol.read_text(encoding='utf-8')) if _consol.exists() else {'redirects': {}, 'keep_out': [], 'sitemap_keep': None}
+REDIRECTED = set(CONSOL['redirects']); KEEP_OUT = set(CONSOL['keep_out'])
 def issue(path, kind, detail=''):
     issues.append({'path':path,'kind':kind,'detail':detail})
 
@@ -67,8 +71,12 @@ if routes_manifest.exists():
             if page:
                 route_targets.add('/' if page in ('/index', '/') else page)
 for path, p in pages.items():
+    if path in REDIRECTED:
+        if path in sitemap: issue(path, 'redirected URL in sitemap')
+        continue
     if 'noindex' not in p.meta.get('robots',''):
         indexable[path] = p
+        if path in KEEP_OUT: issue(path,'keep_out page is still indexable')
         if path not in sitemap: issue(path,'indexable page missing from sitemap')
         expected = ORIGIN + (path if path != '/' else '')
         if len(p.canonicals) != 1 or p.canonicals[0].rstrip('/') != expected: issue(path,'canonical',p.canonicals)
@@ -82,12 +90,17 @@ for path, p in pages.items():
         url = urlsplit(urljoin(ORIGIN+path,href))
         if url.netloc != 'rutatramite.com' or url.scheme not in ('http','https'): continue
         target = unquote(url.path) or '/'
+        if target in REDIRECTED: issue(path, 'internal link to redirected URL', href)
         if target not in pages:
             if target not in public_targets and target not in route_targets: issue(path,'missing internal target',href)
         elif url.fragment and unquote(url.fragment) not in pages[target].ids: issue(path,'missing fragment',href)
 
 for path in sitemap:
     if path not in pages: issue(path,'sitemap target missing from build')
+if CONSOL.get('sitemap_keep') is not None and sorted(sitemap) != sorted(CONSOL['sitemap_keep']): issue('*', 'sitemap differs from sitemap_keep')
+for src, dst in CONSOL['redirects'].items():
+    if dst in REDIRECTED: issue(src, 'redirect chain', dst)
+    if dst not in pages: issue(src, 'redirect target missing from build', dst)
 for field in ('title','description'):
     values = Counter(p.title if field == 'title' else p.meta.get(field) for p in indexable.values())
     for text, n in values.items():

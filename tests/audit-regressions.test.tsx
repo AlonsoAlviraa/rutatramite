@@ -1,4 +1,5 @@
 import { renderToStaticMarkup } from "react-dom/server";
+import { CONSOLIDACION_20261110, isCovered, isKeep, isMerged } from "@/lib/seo/consolidacion";
 import { describe, expect, it } from "vitest";
 import { ALL_GUIDES } from "@/lib/tramites/catalog";
 import { GuideView } from "@/components/tramites/GuideView";
@@ -8,7 +9,11 @@ import fs from "node:fs";
 describe("full guide catalog SEO integrity", () => {
   it("every published guide is discoverable from the sitemap", () => {
     const sitemap = fs.readFileSync("public/sitemap.xml", "utf8");
-    for (const guide of ALL_GUIDES) expect(sitemap, guide.path).toContain(`${guide.path}</loc>`);
+    for (const guide of ALL_GUIDES) {
+      expect(isCovered(guide.path), guide.path).toBe(true);
+      if (isKeep(guide.path)) expect(sitemap, guide.path).toContain(`${guide.path}</loc>`);
+      else expect(sitemap, guide.path).not.toContain(`${guide.path}</loc>`);
+    }
   });
   it("every FAQ question and answer is rendered as readable page content", () => {
     expect(ALL_GUIDES.some((guide) => guideFaqs(guide).length > 0)).toBe(true);

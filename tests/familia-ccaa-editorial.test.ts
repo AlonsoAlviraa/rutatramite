@@ -1,4 +1,5 @@
 import { readFileSync } from "node:fs";
+import { CONSOLIDACION_20261110, isCovered, isKeep, isMerged } from "@/lib/seo/consolidacion";
 import { describe, expect, it } from "vitest";
 import { FAMILIA_CCAA_GUIDES } from "@/lib/tramites/familia-ccaa";
 import { getGuideByPath } from "@/lib/tramites/catalog";
@@ -48,7 +49,7 @@ describe("family guides for vaccines, public nursery and lactation", () => {
     expect(html).toContain("30 %");
     expect(html).toContain("No consta en el Real Decreto 95/2022");
     expect(html).not.toMatch(/plazo nacional|el plazo es el \d|cuesta \d+ €/i);
-    expect(html).toContain('href="/colegio/lista-espera-escuela-infantil"');
+    expect(html).not.toContain('href="/colegio/lista-espera-escuela-infantil"');
   });
 
   it("sends lactation questions to the ministry pages and not to a personal feeding plan", () => {
@@ -71,7 +72,8 @@ describe("family guides for vaccines, public nursery and lactation", () => {
     expect(short).toContain("/bebe/apoyo-lactancia");
     expect(short).toContain("calendario de 2025");
     for (const guide of FAMILIA_CCAA_GUIDES) {
-      expect(sitemap, guide.path).toContain(`${guide.path}</loc>`);
+      expect(isCovered(guide.path), guide.path).toBe(true);
+      if (isKeep(guide.path)) expect(sitemap, guide.path).toContain(`${guide.path}</loc>`);
     }
   });
 });

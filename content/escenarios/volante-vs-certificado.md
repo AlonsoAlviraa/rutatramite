@@ -46,7 +46,7 @@ Si no puedes obtenerlo, distingue un fallo técnico de una denegación de acceso
 
 ### ¿Qué documento necesito para extranjería?
 
-Depende del procedimiento y del hecho que haya que acreditar. No existe un certificado de menos de noventa días que cubra todas las autorizaciones, renovaciones y tarjetas. Si necesitas probar etapas de residencia, consulta [padrón y arraigo](/extranjeria/arraigo-padron): un histórico puede aportar información, pero no convierte toda la permanencia exigida en una cuestión resuelta ni excluye otras pruebas admitidas.
+Depende del procedimiento y del hecho que haya que acreditar. No existe un certificado de menos de noventa días que cubra todas las autorizaciones, renovaciones y tarjetas. Si necesitas probar etapas de residencia para [extranjería](/extranjeria), un histórico puede aportar información, pero no convierte toda la permanencia exigida en una cuestión resuelta ni excluye otras pruebas admitidas.
 
 ### ¿El colectivo acredita quién integra mi unidad familiar?
 

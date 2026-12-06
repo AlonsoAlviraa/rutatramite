@@ -1,0 +1,283 @@
+// Especificaciones piloto v3 de YouTube (16:9 largo + 9:16 Short) sobre jubilación 2026-2027.
+// Cifras fundamentadas exclusivamente en BOE (LGSS BOE-A-2015-11724, RDL 3/2026, RD 241/2026) e INE.
+
+export const PILOTOS_PENSIONES_2027 = [
+  {
+    id: "long-jubilacion-2027-guia",
+    format: "long_16x9",
+    title: "Jubilación 2027 en España: edad, cuantías, demora y plazo exacto (BOE)",
+    descriptionLead: [
+      "En 2027 sube el umbral de cotización a 38 años y 6 meses y la edad ordinaria sin ese mínimo llega a 67 años.",
+      "Repasamos con cifras oficiales del BOE cuándo puedes jubilarte, topes 2026, demora del +4 %, brecha de género y el plazo de los 3 meses.",
+    ],
+    cta: {
+      path: "/trabajo/como-pedir-la-jubilacion",
+      label: "Simulador de jubilación y enlaces al INSS",
+    },
+    utmCampaign: "yt-long-jubilacion-2027",
+    relatedVideoId: "short-jubilacion-3-meses-2027",
+    relatedVideoNote:
+      "Resumen en 50 segundos (Short): cuándo pedir la jubilación (ventana de 3 meses).",
+    sources: [
+      {
+        label: "BOE: Ley General de la Seguridad Social (DT 7.ª y arts. 58, 60, 207, 208, 210.2)",
+        href: "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+      },
+      {
+        label: "BOE: Real Decreto-ley 3/2026, de revalorización de pensiones 2026",
+        href: "https://www.boe.es/eli/es/rdl/2026/02/03/3",
+      },
+      {
+        label: "BOE: Real Decreto 241/2026 (BOE-A-2026-6977), pensión no contributiva y alquiler",
+        href: "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-6977",
+      },
+      {
+        label: "Seguridad Social: modelo C-155 de complemento de brecha de género",
+        href: "https://prestaciones.seg-social.es/servicio/complemento-brecha.html",
+      },
+    ],
+    hashtags: ["Jubilacion2027", "Pensiones", "SeguridadSocial", "Mayores65", "BOE"],
+    slides: [
+      {
+        tipo: "hook",
+        chapter: "Introducción: qué cambia en 2027",
+        kicker: "Calendario LGSS (DT 7.ª)",
+        cifra: "2027 · Último escalón a los 67 años",
+        titulo: "Si te jubilas en 2027, cambian edad y años cotizados",
+        enfasis: ["2027", "67 años"],
+        cuerpo: "La edad ordinaria alcanza el tope legal si no llegas a 38 años y 6 meses cotizados.",
+        fuente: "BOE: Ley General de la Seguridad Social (DT 7.ª)",
+        voz: "Si estás pensando en jubilarte en dos mil veintisiete, hay un cambio clave en la ley española que te afecta directamente: entramos en el último escalón de la edad ordinaria de jubilación, con cifras publicadas en el Boletín Oficial del Estado. En menos de cuatro minutos repasamos cuándo te corresponde pedirla, cuánto se cobra en dos mil veintiséis y cómo sumar más pensión sin perder meses por un error de plazo.",
+      },
+      {
+        tipo: "comparativa",
+        chapter: "Edad ordinaria: 2026 frente a 2027",
+        kicker: "Disposición transitoria 7.ª LGSS",
+        titulo: "Años cotizados necesarios para jubilarte a los 65",
+        enfasis: ["38 años y 6 meses", "67 años"],
+        cards: [
+          {
+            etiqueta: "Si te jubilas en 2026",
+            valor: "65 años con ≥ 38a y 3m",
+            detalle: "Con menos cotización: 66 años y 10 meses",
+          },
+          {
+            etiqueta: "Si te jubilas en 2027",
+            valor: "65 años con ≥ 38a y 6m",
+            detalle: "Con menos cotización: 67 años cumplidos",
+            highlight: true,
+          },
+        ],
+        fuente: "BOE: LGSS (BOE-A-2015-11724), DT 7.ª",
+        voz: "Para jubilarte a los sesenta y cinco años en dos mil veintiséis la ley pide treinta y ocho años y tres meses cotizados; si no llegas, la edad ordinaria es sesenta y seis años y diez meses. En dos mil veintisiete el listón sube a treinta y ocho años y seis meses, y sin esa cotización la edad ordinaria pasa a los sesenta y siete años. Comprobar si te faltan tres meses puede adelantarte más de un año la jubilación.",
+      },
+      {
+        tipo: "comparativa",
+        chapter: "Mínimo de 15 años y Pensión No Contributiva",
+        kicker: "Art. 205 LGSS y RD 241/2026",
+        titulo: "¿Qué pasa si tienes menos de 15 años cotizados?",
+        enfasis: ["15 años", "8.803,20 €"],
+        cards: [
+          {
+            etiqueta: "Pensión contributiva",
+            valor: "Mínimo 15 años",
+            detalle: "Incluidos al menos 2 años en los 15 previos al hecho causante",
+          },
+          {
+            etiqueta: "No contributiva (PNC 2026)",
+            valor: "8.803,20 €/año",
+            detalle: "628,80 €/mes en 14 pagas + 525 €/año si vives de alquiler",
+            highlight: true,
+          },
+        ],
+        fuente: "BOE: LGSS y Real Decreto 241/2026, art. 21",
+        voz: "Para acceder a la pensión contributiva hace falta tener al menos quince años cotizados, y dos de ellos deben estar dentro de los últimos quince años previos a la jubilación. Si no alcanzas ese mínimo pero cumples requisitos de residencia y rentas, existe la pensión no contributiva, fijada en dos mil veintiséis en ocho mil ochocientos tres euros con veinte céntimos al año, más quinientos veinticinco euros anuales de complemento si pagas alquiler.",
+      },
+      {
+        tipo: "comparativa",
+        chapter: "Jubilación anticipada: voluntaria e involuntaria",
+        kicker: "Arts. 207 y 208 LGSS",
+        titulo: "¿Cuándo puedes adelantar la jubilación?",
+        enfasis: ["35 años", "33 años"],
+        cards: [
+          {
+            etiqueta: "Anticipada voluntaria",
+            valor: "Hasta 2 años antes",
+            detalle: "Exige al menos 35 años cotizados y cuantía superior a la mínima",
+          },
+          {
+            etiqueta: "Anticipada involuntaria",
+            valor: "Hasta 4 años antes",
+            detalle: "Exige 33 años cotizados y cese no imputable al trabajador (ERE, despido objetivo)",
+            highlight: true,
+          },
+        ],
+        fuente: "BOE: LGSS arts. 207 y 208",
+        voz: "También puedes pedir la jubilación anticipada respecto a tu edad ordinaria real, pero aplicando coeficientes reductores. En la modalidad voluntaria se exige un mínimo de treinta y cinco años cotizados y solo se puede adelantar hasta dos años. En la involuntaria, derivada de despido objetivo o expediente de regulación de empleo, el mínimo baja a treinta y tres años cotizados y permite adelantarla hasta cuatro años.",
+      },
+      {
+        tipo: "dato",
+        chapter: "Jubilación demorada: el extra del +4 % anual",
+        kicker: "Incentivo oficial · Art. 210.2 LGSS",
+        cifra: "+4 % por cada año completo demorado",
+        titulo: "Trabajar más allá de la edad ordinaria",
+        enfasis: ["+4 %", "+2 %"],
+        cuerpo: "Cada año completo tras cumplir tu edad ordinaria suma un 4 % adicional vitalicio sobre la base de tu pensión.",
+        puntos: [
+          "Desde el 2.º año completo de demora, más de 6 meses adicionales suman otro +2 %.",
+          "También puedes elegir pago único a tanto alzado o fórmula mixta al tramitarla.",
+          "Es necesario tener ya acreditado el mínimo de 15 años al cumplir la edad ordinaria.",
+        ],
+        fuente: "BOE: LGSS art. 210.2 (RDL 11/2024)",
+        voz: "Si por el contrario decides retrasar tu retiro más allá de la edad ordinaria, la Seguridad Social premia la jubilación demorada con un incremento del cuatro por ciento adicional por cada año completo trabajado de más. Además, a partir del segundo año completo, si acumulas más de seis meses adicionales sumas otro dos por ciento extra. También existe la opción de cobrar un pago único o combinar porcentaje y cheque.",
+      },
+      {
+        tipo: "comparativa",
+        chapter: "Cuantías 2026: máxima, mínimas y subida del 2,7 %",
+        kicker: "Real Decreto-ley 3/2026",
+        titulo: "Topes y cuantías mínimas en 2026 (14 pagas)",
+        enfasis: ["3.359,60 €", "17.592,40 €"],
+        cards: [
+          {
+            etiqueta: "Pensión máxima 2026 (+2,7 %)",
+            valor: "3.359,60 €/mes",
+            detalle: "Equivale a 47.034,40 €/año en 14 pagas",
+          },
+          {
+            etiqueta: "Mínima 65+ (14 pagas)",
+            valor: "17.592,40 €/año",
+            detalle: "Con cónyuge a cargo · Sin cónyuge: 13.106,80 € (límite rentas 9.442 € / 11.013 €)",
+            highlight: true,
+          },
+        ],
+        fuente: "BOE: Real Decreto-ley 3/2026 (Anexo I)",
+        voz: "En dos mil veintiséis las pensiones contributivas se revalorizaron un dos coma siete por ciento con efectos desde el uno de enero según el Real Decreto-ley tres barra dos mil veintiséis. Con esa subida, la pensión máxima queda en tres mil trescientos cincuenta y nueve euros con sesenta céntimos al mes, y la pensión mínima con sesenta y cinco años o más asciende a diecisiete mil quinientos noventa y dos euros con cuarenta céntimos al año con cónyuge a cargo, o trece mil ciento seis con ochenta sin cónyuge.",
+      },
+      {
+        tipo: "dato",
+        chapter: "Complemento de brecha de género y previsión 2027",
+        kicker: "Art. 60 LGSS · Modelo C-155",
+        cifra: "36,90 €/mes por hijo (hasta 4 hijos)",
+        titulo: "Hasta 147,60 €/mes extra y regla del IPC 2027",
+        enfasis: ["36,90 €", "147,60 €"],
+        puntos: [
+          "Lo percibe quien haya tenido 1 a 4 hijos (hombres también si acreditan perjuicio y pensión menor).",
+          "Si ya estás jubilado y no se reconoció de oficio, se solicita con el modelo C-155.",
+          "Subida de 2027 (art. 58 LGSS): media del IPC de dic 2025 a nov 2026 (10 meses INE en 3,33 %, cifra definitiva con noviembre).",
+        ],
+        fuente: "BOE: LGSS arts. 58 y 60 · INE serie IPC290750",
+        voz: "No olvides comprobar dos importes clave más. Primero, el complemento de brecha de género suma treinta y seis euros con noventa céntimos al mes por cada hijo en catorce pagas, hasta ciento cuarenta y siete euros con sesenta céntimos con cuatro hijos, y si ya te jubilaste puedes pedirlo con el modelo C guión ciento cincuenta y cinco. Segundo, la subida de dos mil veintisiete dependerá de la media del IPC de doce meses hasta noviembre de dos mil veintiséis.",
+      },
+      {
+        tipo: "pasos",
+        chapter: "Cómo y cuándo pedirla sin perder dinero",
+        kicker: "Ventana legal de 3 meses",
+        titulo: "Pasos y plazo para solicitar la jubilación en el INSS",
+        enfasis: ["3 meses", "INSS"],
+        pasos: [
+          "Descarga tu informe de vida laboral para verificar años y meses exactos.",
+          "Presenta la solicitud entre 3 meses antes y 3 meses después del cese en el trabajo.",
+          "Si estás en paro o inactivo, la pensión nace desde el mismo día de la solicitud.",
+          "Usa Tu Seguridad Social con Cl@ve, certificado FNMT o cita previa CAISS.",
+        ],
+        fuente: "Seguridad Social · Sede electrónica y CAISS",
+        voz: "Y aquí está el plazo que evita sustos: si estás trabajando, pide la jubilación dentro de los tres meses anteriores o los tres meses posteriores a tu último día trabajado. Si la pides pasado ese margen de tres meses, la retroactividad se limita a tres meses y puedes perder mensualidades. En cambio, si estás en paro o inactivo, solicita exactamente el día que cumples la edad porque los efectos nacen desde la fecha de presentación.",
+      },
+      {
+        tipo: "cta",
+        chapter: "Calcula tu caso gratis",
+        titulo: "Calcula tu edad exacta, demora y complemento en minutos",
+        enfasis: ["rutatramite.com"],
+        cuerpo: "Entra en nuestra calculadora orientativa gratuita con cifras del BOE 2026-2027, enlaces al INSS y descarga de modelos.",
+        fuente: "RutaTrámite · Fuentes oficiales BOE, INSS e INE",
+        voz: "En la descripción y en el comentario fijado te dejo el enlace directo a la calculadora gratuita de rutatramite.com para que metas tus años cotizados, el año en que quieres jubilarte y tus hijos, y veas al instante tu edad ordinaria, anticipada y cuantías oficiales del BOE. Entra ahora en rutatramite.com y compártelo con quien esté cerca de los sesenta y cinco.",
+      },
+    ],
+  },
+  {
+    id: "short-jubilacion-3-meses-2027",
+    format: "short_9x16",
+    title: "No cometas este error al pedir la jubilación en 2027 (plazo exacto BOE)",
+    descriptionLead: [
+      "El plazo para pedir la jubilación sin perder dinero cambia si estás trabajando o en paro.",
+      "Consulta la edad ordinaria de 2027 (38 años y 6 meses / 67 años) y tu cálculo exacto en rutatramite.com.",
+    ],
+    cta: {
+      path: "/trabajo/como-pedir-la-jubilacion",
+      label: "Calcula tu jubilación 2026-2027",
+    },
+    utmCampaign: "yt-short-jubilacion-3m-2027",
+    relatedVideoId: "long-jubilacion-2027-guia",
+    relatedVideoNote:
+      "Guía completa en 4 minutos: edad 2027, anticipada, demora +4 % y brecha de género.",
+    sources: [
+      {
+        label: "BOE: Ley General de la Seguridad Social (DT 7.ª y art. 58)",
+        href: "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+      },
+      {
+        label: "BOE: Real Decreto-ley 3/2026, de revalorización de pensiones",
+        href: "https://www.boe.es/eli/es/rdl/2026/02/03/3",
+      },
+    ],
+    hashtags: ["Jubilacion2027", "Pensiones", "SeguridadSocial", "Shorts"],
+    slides: [
+      {
+        tipo: "hook",
+        chapter: "El fallo del plazo de 3 meses",
+        kicker: "Jubilación 2027 · INSS",
+        cifra: "±3 meses · Sin retroactividad extra",
+        titulo: "Pedir tarde tu jubilación te hace perder meses de pensión",
+        enfasis: ["perder meses"],
+        cuerpo: "La fecha exacta depende de si cesas en activo o vienes de paro.",
+        fuente: "BOE: Seguridad Social",
+        voz: "Si estás cerca de jubilarte, un simple despiste de calendario puede costarte meses enteros de pensión que ya no se recuperan.",
+      },
+      {
+        tipo: "comparativa",
+        chapter: "Plazo si trabajas o estás en paro",
+        kicker: "Fecha de efectos económicos",
+        titulo: "¿Cuándo debes presentar la solicitud?",
+        enfasis: ["± 3 meses", "Mismo día"],
+        cards: [
+          {
+            etiqueta: "Si estás trabajando",
+            valor: "± 3 meses del cese",
+            detalle: "Desde 3 meses antes hasta 3 meses después del último día",
+            highlight: true,
+          },
+          {
+            etiqueta: "Desde paro o no alta",
+            valor: "Día de solicitud",
+            detalle: "Solo cobra desde la fecha en que registras la petición",
+          },
+        ],
+        fuente: "Seguridad Social · Normativa de alta",
+        voz: "Si estás trabajando, tienes entre tres meses antes y tres meses después de dejar el empleo. Si estás en paro o sin alta, cobra efecto desde el mismo día que la presentas.",
+      },
+      {
+        tipo: "dato",
+        chapter: "Umbral 2027",
+        kicker: "Disposición transitoria 7.ª LGSS",
+        cifra: "2027: 38 años y 6 meses -> 65 años",
+        titulo: "Sin ese mínimo, edad ordinaria: 67 años",
+        enfasis: ["38 años y 6 meses", "67 años"],
+        puntos: [
+          "Pensión mínima 65+ sin cónyuge (2026): 13.106,80 €/año.",
+          "Con cónyuge a cargo (2026): 17.592,40 €/año en 14 pagas.",
+        ],
+        fuente: "BOE: LGSS DT 7.ª y RDL 3/2026",
+        voz: "Recuerda que en dos mil veintisiete hacen falta treinta y ocho años y seis meses cotizados para jubilarse a los sesenta y cinco años; si no, la edad pasa a sesenta y siete.",
+      },
+      {
+        tipo: "cta",
+        chapter: "Calcula tu edad y cuantía",
+        titulo: "Calcula tu fecha de jubilación en 10 segundos",
+        enfasis: ["rutatramite.com"],
+        cuerpo: "Simulador gratuito con BOE 2026-2027, edad ordinaria, demora y brecha de género.",
+        fuente: "RutaTrámite · Guía ciudadana independiente",
+        voz: "Calcula gratis tu edad exacta, tu pensión mínima y el complemento por hijos entrando ahora en rutatramite.com.",
+      },
+    ],
+  },
+];
