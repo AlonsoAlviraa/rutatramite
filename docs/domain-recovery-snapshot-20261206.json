@@ -1,0 +1,127 @@
+{
+  "generated_at": "2026-12-06T19:49:15.782270+00:00",
+  "reference_date": "2026-12-06",
+  "vps_renewal": {
+    "host": "vps-79f9a09d.vps.ovh.net",
+    "due_date": "2026-12-15",
+    "days_remaining": 9,
+    "alert_level": "warning"
+  },
+  "seo_surface": {
+    "sitemap_keep": 135,
+    "keep_out": 324,
+    "redirects": 29
+  },
+  "production_health": {
+    "generated": "2026-12-06T19:41:51.278215+00:00",
+    "sitemap_count": 135,
+    "broken_link_targets": 0,
+    "linked_pages_outside_sitemap": 53,
+    "issue_counts": {}
+  },
+  "gsc_progress": {
+    "snapshot_date": "2026-12-06",
+    "checked_at": "2026-12-06T09:15:14.128186+00:00",
+    "daily_window": "2026-11-12..2026-12-05",
+    "last_7_window": "2026-11-29..2026-12-05",
+    "clicks_28d": 202,
+    "impressions_28d": 366,
+    "clicks_7d": 20,
+    "impressions_7d": 44,
+    "keep_inspected": 24,
+    "keep_pass": 1,
+    "pruned_inspected": 11,
+    "pruned_blocked_by_noindex": 1
+  },
+  "lighthouse": [
+    {
+      "slug": "home",
+      "device": "mobile",
+      "scores": {
+        "performance": 100,
+        "accessibility": 96,
+        "best-practices": 100,
+        "seo": 100,
+        "agentic-browsing": 100
+      }
+    },
+    {
+      "slug": "home",
+      "device": "desktop",
+      "scores": {
+        "performance": 100,
+        "accessibility": 96,
+        "best-practices": 100,
+        "seo": 100,
+        "agentic-browsing": 100
+      }
+    },
+    {
+      "slug": "mayores",
+      "device": "mobile",
+      "scores": {
+        "performance": 96,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100,
+        "agentic-browsing": 100
+      }
+    },
+    {
+      "slug": "mayores",
+      "device": "desktop",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100,
+        "agentic-browsing": 100
+      }
+    },
+    {
+      "slug": "jubilacion",
+      "device": "mobile",
+      "scores": {
+        "performance": 100,
+        "accessibility": 96,
+        "best-practices": 100,
+        "seo": 100,
+        "agentic-browsing": 100
+      }
+    },
+    {
+      "slug": "jubilacion",
+      "device": "desktop",
+      "scores": {
+        "performance": 100,
+        "accessibility": 96,
+        "best-practices": 100,
+        "seo": 100,
+        "agentic-browsing": 100
+      }
+    }
+  ],
+  "monetization_code": {
+    "adsense_active_in_layout": false,
+    "partner_slots_total": 3,
+    "active_partners_count": 0
+  },
+  "gates": {
+    "gate_0_recovery_clean": true,
+    "gate_1_youtube_ypp_tier1": false,
+    "gate_2_regulated_partners": false,
+    "gate_3_light_adsense": false,
+    "highest_unlocked_gate": "Gate 0",
+    "inputs": {
+      "keep_indexed_gsc": 1,
+      "referring_domains": 1,
+      "positive_4w_trend": false,
+      "signed_partner_agreement": false,
+      "yt_subs": 36,
+      "yt_watch_hours": 45.8,
+      "monthly_organic_visits": 0,
+      "sustained_60d": false,
+      "cwv_green": false
+    }
+  }
+}

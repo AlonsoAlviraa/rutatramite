@@ -1,0 +1,47 @@
+{
+  "deployed_at": "2026-12-06T19:41:20Z",
+  "build_id": "hqxx24bRO67Zb12G6rbfA",
+  "sha256": "31ab1b1ed060fb13fa57660e9cc8510de66b17d8310dab8b30df35c5d2253be9",
+  "bytes": 340203520,
+  "release": "/srv/tenants/slot2/releases/20261206T194120Z",
+  "previous": "/srv/tenants/slot2/releases/20261123T175635Z",
+  "linux_build_dir": "/srv/tenants/slot2/builds/20261206T193248Z",
+  "status": "active",
+  "html_pages": 1277,
+  "indexable_pages": 135,
+  "sitemap_urls": 135,
+  "sitemap_fuertes_urls": 45,
+  "keep_out_noindex_pages": 324,
+  "broken_link_targets": 0,
+  "linked_pages_outside_sitemap": 53,
+  "visionsetil_http_status": 200,
+  "distribution": {
+    "indexnow_ping_script": {
+      "status": 200,
+      "submitted": 14
+    },
+    "indexnow_bulk": {
+      "urls_submitted": 135,
+      "endpoints": {
+        "api.indexnow.org": 200,
+        "www.bing.com": 200,
+        "yandex.com": 200,
+        "search.seznam.cz": 200,
+        "searchadvisor.naver.com": 200
+      }
+    },
+    "gsc_api": {
+      "sites": [
+        "https://rutatramite.com/",
+        "sc-domain:rutatramite.com"
+      ],
+      "sitemaps": [
+        "sitemap.xml",
+        "sitemap-fuertes.xml"
+      ],
+      "http_status": 204
+    }
+  },
+  "production_audit": "docs/audit-production-after.json",
+  "lighthouse_summary": "docs/lighthouse-production-20261206.json"
+}

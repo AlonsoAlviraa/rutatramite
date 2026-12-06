@@ -1,0 +1,414 @@
+{
+  "checked_at": "2026-12-06T19:48:02.437522+00:00",
+  "tool": "lighthouse-cli (isolated headless Chrome)",
+  "results": [
+    {
+      "slug": "home",
+      "url": "https://rutatramite.com/",
+      "device": "mobile",
+      "scores": {
+        "performance": 100,
+        "accessibility": 96,
+        "best-practices": 100,
+        "seo": 100,
+        "agentic-browsing": 100
+      },
+      "metrics": {
+        "first-contentful-paint": {
+          "displayValue": "1.1 s",
+          "numericValue": 1116.837,
+          "score": 0.99
+        },
+        "largest-contentful-paint": {
+          "displayValue": "1.1 s",
+          "numericValue": 1116.837,
+          "score": 1
+        },
+        "total-blocking-time": {
+          "displayValue": "80 ms",
+          "numericValue": 77,
+          "score": 0.99
+        },
+        "cumulative-layout-shift": {
+          "displayValue": "0",
+          "numericValue": 0,
+          "score": 1
+        },
+        "speed-index": {
+          "displayValue": "1.2 s",
+          "numericValue": 1170.7073864637007,
+          "score": 1
+        }
+      },
+      "non_perfect_audits": [
+        {
+          "id": "first-contentful-paint",
+          "title": "First Contentful Paint",
+          "score": 0.99,
+          "displayValue": "1.1 s"
+        },
+        {
+          "id": "total-blocking-time",
+          "title": "Total Blocking Time",
+          "score": 0.99,
+          "displayValue": "80 ms"
+        },
+        {
+          "id": "max-potential-fid",
+          "title": "Max Potential First Input Delay",
+          "score": 0.93,
+          "displayValue": "120 ms"
+        },
+        {
+          "id": "interactive",
+          "title": "Time to Interactive",
+          "score": 0.99,
+          "displayValue": "2.3 s"
+        },
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "score": 0,
+          "displayValue": null
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "score": 0,
+          "displayValue": null
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree",
+          "score": 0,
+          "displayValue": null
+        }
+      ]
+    },
+    {
+      "slug": "home",
+      "url": "https://rutatramite.com/",
+      "device": "desktop",
+      "scores": {
+        "performance": 100,
+        "accessibility": 96,
+        "best-practices": 100,
+        "seo": 100,
+        "agentic-browsing": 100
+      },
+      "metrics": {
+        "first-contentful-paint": {
+          "displayValue": "0.3 s",
+          "numericValue": 307.54049999999995,
+          "score": 1
+        },
+        "largest-contentful-paint": {
+          "displayValue": "0.3 s",
+          "numericValue": 307.54049999999995,
+          "score": 1
+        },
+        "total-blocking-time": {
+          "displayValue": "0 ms",
+          "numericValue": 0,
+          "score": 1
+        },
+        "cumulative-layout-shift": {
+          "displayValue": "0",
+          "numericValue": 0,
+          "score": 1
+        },
+        "speed-index": {
+          "displayValue": "0.3 s",
+          "numericValue": 337.74353758773805,
+          "score": 1
+        }
+      },
+      "non_perfect_audits": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "score": 0,
+          "displayValue": null
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "score": 0,
+          "displayValue": null
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree",
+          "score": 0,
+          "displayValue": null
+        }
+      ]
+    },
+    {
+      "slug": "mayores",
+      "url": "https://rutatramite.com/mayores/descuentos",
+      "device": "mobile",
+      "scores": {
+        "performance": 96,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100,
+        "agentic-browsing": 100
+      },
+      "metrics": {
+        "first-contentful-paint": {
+          "displayValue": "1.3 s",
+          "numericValue": 1252.4569999999999,
+          "score": 0.99
+        },
+        "largest-contentful-paint": {
+          "displayValue": "1.3 s",
+          "numericValue": 1252.4569999999999,
+          "score": 1
+        },
+        "total-blocking-time": {
+          "displayValue": "220 ms",
+          "numericValue": 221,
+          "score": 0.87
+        },
+        "cumulative-layout-shift": {
+          "displayValue": "0",
+          "numericValue": 0,
+          "score": 1
+        },
+        "speed-index": {
+          "displayValue": "1.3 s",
+          "numericValue": 1252.4569999999999,
+          "score": 1
+        }
+      },
+      "non_perfect_audits": [
+        {
+          "id": "first-contentful-paint",
+          "title": "First Contentful Paint",
+          "score": 0.99,
+          "displayValue": "1.3 s"
+        },
+        {
+          "id": "total-blocking-time",
+          "title": "Total Blocking Time",
+          "score": 0.87,
+          "displayValue": "220 ms"
+        },
+        {
+          "id": "max-potential-fid",
+          "title": "Max Potential First Input Delay",
+          "score": 0.48,
+          "displayValue": "260 ms"
+        },
+        {
+          "id": "interactive",
+          "title": "Time to Interactive",
+          "score": 0.99,
+          "displayValue": "2.4 s"
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "score": 0,
+          "displayValue": null
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree",
+          "score": 0,
+          "displayValue": null
+        }
+      ]
+    },
+    {
+      "slug": "mayores",
+      "url": "https://rutatramite.com/mayores/descuentos",
+      "device": "desktop",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100,
+        "agentic-browsing": 100
+      },
+      "metrics": {
+        "first-contentful-paint": {
+          "displayValue": "0.4 s",
+          "numericValue": 364.657,
+          "score": 1
+        },
+        "largest-contentful-paint": {
+          "displayValue": "0.4 s",
+          "numericValue": 364.657,
+          "score": 1
+        },
+        "total-blocking-time": {
+          "displayValue": "0 ms",
+          "numericValue": 0,
+          "score": 1
+        },
+        "cumulative-layout-shift": {
+          "displayValue": "0",
+          "numericValue": 0,
+          "score": 1
+        },
+        "speed-index": {
+          "displayValue": "0.4 s",
+          "numericValue": 414.99507385191373,
+          "score": 1
+        }
+      },
+      "non_perfect_audits": [
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "score": 0,
+          "displayValue": null
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree",
+          "score": 0,
+          "displayValue": null
+        }
+      ]
+    },
+    {
+      "slug": "jubilacion",
+      "url": "https://rutatramite.com/trabajo/como-pedir-la-jubilacion",
+      "device": "mobile",
+      "scores": {
+        "performance": 100,
+        "accessibility": 96,
+        "best-practices": 100,
+        "seo": 100,
+        "agentic-browsing": 100
+      },
+      "metrics": {
+        "first-contentful-paint": {
+          "displayValue": "1.1 s",
+          "numericValue": 1084.226,
+          "score": 0.99
+        },
+        "largest-contentful-paint": {
+          "displayValue": "1.1 s",
+          "numericValue": 1084.226,
+          "score": 1
+        },
+        "total-blocking-time": {
+          "displayValue": "60 ms",
+          "numericValue": 64,
+          "score": 1
+        },
+        "cumulative-layout-shift": {
+          "displayValue": "0",
+          "numericValue": 0,
+          "score": 1
+        },
+        "speed-index": {
+          "displayValue": "1.1 s",
+          "numericValue": 1084.226,
+          "score": 1
+        }
+      },
+      "non_perfect_audits": [
+        {
+          "id": "first-contentful-paint",
+          "title": "First Contentful Paint",
+          "score": 0.99,
+          "displayValue": "1.1 s"
+        },
+        {
+          "id": "max-potential-fid",
+          "title": "Max Potential First Input Delay",
+          "score": 0.95,
+          "displayValue": "110 ms"
+        },
+        {
+          "id": "interactive",
+          "title": "Time to Interactive",
+          "score": 0.99,
+          "displayValue": "2.3 s"
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "score": 0,
+          "displayValue": null
+        },
+        {
+          "id": "link-in-text-block",
+          "title": "Links rely on color to be distinguishable.",
+          "score": 0,
+          "displayValue": null
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree",
+          "score": 0,
+          "displayValue": null
+        }
+      ]
+    },
+    {
+      "slug": "jubilacion",
+      "url": "https://rutatramite.com/trabajo/como-pedir-la-jubilacion",
+      "device": "desktop",
+      "scores": {
+        "performance": 100,
+        "accessibility": 96,
+        "best-practices": 100,
+        "seo": 100,
+        "agentic-browsing": 100
+      },
+      "metrics": {
+        "first-contentful-paint": {
+          "displayValue": "0.3 s",
+          "numericValue": 322.0875,
+          "score": 1
+        },
+        "largest-contentful-paint": {
+          "displayValue": "0.3 s",
+          "numericValue": 322.0875,
+          "score": 1
+        },
+        "total-blocking-time": {
+          "displayValue": "0 ms",
+          "numericValue": 0,
+          "score": 1
+        },
+        "cumulative-layout-shift": {
+          "displayValue": "0",
+          "numericValue": 0,
+          "score": 1
+        },
+        "speed-index": {
+          "displayValue": "0.4 s",
+          "numericValue": 365.9483532796248,
+          "score": 1
+        }
+      },
+      "non_perfect_audits": [
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "score": 0,
+          "displayValue": null
+        },
+        {
+          "id": "link-in-text-block",
+          "title": "Links rely on color to be distinguishable.",
+          "score": 0,
+          "displayValue": null
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree",
+          "score": 0,
+          "displayValue": null
+        }
+      ]
+    }
+  ]
+}
